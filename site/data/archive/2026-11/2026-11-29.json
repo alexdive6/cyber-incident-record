@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "edition": "2026-11-29",
+  "prev": "2026-11-28",
+  "compiled": "2026-11-29T10:59-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-11-30T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "drupal-core-1127",
+   "hewlett-packard-enterprise-hpe-juniper-1125",
+   "vates-xen-orchestra-1125",
+   "mitel-micollab-1125",
+   "idunno-anticsrf-1124"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "college-board-confirms-data-breach-1128",
+  "hackers-got-into-the-air-1129",
+  "holiday-hack-challenge-2026-is-1129"
+ ],
+ "updated": [
+  "mcdonald-s-japan-discloses-breach-1124"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "mcdonald-s-japan-discloses-breach-1124",
+   "k": "inc",
+   "t": "McDonald’s Japan discloses breach exposing customer purchase and location data",
+   "sev": "high",
+   "iso": "2026-11-24",
+   "added": "2026-11-24",
+   "when": "24 Nov",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Nov",
+     "Reported by The Record"
+    ],
+    [
+     "24 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "29 Nov",
+     "New reporting: New Balance Japan suffers breach exposing 3.7 million customer records"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r17faeada10",
+    "r230a967c24",
+    "r00939d404e"
+   ],
+   "co": "McDonald’s Japan",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "college-board-confirms-data-breach-1128",
+   "k": "inc",
+   "t": "College Board confirms data breach after unauthorized password changes",
+   "sev": "high",
+   "iso": "2026-11-28",
+   "added": "2026-11-29",
+   "when": "28 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r259243c742"
+   ],
+   "co": "College Board"
+  },
+  {
+   "id": "hackers-got-into-the-air-1129",
+   "k": "inc",
+   "t": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-29",
+   "when": "29 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8ca8ad8d11"
+   ]
+  },
+  {
+   "id": "holiday-hack-challenge-2026-is-1129",
+   "k": "inc",
+   "t": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-29",
+   "when": "29 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc7cbc2a21f"
+   ]
+  }
+ ]
+}
