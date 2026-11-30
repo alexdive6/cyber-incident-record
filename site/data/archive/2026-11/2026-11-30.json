@@ -1,0 +1,1069 @@
+{
+ "meta": {
+  "edition": "2026-11-30",
+  "prev": "2026-11-29",
+  "compiled": "2026-11-30T14:55-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-01T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "rejetto-http-file-server-hfs-1130",
+   "drupal-core-1127",
+   "hewlett-packard-enterprise-hpe-juniper-1125",
+   "vates-xen-orchestra-1125",
+   "mitel-micollab-1125"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "rejetto-http-file-server-hfs-1130",
+  "typo3-typo3-cms-1130",
+  "cryptographers-form-review-group-in-1129",
+  "high-rise-financial-llc-listed-1129",
+  "decathlon-137-535-accounts-in-1129",
+  "why-the-current-security-turmoil-1130",
+  "uk-s-biggest-spending-government-1130",
+  "easydns-data-breach-exposes-customer-1130",
+  "new-balance-japan-discloses-cyber-1130",
+  "runescape-dev-discloses-breach-warns-1130",
+  "runescape-maker-jagex-confirms-breach-1130",
+  "train-as-you-fight-why-1130",
+  "ai-linked-attack-on-college-1130",
+  "threatbook-kills-open-source-version-1130",
+  "ai-powered-react2keys-campaign-steals-1130",
+  "insurance-provider-pacific-blue-cross-1130",
+  "czechia-suspends-government-portals-digital-1130",
+  "japan-s-jera-power-company-1130",
+  "runescape-developer-jagex-urges-password-1130",
+  "moscow-court-orders-psychiatric-treatment-1130",
+  "exposed-server-reveals-rhysida-affiliate-1130",
+  "college-board-limits-services-as-1130",
+  "kazakh-education-platform-has-2nd-1130",
+  "college-board-says-sophisticated-ai-1130",
+  "new-weight2shell-attack-hides-ai-1130",
+  "4http2shell-cacti-vulnerability-exploited-in-1130"
+ ],
+ "updated": [
+  "uca-general-insurance-services-inc-1122",
+  "new-boston-scientific-data-breach-1127",
+  "sap-confirms-security-incident-after-1127",
+  "hackers-now-exploit-critical-drupal-1125",
+  "holiday-hack-challenge-2026-is-1129",
+  "college-board-confirms-data-breach-1128",
+  "pcloud-password-manager-hit-by-1128"
+ ],
+ "kevNew": [
+  "CVE-2026-125160",
+  "CVE-2026-61500"
+ ],
+ "entries": [
+  {
+   "id": "uca-general-insurance-services-inc-1122",
+   "k": "inc",
+   "t": "UCA General Insurance Services, Inc listed by the EndZone ransomware group",
+   "sev": "med",
+   "iso": "2026-11-22",
+   "added": "2026-11-22",
+   "when": "22 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The EndZone group listed UCA General Insurance Services, Inc (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Atlantis Financial listed by the N0n ransomware group"
+    ],
+    [
+     "28 Nov",
+     "New reporting: Brit Ltd / Brit Insurance (britinsurance.com) listed by the incransom ransomware group"
+    ],
+    [
+     "30 Nov",
+     "New reporting: WRLD Capital Holdings Inc. listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45054d7c94",
+    "r93d2d71774",
+    "r7235037804",
+    "rf32ddf94e6",
+    "rc5478189d6",
+    "r672f171438"
+   ],
+   "co": "UCA General Insurance Services",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "hackers-now-exploit-critical-drupal-1125",
+   "k": "inc",
+   "t": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7bb089ac45",
+    "r852a324e96"
+   ],
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "sap-confirms-security-incident-after-1127",
+   "k": "inc",
+   "t": "SAP confirms security incident after suspicious GitHub activity",
+   "sev": "med",
+   "iso": "2026-11-27",
+   "added": "2026-11-27",
+   "when": "27 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: SAP stays tight-lipped on breach of its GitHub environment"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r34ba075e72",
+    "rcbac746d95"
+   ],
+   "co": "SAP",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "new-boston-scientific-data-breach-1127",
+   "k": "inc",
+   "t": "New Boston Scientific data breach exposes personal, medical info",
+   "sev": "high",
+   "iso": "2026-11-27",
+   "added": "2026-11-28",
+   "when": "27 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: Boston Scientific Notifies Customers About Personal Data Breach"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r72cf1a5347",
+    "ra2fb95aaad",
+    "r4fbf34829f",
+    "r8a658780d3"
+   ],
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "pcloud-password-manager-hit-by-1128",
+   "k": "inc",
+   "t": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "sev": "med",
+   "iso": "2026-11-28",
+   "added": "2026-11-28",
+   "when": "28 Nov",
+   "where": "Switzerland",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Nov",
+     "Reported by The Hacker News"
+    ],
+    [
+     "30 Nov",
+     "New reporting: pCloud Says Hackers Accessed Encrypted Password Manager Data"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red56aac972",
+    "ra4f4766283"
+   ],
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "college-board-confirms-data-breach-1128",
+   "k": "inc",
+   "t": "College Board confirms data breach after unauthorized password changes",
+   "sev": "high",
+   "iso": "2026-11-28",
+   "added": "2026-11-29",
+   "when": "28 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: SAT Administrator College Board Breached in AI-Assisted Attack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r259243c742",
+    "r7813c8af0a"
+   ],
+   "co": "College Board",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "holiday-hack-challenge-2026-is-1129",
+   "k": "inc",
+   "t": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-29",
+   "when": "29 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by SANS ISC"
+    ],
+    [
+     "30 Nov",
+     "New reporting: Backdoored PHP Obfuscator, (Sun, Nov 29th)"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc7cbc2a21f",
+    "r29b054e24c"
+   ],
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "rejetto-http-file-server-hfs-1130",
+   "k": "flaw",
+   "t": "Rejetto HTTP File Server (HFS): Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+   "sw": "Rejetto HTTP File Server (HFS)",
+   "cve": "CVE-2026-61500 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "when": "30 Nov",
+   "e": "flaw",
+   "added": "2026-11-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "3 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "typo3-typo3-cms-1130",
+   "k": "flaw",
+   "t": "TYPO3 TYPO3 CMS: CMS Information Disclosure",
+   "sw": "TYPO3 TYPO3 CMS",
+   "cve": "CVE-2026-125160 · CVSS 6.3",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "when": "30 Nov",
+   "e": "flaw",
+   "added": "2026-11-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "14 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "cryptographers-form-review-group-in-1129",
+   "k": "inc",
+   "t": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+   "sev": "high",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0afff1bd73"
+   ]
+  },
+  {
+   "id": "high-rise-financial-llc-listed-1129",
+   "k": "inc",
+   "t": "High Rise Financial LLC listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The qilin group listed High Rise Financial LLC (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb33316c12f"
+   ],
+   "co": "High Rise Financial LLC"
+  },
+  {
+   "id": "decathlon-137-535-accounts-in-1129",
+   "k": "inc",
+   "t": "Decathlon: 137,535 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "France",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers . The data was subsequently published to a popular hacking forum and contained 138k unique email addresses alongside names, phone numbers, physical addresses, order information and delivery details dating back to 2021. Decathlon confirmed the incident and… Data: Email addresses, Names, Phone numbers, Physical addresses, Purchases.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r241dcbe4c5"
+   ],
+   "co": "Decathlon"
+  },
+  {
+   "id": "why-the-current-security-turmoil-1130",
+   "k": "inc",
+   "t": "Why the current security turmoil is CISOs’ best opportunity in years",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t pick something less…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r308363ee45"
+   ]
+  },
+  {
+   "id": "uk-s-biggest-spending-government-1130",
+   "k": "inc",
+   "t": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9413ce11cc"
+   ]
+  },
+  {
+   "id": "easydns-data-breach-exposes-customer-1130",
+   "k": "inc",
+   "t": "easyDNS data breach exposes customer personal info, AWS keys",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Canada",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5d885b0f56",
+    "rcaa96ee1b4"
+   ]
+  },
+  {
+   "id": "new-balance-japan-discloses-cyber-1130",
+   "k": "inc",
+   "t": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Japan",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3d03f6e1f1"
+   ]
+  },
+  {
+   "id": "runescape-dev-discloses-breach-warns-1130",
+   "k": "inc",
+   "t": "RuneScape dev discloses breach, warns players to change passwords",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "UK",
+   "e": "cred",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra16c980f95"
+   ]
+  },
+  {
+   "id": "runescape-maker-jagex-confirms-breach-1130",
+   "k": "inc",
+   "t": "RuneScape maker Jagex confirms breach, resets authentication tokens",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication). “Our initial investigations indicate…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red17a99845"
+   ]
+  },
+  {
+   "id": "train-as-you-fight-why-1130",
+   "k": "inc",
+   "t": "Train as you fight: Why government cyber readiness must be practiced, not assumed",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Checklists and response plans alone aren’t enough—agencies need realistic, military-style exercises to expose operational blind spots before an actual cyberattack strikes.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5e1864f847"
+   ]
+  },
+  {
+   "id": "ai-linked-attack-on-college-1130",
+   "k": "inc",
+   "t": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7d080f99d5"
+   ]
+  },
+  {
+   "id": "threatbook-kills-open-source-version-1130",
+   "k": "inc",
+   "t": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "China",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf4a18e0573"
+   ]
+  },
+  {
+   "id": "ai-powered-react2keys-campaign-steals-1130",
+   "k": "inc",
+   "t": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re8786a8927"
+   ]
+  },
+  {
+   "id": "insurance-provider-pacific-blue-cross-1130",
+   "k": "inc",
+   "t": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra884b4e436"
+   ]
+  },
+  {
+   "id": "czechia-suspends-government-portals-digital-1130",
+   "k": "inc",
+   "t": "Czechia suspends government portals, digital ID service after cyberattack",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0715aeece2"
+   ]
+  },
+  {
+   "id": "japan-s-jera-power-company-1130",
+   "k": "inc",
+   "t": "Japan’s JERA power company says it was hacked",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4de0291cd7"
+   ]
+  },
+  {
+   "id": "runescape-developer-jagex-urges-password-1130",
+   "k": "inc",
+   "t": "RuneScape Developer Jagex Urges Password Changes After Breach",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdb1a54711d"
+   ]
+  },
+  {
+   "id": "moscow-court-orders-psychiatric-treatment-1130",
+   "k": "inc",
+   "t": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9540e50fd1"
+   ]
+  },
+  {
+   "id": "exposed-server-reveals-rhysida-affiliate-1130",
+   "k": "inc",
+   "t": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5059ec0f3c"
+   ]
+  },
+  {
+   "id": "college-board-limits-services-as-1130",
+   "k": "inc",
+   "t": "College Board limits services as it investigates security incident",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The College Board is investigating a suspected cyberattack that may have involved ARTEX, while new account creation and its financial aid application remain temporarily unavailable.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2c4db8477b"
+   ]
+  },
+  {
+   "id": "kazakh-education-platform-has-2nd-1130",
+   "k": "inc",
+   "t": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8ba2d9ec8f"
+   ]
+  },
+  {
+   "id": "college-board-says-sophisticated-ai-1130",
+   "k": "inc",
+   "t": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r36ca70b15e"
+   ],
+   "co": "College Board"
+  },
+  {
+   "id": "new-weight2shell-attack-hides-ai-1130",
+   "k": "inc",
+   "t": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb4b4304da4"
+   ]
+  },
+  {
+   "id": "4http2shell-cacti-vulnerability-exploited-in-1130",
+   "k": "inc",
+   "t": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5e955290"
+   ]
+  }
+ ]
+}
