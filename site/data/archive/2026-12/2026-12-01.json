@@ -1,0 +1,1015 @@
+{
+ "meta": {
+  "edition": "2026-12-01",
+  "prev": "2026-11-30",
+  "compiled": "2026-12-01T22:55-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-02T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "rejetto-http-file-server-hfs-1130",
+   "drupal-core-1127",
+   "hewlett-packard-enterprise-hpe-juniper-1125",
+   "vates-xen-orchestra-1125",
+   "mitel-micollab-1125"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "german-drugstore-dm-discloses-bazaarvoice-1130",
+  "turnitin-confirms-student-data-exposed-1130",
+  "the-evolution-of-cyberav3ngers-water-1130",
+  "hackers-breach-canada-s-military-1201",
+  "when-a-significant-cryptographic-weakness-1201",
+  "apparent-azerbaijan-government-linked-hackers-1201",
+  "artex-ai-hacking-tool-used-1201",
+  "experts-urge-firms-to-continue-1201",
+  "cisa-warns-of-hackers-using-1201",
+  "the-times-they-are-a-1201",
+  "canadian-government-detects-suspected-ai-1201",
+  "hackers-grab-dm-shoppers-personal-1201",
+  "hackers-flood-hugging-face-and-1201",
+  "cisa-orders-federal-agencies-to-1201",
+  "easydns-data-breach-impacts-customer-1201",
+  "the-com-recruiter-who-helped-1201",
+  "whatsapp-to-force-iphone-users-1201",
+  "bipartisan-lawmakers-press-id-verification-1201",
+  "government-systems-in-illinois-alabama-1201",
+  "uk-probes-suspected-ai-powered-1201",
+  "fake-2fa-and-ai-apps-1201",
+  "ai-hacking-frameworks-are-speeding-1201",
+  "black-october-and-this-moment-1201",
+  "docker-sandboxes-bug-could-leak-1201",
+  "pushing-the-boundaries-of-ppl-1201"
+ ],
+ "updated": [
+  "4http2shell-cacti-vulnerability-exploited-in-1130",
+  "ai-powered-react2keys-campaign-steals-1130",
+  "rejetto-http-file-server-hfs-1130",
+  "drupal-core-1124",
+  "japan-s-jera-power-company-1130",
+  "typo3-typo3-cms-1130"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "drupal-core-1124",
+   "k": "flaw",
+   "t": "Drupal Core: Remote Code Execution",
+   "sw": "Drupal Core",
+   "cve": "CVE-2026-132165",
+   "sev": "high",
+   "iso": "2026-11-24",
+   "when": "24 Nov",
+   "e": "flaw",
+   "added": "2026-11-24",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "24 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "27 Nov",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "26 Nov",
+     "New reporting: Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation"
+    ],
+    [
+     "1 Dec",
+     "New reporting: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r457c08cf27",
+    "rce6b0e4dd1"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "rejetto-http-file-server-hfs-1130",
+   "k": "flaw",
+   "t": "Rejetto HTTP File Server (HFS): Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
+   "sw": "Rejetto HTTP File Server (HFS)",
+   "cve": "CVE-2026-61500 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "when": "30 Nov",
+   "e": "flaw",
+   "added": "2026-11-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "3 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "1 Dec",
+     "New reporting: Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "ra514f13b09"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "typo3-typo3-cms-1130",
+   "k": "flaw",
+   "t": "TYPO3 TYPO3 CMS: CMS Information Disclosure",
+   "sw": "TYPO3 TYPO3 CMS",
+   "cve": "CVE-2026-125160 · CVSS 6.3",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "when": "30 Nov",
+   "e": "flaw",
+   "added": "2026-11-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "14 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "1 Dec",
+     "New reporting: Typo3 CMS Vulnerability Exploited in Attacks"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r8113a7be40"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "ai-powered-react2keys-campaign-steals-1130",
+   "k": "inc",
+   "t": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "1 Dec",
+     "New reporting: 'React2Keys' Campaign Plunders Org Credentials via React2Shell"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re8786a8927",
+    "r54346e3ca5",
+    "r29a693f72c"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "japan-s-jera-power-company-1130",
+   "k": "inc",
+   "t": "Japan’s JERA power company says it was hacked",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by The Record"
+    ],
+    [
+     "1 Dec",
+     "New reporting: Hackers Exfiltrate Data From Japanese Power Giant JERA"
+    ],
+    [
+     "1 Dec",
+     "New reporting: Japan's largest power company JERA hacked, operations unaffected"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4de0291cd7",
+    "r1df0688043",
+    "r22b13f1784",
+    "r61209818fa"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "4http2shell-cacti-vulnerability-exploited-in-1130",
+   "k": "inc",
+   "t": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Dec",
+     "New reporting: ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5e955290",
+    "r8704d10219"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "german-drugstore-dm-discloses-bazaarvoice-1130",
+   "k": "inc",
+   "t": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-12-01",
+   "when": "30 Nov",
+   "where": "Germany",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r673003d00d"
+   ]
+  },
+  {
+   "id": "turnitin-confirms-student-data-exposed-1130",
+   "k": "inc",
+   "t": "Turnitin confirms student data exposed in education platform breach",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-12-01",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r54d68ac6d4"
+   ],
+   "co": "Turnitin"
+  },
+  {
+   "id": "the-evolution-of-cyberav3ngers-water-1130",
+   "k": "inc",
+   "t": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-12-01",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS).",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6da5018ecf"
+   ]
+  },
+  {
+   "id": "hackers-breach-canada-s-military-1201",
+   "k": "inc",
+   "t": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "sev": "crit",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2319b562f8",
+    "r5e84e99051"
+   ]
+  },
+  {
+   "id": "when-a-significant-cryptographic-weakness-1201",
+   "k": "inc",
+   "t": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[1], discovery of new exploitation vectors for vulnerabilities in PHP[2], or â€“ somewhat outside of the realm of cyber security, though not entirely unrelated to it â€“ the recent proof…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3ae6987f19"
+   ],
+   "sw": "Linux kernel, PHP"
+  },
+  {
+   "id": "apparent-azerbaijan-government-linked-hackers-1201",
+   "k": "inc",
+   "t": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1ed1fff284"
+   ]
+  },
+  {
+   "id": "artex-ai-hacking-tool-used-1201",
+   "k": "inc",
+   "t": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2f2c25cf89"
+   ]
+  },
+  {
+   "id": "experts-urge-firms-to-continue-1201",
+   "k": "inc",
+   "t": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The newly formed Cryptography Incident Review Group suggests existing post-quantum standards are safe for now",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r05c1b2d409"
+   ]
+  },
+  {
+   "id": "cisa-warns-of-hackers-using-1201",
+   "k": "inc",
+   "t": "CISA warns of hackers using AI tools to target federal agencies",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r29001f8b8f"
+   ]
+  },
+  {
+   "id": "the-times-they-are-a-1201",
+   "k": "inc",
+   "t": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ai",
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Talos"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0e7ca4845c"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "canadian-government-detects-suspected-ai-1201",
+   "k": "inc",
+   "t": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "sev": "crit",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The Office of the Chief Information Officer said the activity was detected over the past several weeks.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6c6175be1a",
+    "rbff2e56745"
+   ]
+  },
+  {
+   "id": "hackers-grab-dm-shoppers-personal-1201",
+   "k": "inc",
+   "t": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Germany",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Online shoppers of German drugstore chain dm had their personal information exposed in a cyberattack on Bazaarvoice, a third-party service that runs the retailer’s product reviews, the retailer told its customers. Bazaarvoice is a Texas-based company behind the star ratings and customer reviews shoppers see on thousands of online stores. Its software lets brands and retailers collect and display user-generated…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r84253d84a8"
+   ]
+  },
+  {
+   "id": "hackers-flood-hugging-face-and-1201",
+   "k": "inc",
+   "t": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r31d74a7dcc"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "cisa-orders-federal-agencies-to-1201",
+   "k": "inc",
+   "t": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r574375ba0b"
+   ]
+  },
+  {
+   "id": "easydns-data-breach-impacts-customer-1201",
+   "k": "inc",
+   "t": "easyDNS Data Breach Impacts Customer Information",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r26752a98fd"
+   ]
+  },
+  {
+   "id": "the-com-recruiter-who-helped-1201",
+   "k": "inc",
+   "t": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A 20-year-old from Sunderland who recruited leaders for a group within The Com so they could be taught to extort young girls has been sentenced to 14 years and six months in custody. Beau-Jack Mensforth was prosecuted by the UK’s Crown Prosecution Service (CPS) after an investigation by Northumbria Police. He pleaded guilty to 17 charges, among them participating in the activities of an organized crime group, three…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra8b43473e1"
+   ]
+  },
+  {
+   "id": "whatsapp-to-force-iphone-users-1201",
+   "k": "inc",
+   "t": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r72366b3fa0"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "bipartisan-lawmakers-press-id-verification-1201",
+   "k": "inc",
+   "t": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+   "sev": "high",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4edbe985a4"
+   ]
+  },
+  {
+   "id": "government-systems-in-illinois-alabama-1201",
+   "k": "inc",
+   "t": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "sev": "crit",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb66418eba9"
+   ]
+  },
+  {
+   "id": "uk-probes-suspected-ai-powered-1201",
+   "k": "inc",
+   "t": "UK probes suspected AI-powered cyberattack on pensions department",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4939d77921"
+   ]
+  },
+  {
+   "id": "fake-2fa-and-ai-apps-1201",
+   "k": "inc",
+   "t": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r55646f42a8"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "ai-hacking-frameworks-are-speeding-1201",
+   "k": "inc",
+   "t": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Germany",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdf8ba2ccaa"
+   ]
+  },
+  {
+   "id": "black-october-and-this-moment-1201",
+   "k": "inc",
+   "t": "Black October and This Moment in Cybersecurity",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf6fca8acd2"
+   ]
+  },
+  {
+   "id": "docker-sandboxes-bug-could-leak-1201",
+   "k": "inc",
+   "t": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb685aab28b"
+   ]
+  },
+  {
+   "id": "pushing-the-boundaries-of-ppl-1201",
+   "k": "inc",
+   "t": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc947e45330"
+   ],
+   "sw": "Windows"
+  }
+ ]
+}
