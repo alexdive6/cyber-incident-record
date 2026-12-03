@@ -1,0 +1,919 @@
+{
+ "meta": {
+  "edition": "2026-12-03",
+  "prev": "2026-12-01",
+  "compiled": "2026-12-03T03:39-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-04T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "rejetto-http-file-server-hfs-1130",
+   "drupal-core-1127",
+   "hewlett-packard-enterprise-hpe-juniper-1125",
+   "vates-xen-orchestra-1125",
+   "mitel-micollab-1125"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "arte-576-724-accounts-in-1202",
+  "microsoft-details-ai-assisted-isp-1202",
+  "breachforums-2026-711-462-accounts-1202",
+  "osaic-wealth-data-breach-affects-1202",
+  "fca-chief-warns-uk-financial-1202",
+  "uk-s-hardest-ai-hacking-1202",
+  "novee-infrastructure-pentesting-maps-whether-1202",
+  "proliance-surgeons-omni-insurance-data-1202",
+  "cyberstrikeai-used-to-compromise-isp-1202",
+  "hpe-patches-two-10-0-1202",
+  "neural-override-the-evolution-of-1202",
+  "russian-hackers-target-kyiv-electric-1202",
+  "pcloud-confirms-hackers-accessed-encrypted-1202",
+  "accenture-foxconn-confirm-breaches-after-1202",
+  "foxconn-confirms-security-breach-after-1202",
+  "autonomous-ai-attack-targeted-perplexity-1202",
+  "perspectives-on-the-cryptographic-threat-1202",
+  "enterprise-ransom-demands-nearly-double-1203",
+  "30-years-of-change-one-1203",
+  "a-ciso-walks-through-executive-1203"
+ ],
+ "updated": [
+  "high-rise-financial-llc-listed-1129",
+  "uca-general-insurance-services-inc-1122",
+  "uk-s-biggest-spending-government-1130",
+  "whatsapp-to-force-iphone-users-1201",
+  "hackers-breach-canada-s-military-1201",
+  "lawmakers-warn-id-verification-companies-1124",
+  "the-evolution-of-cyberav3ngers-water-1130"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "uca-general-insurance-services-inc-1122",
+   "k": "inc",
+   "t": "UCA General Insurance Services, Inc listed by the EndZone ransomware group",
+   "sev": "med",
+   "iso": "2026-11-22",
+   "added": "2026-11-22",
+   "when": "22 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The EndZone group listed UCA General Insurance Services, Inc (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Atlantis Financial listed by the N0n ransomware group"
+    ],
+    [
+     "28 Nov",
+     "New reporting: Brit Ltd / Brit Insurance (britinsurance.com) listed by the incransom ransomware group"
+    ],
+    [
+     "30 Nov",
+     "New reporting: WRLD Capital Holdings Inc. listed by the qilin ransomware group"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Trueway Insurance listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45054d7c94",
+    "r93d2d71774",
+    "r7235037804",
+    "rf32ddf94e6",
+    "rc5478189d6",
+    "r672f171438",
+    "rd024bfac8c"
+   ],
+   "co": "UCA General Insurance Services",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "lawmakers-warn-id-verification-companies-1124",
+   "k": "inc",
+   "t": "Lawmakers warn ID verification companies to bolster security after September hack",
+   "sev": "high",
+   "iso": "2026-11-24",
+   "added": "2026-11-24",
+   "when": "24 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A bicameral, bipartisan letter from lawmakers said identity verification companies still have significant security work to do in the wake of a data breach at IDscan in September.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Nov",
+     "Reported by The Record"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Lawmakers Probe Data Security at ID Verification Firms"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2db8a6398b",
+    "r90ac76e5f9"
+   ],
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "high-rise-financial-llc-listed-1129",
+   "k": "inc",
+   "t": "High Rise Financial LLC listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The qilin group listed High Rise Financial LLC (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Brinet Financial listed by the N0n ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb33316c12f",
+    "r56f92ccde9",
+    "rd65eb43c2b"
+   ],
+   "co": "High Rise Financial LLC",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "uk-s-biggest-spending-government-1130",
+   "k": "inc",
+   "t": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9413ce11cc",
+    "r7aac286178"
+   ],
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "the-evolution-of-cyberav3ngers-water-1130",
+   "k": "inc",
+   "t": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-12-01",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS).",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Unit 42"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6da5018ecf",
+    "r7713251e8a"
+   ],
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "hackers-breach-canada-s-military-1201",
+   "k": "inc",
+   "t": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "sev": "crit",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Canada Says Export Permit Breach Affected 125,000 Documents"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2319b562f8",
+    "r5e84e99051",
+    "rfc59b51b0b"
+   ],
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "whatsapp-to-force-iphone-users-1201",
+   "k": "inc",
+   "t": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "3 Dec",
+     "New reporting: WhatsApp blocks logins on iPhones running older iOS versions"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r72366b3fa0",
+    "r40686c8f4e",
+    "r5c32c385d4"
+   ],
+   "sw": "Apple iOS / macOS",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "arte-576-724-accounts-in-1202",
+   "k": "inc",
+   "t": "ARTE: 576,724 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TEL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum . The data included 577k unique email addresses, with approximately 20% of the addresses appearing alongside the owner's name. ARTE confirmed the attack and advised it affected users of services including ARTE VOD, Médiathèque Numérique and the… Data: Email addresses, Names.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0896b9d6e5"
+   ],
+   "co": "ARTE"
+  },
+  {
+   "id": "microsoft-details-ai-assisted-isp-1202",
+   "k": "inc",
+   "t": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TEL",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3a51881186"
+   ],
+   "sw": "PHP"
+  },
+  {
+   "id": "breachforums-2026-711-462-accounts-1202",
+   "k": "inc",
+   "t": "BreachForums (2026): 711,462 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly . The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes. Data: Email addresses, Forum posts, Passwords, Private messages, Usernames.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1e5c66d669"
+   ],
+   "co": "BreachForums (2026)"
+  },
+  {
+   "id": "osaic-wealth-data-breach-affects-1202",
+   "k": "inc",
+   "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r09d7315346",
+    "r2ac7b84310"
+   ]
+  },
+  {
+   "id": "fca-chief-warns-uk-financial-1202",
+   "k": "inc",
+   "t": "FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "FCA boss Nikhil Rathi has compared the threat of AI-powered cyber-attacks to that facing the UK in 1939",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra96c864d18"
+   ]
+  },
+  {
+   "id": "uk-s-hardest-ai-hacking-1202",
+   "k": "inc",
+   "t": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI).",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb396e33bbb"
+   ]
+  },
+  {
+   "id": "novee-infrastructure-pentesting-maps-whether-1202",
+   "k": "inc",
+   "t": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach. The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw. A…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r21f0446f40"
+   ]
+  },
+  {
+   "id": "proliance-surgeons-omni-insurance-data-1202",
+   "k": "inc",
+   "t": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc0a83b3421"
+   ]
+  },
+  {
+   "id": "cyberstrikeai-used-to-compromise-isp-1202",
+   "k": "inc",
+   "t": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TEL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4780484628",
+    "ra496ac4bfb"
+   ],
+   "sw": "PHP"
+  },
+  {
+   "id": "hpe-patches-two-10-0-1202",
+   "k": "inc",
+   "t": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbe3ee2adc2"
+   ]
+  },
+  {
+   "id": "neural-override-the-evolution-of-1202",
+   "k": "inc",
+   "t": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai",
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5ff0b7e6e1"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "russian-hackers-target-kyiv-electric-1202",
+   "k": "inc",
+   "t": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "sev": "crit",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "IND",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Russian hackers targeted the website of Kyiv’s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine’s energy infrastructure.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r67b632145e"
+   ],
+   "co": "Kyiv"
+  },
+  {
+   "id": "pcloud-confirms-hackers-accessed-encrypted-1202",
+   "k": "inc",
+   "t": "pCloud confirms hackers accessed encrypted password vaults",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "reec77e5451"
+   ]
+  },
+  {
+   "id": "accenture-foxconn-confirm-breaches-after-1202",
+   "k": "inc",
+   "t": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1264dbf91a"
+   ]
+  },
+  {
+   "id": "foxconn-confirms-security-breach-after-1202",
+   "k": "inc",
+   "t": "Foxconn confirms security breach after hackers demand $15 million",
+   "sev": "crit",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r57a9850fb8"
+   ],
+   "co": "Foxconn"
+  },
+  {
+   "id": "autonomous-ai-attack-targeted-perplexity-1202",
+   "k": "inc",
+   "t": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7505260436"
+   ]
+  },
+  {
+   "id": "perspectives-on-the-cryptographic-threat-1202",
+   "k": "inc",
+   "t": "Perspectives on the Cryptographic Threat Horizon",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd872f2acc5"
+   ]
+  },
+  {
+   "id": "enterprise-ransom-demands-nearly-double-1203",
+   "k": "inc",
+   "t": "Enterprise ransom demands nearly double with median hitting $2 million",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-03",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Enterprises recovered from ransomware faster for the second year in a row, and more used backups to restore encrypted data. Attackers encrypted data in more than half of enterprise incidents, according to Sophos’s The State of Ransomware in Enterprise 2026 report. Just over half of the enterprises that disclosed both the ransom demand and the payment paid less than attackers initially asked for. Compromised…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r905f3d1b94"
+   ]
+  },
+  {
+   "id": "30-years-of-change-one-1203",
+   "k": "inc",
+   "t": "30 years of change. One credential still leads",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-03",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "CISSP was created in 1994. Since then, the industry has lived through Y2K, the dot-com crash, the rise of cloud computing, ransomware and now AI. Through all of it, CISSP has endured, and so have the professionals who hold it. CISSP (Certified Information Systems Security Professional) from ISC2 is widely regarded as the gold standard in cybersecurity. It is far more than a few letters to add after your name on a…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2a44dbc0dd"
+   ]
+  },
+  {
+   "id": "a-ciso-walks-through-executive-1203",
+   "k": "inc",
+   "t": "A CISO walks through executive incident response hour by hour",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-03",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In this Help Net Security video, Mario DiNatale, CISO at Odyssey Group, walks through a simulated cyberattack hour by hour from the CISO’s seat. The story starts days before the attack, when rising tensions between two countries lead the company to put its trans-attack plan into action: limiting vendor access, holding software updates, and checking offline backups. When a trusted vendor update brings in what looks…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9c6ad30951"
+   ]
+  }
+ ]
+}
