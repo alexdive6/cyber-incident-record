@@ -1,0 +1,1208 @@
+{
+ "meta": {
+  "edition": "2026-12-04",
+  "prev": "2026-12-03",
+  "compiled": "2026-12-04T10:39-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-05T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "rejetto-http-file-server-hfs-1130",
+   "drupal-core-1127",
+   "hewlett-packard-enterprise-hpe-juniper-1125",
+   "critical-jetbrains-teamcity-flaw-lets-1204",
+   "vates-xen-orchestra-1125"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "acronis-acronis-backup-1203",
+  "liberty-mutual-listed-by-the-1202",
+  "autonomous-ai-hacker-targets-perplexity-1203",
+  "cyberattacks-on-ghanaian-banks-spark-1203",
+  "uk-plans-ransomware-payment-ban-1203",
+  "patches-take-weeks-here-s-1203",
+  "zero-click-attacks-in-microsoft-1203",
+  "device-code-phishing-campaign-plants-1203",
+  "github-history-exposes-two-years-1203",
+  "threatsday-ai-attacks-hit-100-1203",
+  "uk-to-ban-ransom-payments-1203",
+  "american-bar-association-battles-ai-1203",
+  "negofin-saeca-listed-by-the-1203",
+  "doordash-discloses-data-breach-caused-1203",
+  "cantorrandell-com-listed-by-the-1203",
+  "product-showcase-avo-phone-security-1204",
+  "u-k-to-ban-hospitals-1204",
+  "new-unpatched-zimbra-flaw-lets-1204",
+  "woolworths-discloses-data-breach-affecting-1204",
+  "doordash-breached-by-attackers-using-1204",
+  "hackers-now-exploiting-critical-veeam-1204",
+  "acquia-data-breach-puts-customer-1204",
+  "openemr-healthcare-software-bugs-exploited-1204",
+  "chinese-speaking-hackers-spied-on-1204",
+  "polish-public-health-institute-restricts-1204",
+  "hackers-use-820-youtube-videos-1204",
+  "texas-investigating-cyberattack-on-state-1204",
+  "vibe-hacking-ai-lowers-the-1204",
+  "in-other-news-exploited-veeam-1204"
+ ],
+ "updated": [
+  "drupal-core-1124",
+  "ransomware-attacks-surge-23-in-1125",
+  "foxconn-confirms-security-breach-after-1202",
+  "1password-customer-data-stolen-after-1125",
+  "fake-2fa-and-ai-apps-1201",
+  "outlook-desktop"
+ ],
+ "kevNew": [
+  "CVE-2026-87887"
+ ],
+ "entries": [
+  {
+   "id": "outlook-desktop",
+   "k": "flaw",
+   "t": "Microsoft Outlook desktop hash leak",
+   "cve": "CVE-2026-124194 · CVSS 6.5",
+   "sev": "high",
+   "iso": "2026-11-10",
+   "when": "10 Nov",
+   "e": "flaw",
+   "tags": [
+    "mail",
+    "human"
+   ],
+   "sum": "Opening a crafted message file makes Outlook connect to an attacker's server without its usual external-content warning, exposing the user's NTLMv2 login hash for cracking or relay. Microsoft rates it Moderate, but it was the one flaw already being exploited in a release of more than 1,000 fixes. The Preview Pane is not an attack route; the user has to open the file.",
+   "how": "A crafted message file sent to the victim. Microsoft credits Benoit Sevens working with Anthropic's Claude, and a researcher known as nono. Attackers and victims have not been named and no indicators have been shared.",
+   "tl": [
+    [
+     "Before 10 Nov",
+     "Exploited in attacks."
+    ],
+    [
+     "10 Nov",
+     "Patched in the Office update. CISA adds it to its exploited list."
+    ],
+    [
+     "24 Nov",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "4 Dec",
+     "New reporting: December 2026 Patch Tuesday forecast: Patch without unexpected downtime"
+    ]
+   ],
+   "fix": "Fixed in Office LTSC 2021 build 16.0.14334.21048 and Office LTSC 2024 build 16.0.17932.21140. Microsoft 365 Apps for Enterprise users should confirm their channel has the update. Blocking outbound SMB and NTLM to the internet removes the leak path.",
+   "s": [
+    "bcNov",
+    "csoNov",
+    "csnOut",
+    "soOut",
+    "r364b978cc5"
+   ],
+   "sec": "X",
+   "added": "2026-11-10",
+   "conf": "confirmed",
+   "reg": "GLOBAL",
+   "sw": "Microsoft Office",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "drupal-core-1124",
+   "k": "flaw",
+   "t": "Drupal Core: Remote Code Execution",
+   "sw": "Drupal Core",
+   "cve": "CVE-2026-132165",
+   "sev": "high",
+   "iso": "2026-11-24",
+   "when": "24 Nov",
+   "e": "flaw",
+   "added": "2026-11-24",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "24 Nov",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "27 Nov",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "26 Nov",
+     "New reporting: Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation"
+    ],
+    [
+     "1 Dec",
+     "New reporting: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r457c08cf27",
+    "rce6b0e4dd1",
+    "r7314e865e7"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "ransomware-attacks-surge-23-in-1125",
+   "k": "inc",
+   "t": "Ransomware Attacks Surge 23% in October Following Record Quarter",
+   "sev": "high",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The continued rise in ransomware attacks may reflect a new cyber environment, NCC Group researchers have warned",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Ransomware Attacks Hit Record Monthly High in November"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r791c47d893",
+    "re708e3ef16"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "1password-customer-data-stolen-after-1125",
+   "k": "inc",
+   "t": "1Password customer data stolen after employee GitHub account breach",
+   "sev": "high",
+   "iso": "2026-11-25",
+   "added": "2026-11-26",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An attacker who got into a 1Password employee’s corporate GitHub account went on to copy account records for some of the company’s users and source code from private repositories, the password manager maker disclosed on Wednesday. “1Password identified a security incident involving some of our backend systems,” the company wrote in a post it plans to keep updated. “On November 19, 2026, 1Password began investigating…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "26 Nov",
+     "Reported by Help Net Security"
+    ],
+    [
+     "26 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "26 Nov",
+     "Reported by The Hacker News"
+    ],
+    [
+     "4 Dec",
+     "New reporting: What We Missed: 1Password Breached Via GitHub Account"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r70f66acc3d",
+    "r69311314e8",
+    "ra0100a52ea",
+    "r420627cd7e",
+    "rb6b9a3276a"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "fake-2fa-and-ai-apps-1201",
+   "k": "inc",
+   "t": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Fake Meta Ads Manager apps in App Store stole Facebook accounts"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r55646f42a8",
+    "r8d874a183f"
+   ],
+   "sw": "Windows",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "foxconn-confirms-security-breach-after-1202",
+   "k": "inc",
+   "t": "Foxconn confirms security breach after hackers demand $15 million",
+   "sev": "crit",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r57a9850fb8",
+    "rbc8757e404"
+   ],
+   "co": "Foxconn",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "acronis-acronis-backup-1203",
+   "k": "flaw",
+   "t": "Acronis Acronis Backup: Incorrect Authorization",
+   "sw": "Acronis Acronis Backup",
+   "cve": "CVE-2026-87887 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "when": "3 Dec",
+   "e": "flaw",
+   "added": "2026-12-04",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "3 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "17 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers exploit new Acronis Backup vulnerability in the wild"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r00eb51171e",
+    "r1e6bab83f9",
+    "rf9a9baf3dd",
+    "r924e41f241"
+   ],
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "liberty-mutual-listed-by-the-1202",
+   "k": "inc",
+   "t": "Liberty Mutual listed by the Redwire ransomware group",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-04",
+   "when": "2 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The Redwire group listed Liberty Mutual (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb3b6e0685d"
+   ],
+   "co": "Liberty Mutual"
+  },
+  {
+   "id": "autonomous-ai-hacker-targets-perplexity-1203",
+   "k": "inc",
+   "t": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb504084c2a"
+   ]
+  },
+  {
+   "id": "cyberattacks-on-ghanaian-banks-spark-1203",
+   "k": "inc",
+   "t": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf4fccf13d7"
+   ]
+  },
+  {
+   "id": "uk-plans-ransomware-payment-ban-1203",
+   "k": "inc",
+   "t": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1dc62c04ec",
+    "r6e430d660a"
+   ]
+  },
+  {
+   "id": "patches-take-weeks-here-s-1203",
+   "k": "inc",
+   "t": "Patches Take Weeks, Here's What to Do Until Then",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rce0c4fb600"
+   ]
+  },
+  {
+   "id": "zero-click-attacks-in-microsoft-1203",
+   "k": "inc",
+   "t": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r63552b4885"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "device-code-phishing-campaign-plants-1203",
+   "k": "inc",
+   "t": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for…",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "4 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "raee3105fdb",
+    "r254471629b"
+   ],
+   "sw": "Microsoft 365 / Entra ID, Windows"
+  },
+  {
+   "id": "github-history-exposes-two-years-1203",
+   "k": "inc",
+   "t": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "China",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "4 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9b96157153",
+    "ree7a726909"
+   ]
+  },
+  {
+   "id": "threatsday-ai-attacks-hit-100-1203",
+   "k": "inc",
+   "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8ec3d30069"
+   ]
+  },
+  {
+   "id": "uk-to-ban-ransom-payments-1203",
+   "k": "inc",
+   "t": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6107bed1cb"
+   ]
+  },
+  {
+   "id": "american-bar-association-battles-ai-1203",
+   "k": "inc",
+   "t": "American Bar Association battles AI-powered cyberattack",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7545287f0d"
+   ]
+  },
+  {
+   "id": "negofin-saeca-listed-by-the-1203",
+   "k": "inc",
+   "t": "Negofin SAECA listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The qilin group listed Negofin SAECA (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1dbb0bb674"
+   ],
+   "co": "Negofin SAECA"
+  },
+  {
+   "id": "doordash-discloses-data-breach-caused-1203",
+   "k": "inc",
+   "t": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc7c62d4ce6"
+   ],
+   "co": "DoorDash"
+  },
+  {
+   "id": "cantorrandell-com-listed-by-the-1203",
+   "k": "inc",
+   "t": "cantorrandell.com listed by the m3rx ransomware group",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The m3rx group listed cantorrandell.com (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "3 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9d77e873ff",
+    "r603ccf5f42"
+   ],
+   "co": "cantorrandell.com, socalpay.com"
+  },
+  {
+   "id": "product-showcase-avo-phone-security-1204",
+   "k": "inc",
+   "t": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rab14d9714c"
+   ],
+   "sw": "Android"
+  },
+  {
+   "id": "u-k-to-ban-hospitals-1204",
+   "k": "inc",
+   "t": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf826bc33c8"
+   ]
+  },
+  {
+   "id": "new-unpatched-zimbra-flaw-lets-1204",
+   "k": "inc",
+   "t": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd90d73473f"
+   ],
+   "sw": "Zimbra"
+  },
+  {
+   "id": "woolworths-discloses-data-breach-affecting-1204",
+   "k": "inc",
+   "t": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "4 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re4c28b463b",
+    "rc998833ba0"
+   ],
+   "co": "Woolworths"
+  },
+  {
+   "id": "doordash-breached-by-attackers-using-1204",
+   "k": "inc",
+   "t": "DoorDash breached by attackers using AI, user data accessed",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "4 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2e80ec5e57",
+    "rccbeed83a0",
+    "rf1aaff0226"
+   ],
+   "co": "DoorDash"
+  },
+  {
+   "id": "hackers-now-exploiting-critical-veeam-1204",
+   "k": "inc",
+   "t": "Hackers now exploiting critical Veeam flaws patched in August",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Canada",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r05b2285dfd"
+   ],
+   "sw": "Veeam Backup"
+  },
+  {
+   "id": "acquia-data-breach-puts-customer-1204",
+   "k": "inc",
+   "t": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r82a2c6db01"
+   ]
+  },
+  {
+   "id": "openemr-healthcare-software-bugs-exploited-1204",
+   "k": "inc",
+   "t": "OpenEMR healthcare software bugs exploited for credential theft",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra2bf04cb13"
+   ]
+  },
+  {
+   "id": "chinese-speaking-hackers-spied-on-1204",
+   "k": "inc",
+   "t": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "China",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r22ee6d5c65"
+   ]
+  },
+  {
+   "id": "polish-public-health-institute-restricts-1204",
+   "k": "inc",
+   "t": "Polish public health institute restricts IT access after cyber incident",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Poland",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe63541689"
+   ]
+  },
+  {
+   "id": "hackers-use-820-youtube-videos-1204",
+   "k": "inc",
+   "t": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1d8e19e466"
+   ],
+   "sw": "Google Chrome"
+  },
+  {
+   "id": "texas-investigating-cyberattack-on-state-1204",
+   "k": "inc",
+   "t": "Texas investigating cyberattack on state environmental agency",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra16a22d077"
+   ],
+   "co": "Texas"
+  },
+  {
+   "id": "vibe-hacking-ai-lowers-the-1204",
+   "k": "inc",
+   "t": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r23bfdd1f01"
+   ]
+  },
+  {
+   "id": "in-other-news-exploited-veeam-1204",
+   "k": "inc",
+   "t": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Iran",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4edf83fff5"
+   ],
+   "sw": "Veeam Backup"
+  }
+ ]
+}
