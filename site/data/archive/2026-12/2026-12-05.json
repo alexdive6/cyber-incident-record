@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "edition": "2026-12-05",
+  "prev": "2026-12-04",
+  "compiled": "2026-12-05T11:04-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-06T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "ping-identity-pingidm-1204",
+   "microsoft-azure-api-management-apim-1204",
+   "rejetto-http-file-server-hfs-1130",
+   "critical-jetbrains-teamcity-flaw-lets-1204",
+   "drupal-core-1127"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "ping-identity-pingidm-1204",
+  "microsoft-azure-api-management-apim-1204",
+  "doordash-user-information-compromised-in-1204",
+  "publication-has-begun-1-5-1204",
+  "hackers-target-russia-and-belarus-1204",
+  "exposing-a-vulnerable-keycloak-server-1204",
+  "banco-de-san-juan-listed-1204",
+  "g-skill-website-hacked-to-1204",
+  "hackers-exploit-10-veeam-and-1205",
+  "gl-inet-admits-using-reverse-1205"
+ ],
+ "updated": [
+  "pacifico-com-ar-listed-by-1121"
+ ],
+ "kevNew": [
+  "CVE-2026-139934",
+  "CVE-2026-80325",
+  "CVE-2026-80326"
+ ],
+ "entries": [
+  {
+   "id": "pacifico-com-ar-listed-by-1121",
+   "k": "inc",
+   "t": "pacifico.com.ar listed by the safepay ransomware group",
+   "sev": "med",
+   "iso": "2026-11-21",
+   "added": "2026-11-22",
+   "when": "21 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The safepay group listed pacifico.com.ar (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Nov",
+     "New reporting: fiwealth.com listed by the incransom ransomware group"
+    ],
+    [
+     "5 Dec",
+     "New reporting: marinercapital.com listed by the Scarlettgroup ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcf3876882f",
+    "rf06b5c91ed",
+    "rba64377848"
+   ],
+   "co": "pacifico.com.ar",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "ping-identity-pingidm-1204",
+   "k": "flaw",
+   "t": "Ping Identity PingIDM: Improper Preservation of Permissions",
+   "sw": "Ping Identity PingIDM",
+   "cve": "CVE-2026-80326 · CVE-2026-80325 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-04",
+   "when": "4 Dec",
+   "e": "flaw",
+   "added": "2026-12-05",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "4 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "7 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "5 Dec",
+     "New reporting: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "ra1ce6eda0f"
+   ],
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "microsoft-azure-api-management-apim-1204",
+   "k": "flaw",
+   "t": "Microsoft Azure API Management (APIM): Azure API Management Incorrect Authorization",
+   "sw": "Microsoft Azure API Management (APIM)",
+   "cve": "CVE-2026-139934 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-04",
+   "when": "4 Dec",
+   "e": "flaw",
+   "added": "2026-12-05",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "4 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "7 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "doordash-user-information-compromised-in-1204",
+   "k": "inc",
+   "t": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "4 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rccbeed83a0",
+    "r8c7df99845"
+   ]
+  },
+  {
+   "id": "publication-has-begun-1-5-1204",
+   "k": "inc",
+   "t": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Publication Has Begun: 1.5 Million Files From a Large US Insurance Company (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r93cba4cb99",
+    "r1a19182518"
+   ],
+   "co": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company, Pantaenius Yacht Insurance"
+  },
+  {
+   "id": "hackers-target-russia-and-belarus-1204",
+   "k": "inc",
+   "t": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7609e1ac96"
+   ]
+  },
+  {
+   "id": "exposing-a-vulnerable-keycloak-server-1204",
+   "k": "inc",
+   "t": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8d50f43382"
+   ]
+  },
+  {
+   "id": "banco-de-san-juan-listed-1204",
+   "k": "inc",
+   "t": "Banco de San Juan listed by the thegentlemen ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The thegentlemen group listed Banco de San Juan (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9395d890f9"
+   ],
+   "co": "Banco de San Juan"
+  },
+  {
+   "id": "g-skill-website-hacked-to-1204",
+   "k": "inc",
+   "t": "G.SKILL website hacked to distribute malware in software downloads",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r524e2ebfc0"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "hackers-exploit-10-veeam-and-1205",
+   "k": "inc",
+   "t": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "sev": "med",
+   "iso": "2026-12-05",
+   "added": "2026-12-05",
+   "when": "5 Dec",
+   "where": "Canada",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "5 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd4d78b4095"
+   ],
+   "sw": "Veeam Backup"
+  },
+  {
+   "id": "gl-inet-admits-using-reverse-1205",
+   "k": "inc",
+   "t": "GL.iNet admits using reverse shells on routers during breach response",
+   "sev": "high",
+   "iso": "2026-12-05",
+   "added": "2026-12-05",
+   "when": "5 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "5 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3a40f2d15c"
+   ],
+   "co": "GL.iNet"
+  }
+ ]
+}
