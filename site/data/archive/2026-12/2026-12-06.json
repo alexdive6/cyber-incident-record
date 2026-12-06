@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "edition": "2026-12-06",
+  "prev": "2026-12-05",
+  "compiled": "2026-12-06T11:07-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-07T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "ping-identity-pingidm-1204",
+   "microsoft-azure-api-management-apim-1204",
+   "rejetto-http-file-server-hfs-1130",
+   "critical-jetbrains-teamcity-flaw-lets-1204",
+   "drupal-core-1127"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "fbi-warns-hackers-are-using-1205",
+  "mixpanel-discloses-new-security-breach-1205",
+  "monash-ivf-data-breach-exposes-1206"
+ ],
+ "updated": [],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "fbi-warns-hackers-are-using-1205",
+   "k": "inc",
+   "t": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "sev": "med",
+   "iso": "2026-12-05",
+   "added": "2026-12-06",
+   "when": "5 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "5 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "radfec11ac3"
+   ]
+  },
+  {
+   "id": "mixpanel-discloses-new-security-breach-1205",
+   "k": "inc",
+   "t": "Mixpanel discloses new security breach impacting customers",
+   "sev": "high",
+   "iso": "2026-12-05",
+   "added": "2026-12-06",
+   "when": "5 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "5 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8483b13783"
+   ],
+   "co": "Mixpanel"
+  },
+  {
+   "id": "monash-ivf-data-breach-exposes-1206",
+   "k": "inc",
+   "t": "Monash IVF data breach exposes fertility, patient data",
+   "sev": "high",
+   "iso": "2026-12-06",
+   "added": "2026-12-06",
+   "when": "6 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3873e33ee2"
+   ],
+   "co": "Monash IVF"
+  }
+ ]
+}
