@@ -1,0 +1,882 @@
+{
+ "meta": {
+  "edition": "2026-12-08",
+  "prev": "2026-12-07",
+  "compiled": "2026-12-08T14:16-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-09T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "microsoft-exchange-server-1207",
+   "ping-identity-pingidm-1204",
+   "microsoft-azure-api-management-apim-1204",
+   "critical-jetbrains-teamcity-flaw-lets-1204",
+   "n-a-1202"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "n-a-1202",
+  "maerki-baumann-co-ag-listed-1207",
+  "hackers-exploit-nvidia-driver-flaws-1207",
+  "fortra-revokes-all-cobalt-strike-1208",
+  "woolworths-shuts-down-website-online-1208",
+  "south-african-port-giant-transnet-1208",
+  "nestle-investigating-potential-cyberattack-as-1208",
+  "woolworths-australia-website-offline-following-1208",
+  "5-ai-attacks-of-2026-1208",
+  "south-africa-s-ports-operator-1208",
+  "cloud-infra-provider-latitude-shuts-1208",
+  "hashicorp-restricts-software-releases-following-1208",
+  "nyc-pension-fund-says-vendor-1208",
+  "when-there-is-no-patch-1208",
+  "farm-equipment-giant-agco-reports-1208",
+  "cyberattacks-on-our-food-supply-1208",
+  "nestl-investigates-cyberattack-claimed-by-1208",
+  "australian-postal-service-hack-impacts-1208",
+  "microsoft-december-2026-patch-tuesday-1208"
+ ],
+ "updated": [
+  "iqstel-inc-iqst-reports-a-1119",
+  "microsoft-exchange-server-1207",
+  "battery-giant-lg-energy-solution-1207",
+  "hackers-flood-hugging-face-and-1201",
+  "new-balance-japan-discloses-cyber-1130",
+  "cisa-orders-federal-agencies-to-1201",
+  "attackers-exploit-critical-microsoft-exchange-1207"
+ ],
+ "kevNew": [
+  "CVE-2025-52913"
+ ],
+ "entries": [
+  {
+   "id": "iqstel-inc-iqst-reports-a-1119",
+   "k": "inc",
+   "t": "iQSTEL Inc  (IQST) reports a material cybersecurity incident to the SEC",
+   "sev": "high",
+   "iso": "2026-11-19",
+   "added": "2026-11-21",
+   "when": "19 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "iQSTEL Inc  (IQST) filed a Form 8-K under Item 1.05, the item US-listed companies use for a cybersecurity incident they judge material.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Nov",
+     "Reported by SEC"
+    ],
+    [
+     "25 Nov",
+     "New reporting: KAVILCO INC/WA/ reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "8 Dec",
+     "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb6df6880b9",
+    "r1f63dfa342",
+    "r6ffb05aee3"
+   ],
+   "co": "iQSTEL Inc",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "new-balance-japan-discloses-cyber-1130",
+   "k": "inc",
+   "t": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Japan",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Australia Post discloses data breach affecting 5 million customers"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3d03f6e1f1",
+    "r1163ce3ad3",
+    "ra1f031812a"
+   ],
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "hackers-flood-hugging-face-and-1201",
+   "k": "inc",
+   "t": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Hackers flood GitHub with fake Windows apps to spread infostealers"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r31d74a7dcc",
+    "r6f738bba59"
+   ],
+   "sw": "Windows",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "cisa-orders-federal-agencies-to-1201",
+   "k": "inc",
+   "t": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "sev": "med",
+   "iso": "2026-12-01",
+   "added": "2026-12-01",
+   "when": "1 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "1 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "8 Dec",
+     "New reporting: CISA orders feds to mitigate exploited Exchange flaw by Thursday"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r574375ba0b",
+    "r85e6e5cbc3"
+   ],
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "microsoft-exchange-server-1207",
+   "k": "flaw",
+   "t": "Microsoft Exchange Server: Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)",
+   "sw": "Microsoft Exchange Server",
+   "cve": "CVE-2026-145693 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-07",
+   "when": "7 Dec",
+   "e": "flaw",
+   "added": "2026-12-07",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "7 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "10 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "7 Dec",
+     "New reporting: New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r21cec63788",
+    "rbd7c44a808",
+    "rdb9c48056c",
+    "rc978a66bfa",
+    "r582007a8ab",
+    "re625dc42ba",
+    "r3da0b34c80"
+   ],
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "battery-giant-lg-energy-solution-1207",
+   "k": "inc",
+   "t": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "sev": "crit",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "7 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "8 Dec",
+     "New reporting: LG Energy Solution cyberattack disrupts global production"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4df7c60d90",
+    "rcc94864bdd",
+    "r5d46b3dd2d",
+    "r723b6ba42d"
+   ],
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "attackers-exploit-critical-microsoft-exchange-1207",
+   "k": "inc",
+   "t": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re625dc42ba",
+    "re6916d1668"
+   ],
+   "sw": "Microsoft Exchange Server, Microsoft Outlook",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "n-a-1202",
+   "k": "flaw",
+   "t": "n/a : Exploited flaw (ENISA)",
+   "sw": "n/a",
+   "cve": "CVE-2025-52913 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-02",
+   "when": "2 Dec",
+   "e": "flaw",
+   "added": "2026-12-02",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 9.8 SP2 (9.8.2.12) could allow an unauthenticated attacker to conduct a path traversal attack due to insufficient input validation. A successful exploit could allow unauthorized access, enabling the attacker to view, corrupt, or delete users' data and system configurations.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "2 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "maerki-baumann-co-ag-listed-1207",
+   "k": "inc",
+   "t": "Maerki Baumann & Co. AG listed by the incransom ransomware group",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-08",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The incransom group listed Maerki Baumann & Co. AG (Financial Services, CH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r80e2c690b5"
+   ],
+   "co": "Maerki Baumann & Co. AG"
+  },
+  {
+   "id": "hackers-exploit-nvidia-driver-flaws-1207",
+   "k": "inc",
+   "t": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "sev": "high",
+   "iso": "2026-12-07",
+   "added": "2026-12-08",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcf2ee3bf2e"
+   ]
+  },
+  {
+   "id": "fortra-revokes-all-cobalt-strike-1208",
+   "k": "inc",
+   "t": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "8 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "8 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb2fc4fa53f",
+    "rec7a6d5c12",
+    "r7553aa3096"
+   ]
+  },
+  {
+   "id": "woolworths-shuts-down-website-online-1208",
+   "k": "inc",
+   "t": "Woolworths shuts down website, online shopping after new breach",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdc67830f29"
+   ]
+  },
+  {
+   "id": "south-african-port-giant-transnet-1208",
+   "k": "inc",
+   "t": "South African Port Giant Transnet Reboots After Malware Incident",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "LOG",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Transnet declared a major incident impacting its NAVIS terminal operating system",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r534e36ac71"
+   ]
+  },
+  {
+   "id": "nestle-investigating-potential-cyberattack-as-1208",
+   "k": "inc",
+   "t": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r00032581ff"
+   ]
+  },
+  {
+   "id": "woolworths-australia-website-offline-following-1208",
+   "k": "inc",
+   "t": "Woolworths Australia Website Offline Following Suspected Cyber Incident",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Woolworths has taken its website offline and paused its loyalty program following a suspected cyber-attack, with investigations ongoing",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9f818bbe88"
+   ]
+  },
+  {
+   "id": "5-ai-attacks-of-2026-1208",
+   "k": "inc",
+   "t": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6e42c3d280"
+   ]
+  },
+  {
+   "id": "south-africa-s-ports-operator-1208",
+   "k": "inc",
+   "t": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "LOG",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "8 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8c1a9f3f74",
+    "rfc4eb83ff2"
+   ]
+  },
+  {
+   "id": "cloud-infra-provider-latitude-shuts-1208",
+   "k": "inc",
+   "t": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4097a3143"
+   ]
+  },
+  {
+   "id": "hashicorp-restricts-software-releases-following-1208",
+   "k": "inc",
+   "t": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The company says no published releases were compromised, but the researcher behind the analysis says the intrusion likely continued beyond GitHub.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "8 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb31430f592",
+    "rb06df45175"
+   ]
+  },
+  {
+   "id": "nyc-pension-fund-says-vendor-1208",
+   "k": "inc",
+   "t": "NYC pension fund says vendor incident exposed member data",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ransom",
+    "vendor"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd87fe05e77"
+   ]
+  },
+  {
+   "id": "when-there-is-no-patch-1208",
+   "k": "inc",
+   "t": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r02d9e4e032"
+   ]
+  },
+  {
+   "id": "farm-equipment-giant-agco-reports-1208",
+   "k": "inc",
+   "t": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "sev": "crit",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r96005a4e35"
+   ]
+  },
+  {
+   "id": "cyberattacks-on-our-food-supply-1208",
+   "k": "inc",
+   "t": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red639c0bb8"
+   ]
+  },
+  {
+   "id": "nestl-investigates-cyberattack-claimed-by-1208",
+   "k": "inc",
+   "t": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Switzerland",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4adf45fc6"
+   ],
+   "co": "Nestlé"
+  },
+  {
+   "id": "australian-postal-service-hack-impacts-1208",
+   "k": "inc",
+   "t": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "LOG",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf5bcae1797"
+   ]
+  },
+  {
+   "id": "microsoft-december-2026-patch-tuesday-1208",
+   "k": "inc",
+   "t": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2ce83e887d"
+   ]
+  }
+ ]
+}
