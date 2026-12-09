@@ -1,0 +1,1301 @@
+{
+ "meta": {
+  "edition": "2026-12-09",
+  "prev": "2026-12-08",
+  "compiled": "2026-12-09T16:59-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-10T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "f5-big-ip-apm-1209",
+   "microsoft-net-framework-1209",
+   "microsoft-exchange-server-1207",
+   "iis2bleed-researchers-turn-7-5-1209",
+   "ping-identity-pingidm-1204"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "linux-kernel-1209",
+  "meta-platforms-whatsapp-1209",
+  "f5-big-ip-apm-1209",
+  "f5-ai-guardrails-and-red-1209",
+  "microsoft-net-framework-1209",
+  "cisco-secure-email-gateway-1209",
+  "australia-post-breach-hits-five-1208",
+  "creekmurwealth-com-listed-by-the-1208",
+  "extendthemes-supply-chain-attack-creates-1208",
+  "insecure-vibe-coded-mcp-servers-1208",
+  "agco-cyberattack-disrupts-manufacturing-delays-1208",
+  "south-korea-singapore-hong-kong-1208",
+  "microsoft-patches-record-1-329-1209",
+  "ivanti-warns-of-max-severity-1209",
+  "cyberattacks-hit-several-munich-re-1209",
+  "emperador-ransomware-uses-new-systemkiller-1209",
+  "emerging-ransomware-gang-uses-custom-1209",
+  "hackers-poison-wordpress-plugin-notification-1209",
+  "chrome-firefox-updates-patch-387-1209",
+  "sophos-offers-kernel-level-security-1209",
+  "zscaler-gives-security-teams-a-1209",
+  "pomeroy-s-smartcyber-pairs-ai-1209",
+  "hackers-stockpiled-hundreds-of-github-1209",
+  "chinese-open-weight-ai-model-1209",
+  "japanese-opposition-party-discloses-data-1209",
+  "international-bank-of-commerce-says-1209",
+  "barclays-plc-listed-by-the-1209",
+  "clickfix-attacks-install-opencode-ai-1209",
+  "bare-metal-host-latitude-sh-1209",
+  "nemesiis-is-living-up-to-1209"
+ ],
+ "updated": [
+  "iqstel-inc-iqst-reports-a-1119",
+  "fortra-revokes-all-cobalt-strike-1208",
+  "attackers-exploit-critical-microsoft-exchange-1207",
+  "microsoft-december-2026-patch-tuesday-1208",
+  "ai-assisted-hacker-breaches-apereo-1207",
+  "uk-s-long-awaited-national-1125",
+  "woolworths-shuts-down-website-online-1208",
+  "suspected-vietnam-linked-hackers-target-1127"
+ ],
+ "kevNew": [
+  "CVE-2026-23871",
+  "CVE-2026-52910",
+  "CVE-2026-142748",
+  "CVE-2026-145717",
+  "CVE-2026-144435",
+  "CVE-2026-131530"
+ ],
+ "entries": [
+  {
+   "id": "iqstel-inc-iqst-reports-a-1119",
+   "k": "inc",
+   "t": "iQSTEL Inc  (IQST) reports a material cybersecurity incident to the SEC",
+   "sev": "high",
+   "iso": "2026-11-19",
+   "added": "2026-11-21",
+   "when": "19 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "iQSTEL Inc  (IQST) filed a Form 8-K under Item 1.05, the item US-listed companies use for a cybersecurity incident they judge material.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Nov",
+     "Reported by SEC"
+    ],
+    [
+     "25 Nov",
+     "New reporting: KAVILCO INC/WA/ reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "8 Dec",
+     "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "9 Dec",
+     "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb6df6880b9",
+    "r1f63dfa342",
+    "r6ffb05aee3",
+    "r8bac52ba8a"
+   ],
+   "co": "iQSTEL Inc",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "uk-s-long-awaited-national-1125",
+   "k": "inc",
+   "t": "UK’s long-awaited National Cyber Action Plan delayed until December",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-26",
+   "when": "25 Nov",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by The Record"
+    ],
+    [
+     "9 Dec",
+     "New reporting: UK Government Unveils National Cyber Action Plan with Urgent Call to Action"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc0ff4a7ff7",
+    "r84bc48bc4b"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "suspected-vietnam-linked-hackers-target-1127",
+   "k": "inc",
+   "t": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "sev": "med",
+   "iso": "2026-11-27",
+   "added": "2026-11-27",
+   "when": "27 Nov",
+   "where": "China",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "GOV",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Nov",
+     "Reported by The Hacker News"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf01224df1f",
+    "r9bb4bb039a"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "attackers-exploit-critical-microsoft-exchange-1207",
+   "k": "inc",
+   "t": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re625dc42ba",
+    "re6916d1668",
+    "ra1a2256693"
+   ],
+   "sw": "Microsoft Exchange Server, Microsoft Outlook",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "ai-assisted-hacker-breaches-apereo-1207",
+   "k": "inc",
+   "t": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "sev": "high",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "9 Dec",
+     "New reporting: AI-assisted hackers stole auth secrets in Apereo CAS attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd045c31613",
+    "rdfc49212c9"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "fortra-revokes-all-cobalt-strike-1208",
+   "k": "inc",
+   "t": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "8 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "8 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb2fc4fa53f",
+    "rec7a6d5c12",
+    "r7553aa3096",
+    "rabac472325",
+    "r9fd100ddc5",
+    "r06df7ce7ac"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "woolworths-shuts-down-website-online-1208",
+   "k": "inc",
+   "t": "Woolworths shuts down website, online shopping after new breach",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Woolworths halts online shopping after second cyberattack, customer data offered on dark web"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdc67830f29",
+    "r8ea07d2f6c"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "microsoft-december-2026-patch-tuesday-1208",
+   "k": "inc",
+   "t": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2ce83e887d",
+    "r69d7bd5c16",
+    "r7b2ff2109b",
+    "r089b2bbca6",
+    "re686b76762",
+    "r71c5144466"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "linux-kernel-1209",
+   "k": "flaw",
+   "t": "Linux Kernel: BPF Reuseport Race Condition",
+   "sw": "Linux Kernel",
+   "cve": "CVE-2026-52910 · CVSS 7.8",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "meta-platforms-whatsapp-1209",
+   "k": "flaw",
+   "t": "Meta Platforms WhatsApp: Improper Input Validation",
+   "sw": "Meta Platforms WhatsApp",
+   "cve": "CVE-2026-23871 · CVSS 3.5",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "23 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "f5-big-ip-apm-1209",
+   "k": "flaw",
+   "t": "F5 BIG-IP APM: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+   "sw": "F5 BIG-IP APM",
+   "cve": "CVE-2026-145717 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "f5-ai-guardrails-and-red-1209",
+   "k": "flaw",
+   "t": "F5 AI Guardrails and Red Team: Server-Side Request Forgery",
+   "sw": "F5 AI Guardrails and Red Team",
+   "cve": "CVE-2026-144435 · CVSS 8.5",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "23 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65"
+   ],
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "cisco-secure-email-gateway-1209",
+   "k": "flaw",
+   "t": "Cisco Secure Email Gateway: Improper Neutralization of Directives in Dynamically Evaluated Code",
+   "sw": "Cisco Secure Email Gateway",
+   "cve": "CVE-2026-131530 · CVSS 6.5",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "australia-post-breach-hits-five-1208",
+   "k": "inc",
+   "t": "Australia Post Breach Hits Five Million Customers and Staff",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The hackers accessed personal, contact, and employment information, but no banking or credit card details.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "9 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra1f031812a",
+    "rced844d08b"
+   ]
+  },
+  {
+   "id": "creekmurwealth-com-listed-by-the-1208",
+   "k": "inc",
+   "t": "creekmurwealth.com listed by the BrainCipher ransomware group",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The BrainCipher group listed builderscapital.com (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "8 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r809b3cd43f",
+    "r2ddfc5d91b"
+   ],
+   "co": "creekmurwealth.com, builderscapital.com"
+  },
+  {
+   "id": "extendthemes-supply-chain-attack-creates-1208",
+   "k": "inc",
+   "t": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2bc4ae3d49"
+   ],
+   "sw": "WordPress"
+  },
+  {
+   "id": "insecure-vibe-coded-mcp-servers-1208",
+   "k": "inc",
+   "t": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5433e1a1"
+   ]
+  },
+  {
+   "id": "agco-cyberattack-disrupts-manufacturing-delays-1208",
+   "k": "inc",
+   "t": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "sev": "crit",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r22e2fb28a2"
+   ],
+   "co": "AGCO"
+  },
+  {
+   "id": "south-korea-singapore-hong-kong-1208",
+   "k": "inc",
+   "t": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbc27b9dab8"
+   ]
+  },
+  {
+   "id": "microsoft-patches-record-1-329-1209",
+   "k": "inc",
+   "t": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r694b664bac"
+   ],
+   "sw": "Microsoft SharePoint, Windows"
+  },
+  {
+   "id": "ivanti-warns-of-max-severity-1209",
+   "k": "inc",
+   "t": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "9 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb71f0a258b",
+    "r406fce11da"
+   ],
+   "co": "Ivanti"
+  },
+  {
+   "id": "cyberattacks-hit-several-munich-re-1209",
+   "k": "inc",
+   "t": "Cyberattacks Hit Several Munich Re Group Companies",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf4b69977e7"
+   ]
+  },
+  {
+   "id": "emperador-ransomware-uses-new-systemkiller-1209",
+   "k": "inc",
+   "t": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r53ea0e9884"
+   ]
+  },
+  {
+   "id": "emerging-ransomware-gang-uses-custom-1209",
+   "k": "inc",
+   "t": "Emerging ransomware gang uses custom tool to take out security software",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5a0a59c355"
+   ]
+  },
+  {
+   "id": "hackers-poison-wordpress-plugin-notification-1209",
+   "k": "inc",
+   "t": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1726a447b5"
+   ],
+   "sw": "WordPress plugin"
+  },
+  {
+   "id": "chrome-firefox-updates-patch-387-1209",
+   "k": "inc",
+   "t": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra2e151f550"
+   ],
+   "sw": "Google Chrome"
+  },
+  {
+   "id": "sophos-offers-kernel-level-security-1209",
+   "k": "inc",
+   "t": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r18383c4a99"
+   ]
+  },
+  {
+   "id": "zscaler-gives-security-teams-a-1209",
+   "k": "inc",
+   "t": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information wherever they operate, giving organizations a unified way to secure AI agents and sensitive data. AI…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3c864908c3"
+   ]
+  },
+  {
+   "id": "pomeroy-s-smartcyber-pairs-ai-1209",
+   "k": "inc",
+   "t": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7153762318"
+   ]
+  },
+  {
+   "id": "hackers-stockpiled-hundreds-of-github-1209",
+   "k": "inc",
+   "t": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious repositories across more than 350 accounts,” wrote Socket’s Brian Baskin, the author of the analysis. The company grouped the lures into 220 families and says its…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2d225fb863"
+   ]
+  },
+  {
+   "id": "chinese-open-weight-ai-model-1209",
+   "k": "inc",
+   "t": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r73e090e83b"
+   ]
+  },
+  {
+   "id": "japanese-opposition-party-discloses-data-1209",
+   "k": "inc",
+   "t": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Japan",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9cd4fda425"
+   ]
+  },
+  {
+   "id": "international-bank-of-commerce-says-1209",
+   "k": "inc",
+   "t": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rccc788a835"
+   ]
+  },
+  {
+   "id": "barclays-plc-listed-by-the-1209",
+   "k": "inc",
+   "t": "Barclays PLC listed by the N0n ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45ef8781de"
+   ],
+   "co": "Barclays PLC"
+  },
+  {
+   "id": "clickfix-attacks-install-opencode-ai-1209",
+   "k": "inc",
+   "t": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rec4d3306f1"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "bare-metal-host-latitude-sh-1209",
+   "k": "inc",
+   "t": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc85185f570"
+   ]
+  },
+  {
+   "id": "nemesiis-is-living-up-to-1209",
+   "k": "inc",
+   "t": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r29ae645734"
+   ]
+  }
+ ]
+}
