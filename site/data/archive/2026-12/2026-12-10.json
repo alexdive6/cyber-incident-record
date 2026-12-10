@@ -1,0 +1,1379 @@
+{
+ "meta": {
+  "edition": "2026-12-10",
+  "prev": "2026-12-09",
+  "compiled": "2026-12-10T18:43-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-11T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "fortinet-fortianalyzer-and-fortimanager-1210",
+   "jetbrains-teamcity-1210",
+   "f5-big-ip-apm-1209",
+   "iis2bleed-researchers-turn-7-5-1209",
+   "microsoft-net-framework-1209"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "fortinet-fortianalyzer-and-fortimanager-1210",
+  "jetbrains-teamcity-1210",
+  "microsoft-windows-1210",
+  "palo-alto-networks-pan-os-1210",
+  "parolapara-elektronik-para-ve-deme-1209",
+  "hashicorp-confirms-terraform-cloud-breach-1209",
+  "attackers-target-ivanti-itsm-just-1210",
+  "texas-maryland-confirm-cyber-incidents-1210",
+  "hirundo-s-activationguard-detects-prompt-1210",
+  "from-edge-appliances-to-fileless-1210",
+  "hackers-turn-opencode-ai-coding-1210",
+  "nestl-confirms-cyber-incident-affecting-1210",
+  "glucose-monitor-bugs-could-open-1210",
+  "ransomware-attacks-up-60-despite-1210",
+  "ai-attacks-hit-at-least-1210",
+  "data-breaches-drive-price-hikes-1210",
+  "itrs-adds-conversational-incident-investigation-1210",
+  "crypto-exchange-listed-by-the-1210",
+  "nestl-confirms-cyberattack-impacting-customer-1210",
+  "major-australian-grocery-chain-takes-1210",
+  "top-house-dem-accuses-fbi-1210",
+  "raskin-demands-answers-from-fbi-1210",
+  "threat-hunting-with-wazuh-finding-1210",
+  "threatsday-nvidia-zero-click-rce-1210",
+  "at-least-7-state-unemployment-1210",
+  "sharing-isn-t-caring-break-1210",
+  "shinyhunters-fbi-breach-exposed-sensitive-1210",
+  "microsoft-releases-emergency-patch-for-1210",
+  "researchers-trick-offensive-ai-agents-1210"
+ ],
+ "updated": [
+  "barclays-plc-listed-by-the-1209",
+  "microsoft-net-framework-1209",
+  "cisco-secure-email-gateway-1209",
+  "f5-ai-guardrails-and-red-1209",
+  "critical-pingidm-vulnerabilities-exploited-in-1207",
+  "lockebridge-capital-partners-listed-by-1126",
+  "nestl-investigates-cyberattack-claimed-by-1208",
+  "emperador-ransomware-uses-new-systemkiller-1209",
+  "breachforums-2026-711-462-accounts-1202",
+  "palo-alto-networks-patches-fragnesia-1125",
+  "exposed-server-reveals-rhysida-affiliate-1130"
+ ],
+ "kevNew": [
+  "CVE-2026-136858",
+  "CVE-2026-147577",
+  "CVE-2026-0342",
+  "CVE-2026-105519"
+ ],
+ "entries": [
+  {
+   "id": "palo-alto-networks-patches-fragnesia-1125",
+   "k": "inc",
+   "t": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "China",
+   "e": "flaw",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "A China-linked hacking group chained PHP2Shell with Fragnesia in AI-assisted attacks that hit 25 servers.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks"
+    ],
+    [
+     "10 Dec",
+     "New reporting: New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6a20b92f56",
+    "r50a53afadc",
+    "r1b4ba6ffeb"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "lockebridge-capital-partners-listed-by-1126",
+   "k": "inc",
+   "t": "LockeBridge Capital Partners listed by the PixelLeaks ransomware group",
+   "sev": "med",
+   "iso": "2026-11-26",
+   "added": "2026-11-27",
+   "when": "26 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The PixelLeaks group listed Keyes Financial Strategies Inc. (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Pacific Capital listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9d001d30a8",
+    "r2f797b494e",
+    "r79b1b13400",
+    "r04869416e3"
+   ],
+   "co": "LockeBridge Capital Partners, MHC Financial Inc, Keyes Financial Strategies Inc.",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "exposed-server-reveals-rhysida-affiliate-1130",
+   "k": "inc",
+   "t": "Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5059ec0f3c",
+    "r2a67482d8c"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "breachforums-2026-711-462-accounts-1202",
+   "k": "inc",
+   "t": "BreachForums (2026): 711,462 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-02",
+   "added": "2026-12-03",
+   "when": "2 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly . The data included 711k unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages. Registered user records also included usernames and Argon2 password hashes. Data: Email addresses, Forum posts, Passwords, Private messages, Usernames.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by HIBP"
+    ],
+    [
+     "10 Dec",
+     "New reporting: BreachForums (breached.st): 330,428 accounts in a verified breach"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1e5c66d669",
+    "rf75f8f459a"
+   ],
+   "co": "BreachForums (2026)",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "critical-pingidm-vulnerabilities-exploited-in-1207",
+   "k": "inc",
+   "t": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rade8d39d12",
+    "r5e146d23aa"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "nestl-investigates-cyberattack-claimed-by-1208",
+   "k": "inc",
+   "t": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Switzerland",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Nestlé confirms data breach after two hacking groups claim responsibility"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4adf45fc6",
+    "re4915617cb"
+   ],
+   "co": "Nestlé",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "f5-ai-guardrails-and-red-1209",
+   "k": "flaw",
+   "t": "F5 AI Guardrails and Red Team: Server-Side Request Forgery",
+   "sw": "F5 AI Guardrails and Red Team",
+   "cve": "CVE-2026-144435 · CVSS 8.5",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "23 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "rd9556e3858"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ],
+    [
+     "10 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exploitation of NemesIIS .NET Framework Flaw Surges"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65",
+    "r96c47fcb07",
+    "r29ae645734",
+    "r050ac2fef7",
+    "re25416299e",
+    "ree5320adac",
+    "rf1a870ee65",
+    "r1cd8bdcd92",
+    "r913a412e7d"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "cisco-secure-email-gateway-1209",
+   "k": "flaw",
+   "t": "Cisco Secure Email Gateway: Improper Neutralization of Directives in Dynamically Evaluated Code",
+   "sw": "Cisco Secure Email Gateway",
+   "cve": "CVE-2026-131530 · CVSS 6.5",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "10 Dec",
+     "New reporting: Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r226662514f",
+    "r421b0cb417",
+    "rc7bf1a67ef",
+    "r699fb1c831"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "emperador-ransomware-uses-new-systemkiller-1209",
+   "k": "inc",
+   "t": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Emperador Ransomware Attack Spills From One Company to Another"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r53ea0e9884",
+    "ra32131493c"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "barclays-plc-listed-by-the-1209",
+   "k": "inc",
+   "t": "Barclays PLC listed by the N0n ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: HSBC Holdings plc listed by the N0n ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45ef8781de",
+    "r56337b6a50"
+   ],
+   "co": "Barclays PLC",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "fortinet-fortianalyzer-and-fortimanager-1210",
+   "k": "flaw",
+   "t": "Fortinet FortiAnalyzer and FortiManager: Improper Authentication",
+   "sw": "Fortinet FortiAnalyzer and FortiManager",
+   "cve": "CVE-2026-147577 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-10",
+   "when": "10 Dec",
+   "e": "flaw",
+   "added": "2026-12-10",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "10 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "13 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "10 Dec",
+     "New reporting: Fortinet Warns of Exploited FortiManager Vulnerability"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r1522cb50ef",
+    "rbc5c1afcce",
+    "r2ed658a905",
+    "r781c85401a",
+    "re05dc292a2"
+   ],
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "jetbrains-teamcity-1210",
+   "k": "flaw",
+   "t": "JetBrains TeamCity: Authorization Bypass Through User-Controlled Key",
+   "sw": "JetBrains TeamCity",
+   "cve": "CVE-2026-136858 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-10",
+   "when": "10 Dec",
+   "e": "flaw",
+   "added": "2026-12-10",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "10 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "13 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "microsoft-windows-1210",
+   "k": "flaw",
+   "t": "Microsoft Windows: Improper Resolution of Path Equivalence",
+   "sw": "Microsoft Windows",
+   "cve": "CVE-2026-105519 · CVSS 8.1",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "when": "10 Dec",
+   "e": "flaw",
+   "added": "2026-12-10",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "10 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "13 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "palo-alto-networks-pan-os-1210",
+   "k": "flaw",
+   "t": "Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature",
+   "sw": "Palo Alto Networks PAN-OS",
+   "cve": "CVE-2026-0342 · CVSS 8.3",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "when": "10 Dec",
+   "e": "flaw",
+   "added": "2026-12-10",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "10 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "24 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "parolapara-elektronik-para-ve-deme-1209",
+   "k": "inc",
+   "t": "Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş listed by the blacknevas ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-10",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The blacknevas group listed Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş (Financial Services, TR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbc02472e74"
+   ],
+   "co": "Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş"
+  },
+  {
+   "id": "hashicorp-confirms-terraform-cloud-breach-1209",
+   "k": "inc",
+   "t": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-10",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days after the company disclosed malicious activity in its build systems. “An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, including suspending HCP Terraform services,” reads the security bulletin. HCP Terraform…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "10 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "10 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r022dcbb719",
+    "r3d166e18d4",
+    "r8c66b20305"
+   ],
+   "co": "HashiCorp"
+  },
+  {
+   "id": "attackers-target-ivanti-itsm-just-1210",
+   "k": "inc",
+   "t": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5023c3acf9"
+   ]
+  },
+  {
+   "id": "texas-maryland-confirm-cyber-incidents-1210",
+   "k": "inc",
+   "t": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r081b0cf5ae"
+   ]
+  },
+  {
+   "id": "hirundo-s-activationguard-detects-prompt-1210",
+   "k": "inc",
+   "t": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3ac6e07264"
+   ]
+  },
+  {
+   "id": "from-edge-appliances-to-fileless-1210",
+   "k": "inc",
+   "t": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "China",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851). These…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Google TI"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r70cdbce553"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "hackers-turn-opencode-ai-coding-1210",
+   "k": "inc",
+   "t": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9c30a7e475"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "nestl-confirms-cyber-incident-affecting-1210",
+   "k": "inc",
+   "t": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "10 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6d5d9caaf0",
+    "raaf0b90572"
+   ]
+  },
+  {
+   "id": "glucose-monitor-bugs-could-open-1210",
+   "k": "inc",
+   "t": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "China",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4d0f115b64"
+   ]
+  },
+  {
+   "id": "ransomware-attacks-up-60-despite-1210",
+   "k": "inc",
+   "t": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r476f0d08e6"
+   ]
+  },
+  {
+   "id": "ai-attacks-hit-at-least-1210",
+   "k": "inc",
+   "t": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra52a5978c3"
+   ]
+  },
+  {
+   "id": "data-breaches-drive-price-hikes-1210",
+   "k": "inc",
+   "t": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r892663dc97"
+   ]
+  },
+  {
+   "id": "itrs-adds-conversational-incident-investigation-1210",
+   "k": "inc",
+   "t": "ITRS adds conversational incident investigation to Agentic SRE",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta. The new capabilities build on the Agentic SRE capabilities for Root Cause Analysis and Product Support that ITRS introduced in March 2026. Like…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4e770fc7d6"
+   ]
+  },
+  {
+   "id": "crypto-exchange-listed-by-the-1210",
+   "k": "inc",
+   "t": "Crypto Exchange listed by the ven0m ransomware group",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The ven0m group listed Crypto Exchange (Financial Services, SG) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rafbce7b38b"
+   ],
+   "co": "Crypto Exchange"
+  },
+  {
+   "id": "nestl-confirms-cyberattack-impacting-customer-1210",
+   "k": "inc",
+   "t": "Nestlé confirms cyberattack impacting customer, partner data",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfc8150cb31"
+   ],
+   "co": "Nestlé"
+  },
+  {
+   "id": "major-australian-grocery-chain-takes-1210",
+   "k": "inc",
+   "t": "Major Australian grocery chain takes down online platforms following cyber incident",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r82e3c5a66d"
+   ]
+  },
+  {
+   "id": "top-house-dem-accuses-fbi-1210",
+   "k": "inc",
+   "t": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r75055199a2"
+   ]
+  },
+  {
+   "id": "raskin-demands-answers-from-fbi-1210",
+   "k": "inc",
+   "t": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb602cb807d"
+   ]
+  },
+  {
+   "id": "threat-hunting-with-wazuh-finding-1210",
+   "k": "inc",
+   "t": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r34dab9bee9"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "threatsday-nvidia-zero-click-rce-1210",
+   "k": "inc",
+   "t": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2871dee3b1"
+   ]
+  },
+  {
+   "id": "at-least-7-state-unemployment-1210",
+   "k": "inc",
+   "t": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6d2cfdb411"
+   ]
+  },
+  {
+   "id": "sharing-isn-t-caring-break-1210",
+   "k": "inc",
+   "t": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rec1a682247"
+   ]
+  },
+  {
+   "id": "shinyhunters-fbi-breach-exposed-sensitive-1210",
+   "k": "inc",
+   "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "sev": "high",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra5106e5cf5"
+   ]
+  },
+  {
+   "id": "microsoft-releases-emergency-patch-for-1210",
+   "k": "inc",
+   "t": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdf5ee73f28"
+   ]
+  },
+  {
+   "id": "researchers-trick-offensive-ai-agents-1210",
+   "k": "inc",
+   "t": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0588752629"
+   ]
+  }
+ ]
+}
