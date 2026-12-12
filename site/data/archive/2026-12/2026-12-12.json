@@ -1,0 +1,409 @@
+{
+ "meta": {
+  "edition": "2026-12-12",
+  "prev": "2026-12-11",
+  "compiled": "2026-12-12T17:53-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-13T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211",
+   "the-best-gift-you-can-1211",
+   "iis2bleed-researchers-turn-7-5-1209",
+   "fortinet-fortianalyzer-and-fortimanager-1210"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "fallon-county-federal-credit-union-1212",
+  "microsoft-details-shadowwraith-windows-backdoor-1212",
+  "ai-powered-cyberattacks-can-be-1212",
+  "fnatic-269-727-accounts-in-1212",
+  "eve-online-data-breach-exposes-1212"
+ ],
+ "updated": [
+  "police-seize-chaos-ransomware-sites-1211",
+  "nemesiis-exploitation-surges-as-attackers-1211",
+  "critical-pingidm-vulnerabilities-exploited-in-1207",
+  "uca-general-insurance-services-inc-1122",
+  "hashicorp-confirms-terraform-cloud-breach-1209"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "uca-general-insurance-services-inc-1122",
+   "k": "inc",
+   "t": "UCA General Insurance Services, Inc listed by the EndZone ransomware group",
+   "sev": "med",
+   "iso": "2026-11-22",
+   "added": "2026-11-22",
+   "when": "22 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The EndZone group listed UCA General Insurance Services, Inc (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Atlantis Financial listed by the N0n ransomware group"
+    ],
+    [
+     "28 Nov",
+     "New reporting: Brit Ltd / Brit Insurance (britinsurance.com) listed by the incransom ransomware group"
+    ],
+    [
+     "30 Nov",
+     "New reporting: WRLD Capital Holdings Inc. listed by the qilin ransomware group"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Trueway Insurance listed by the qilin ransomware group"
+    ],
+    [
+     "11 Dec",
+     "New reporting: PT Perta Life Insurance listed by the interlock ransomware group"
+    ],
+    [
+     "12 Dec",
+     "New reporting: BGC Group, Inc. listed by the Dark Project ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45054d7c94",
+    "r93d2d71774",
+    "r7235037804",
+    "rf32ddf94e6",
+    "rc5478189d6",
+    "r672f171438",
+    "rd024bfac8c",
+    "r1e0c29bd48",
+    "r6aadb95e82"
+   ],
+   "co": "UCA General Insurance Services",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "critical-pingidm-vulnerabilities-exploited-in-1207",
+   "k": "inc",
+   "t": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rade8d39d12",
+    "r5e146d23aa",
+    "r96c47fcb07"
+   ],
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "hashicorp-confirms-terraform-cloud-breach-1209",
+   "k": "inc",
+   "t": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "sev": "high",
+   "iso": "2026-12-09",
+   "added": "2026-12-10",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days after the company disclosed malicious activity in its build systems. “An investigation is underway in accordance with our established incident response process and steps have been taken to contain the activity, including suspending HCP Terraform services,” reads the security bulletin. HCP Terraform…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "10 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "10 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "12 Dec",
+     "New reporting: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r022dcbb719",
+    "r3d166e18d4",
+    "r8c66b20305",
+    "r9fa4544099"
+   ],
+   "co": "HashiCorp",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "police-seize-chaos-ransomware-sites-1211",
+   "k": "inc",
+   "t": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "12 Dec",
+     "New reporting: Police seize Chaos ransomware sites, confirm link to BlackSuit"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3dc86ab79e",
+    "r7576f24162"
+   ],
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "nemesiis-exploitation-surges-as-attackers-1211",
+   "k": "inc",
+   "t": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd1b6540d1",
+    "ra998381d83"
+   ],
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "fallon-county-federal-credit-union-1212",
+   "k": "inc",
+   "t": "Fallon County Federal Credit Union listed by the akira ransomware group",
+   "sev": "med",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The akira group listed Fallon County Federal Credit Union (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2e5a729451"
+   ],
+   "co": "Fallon County Federal Credit Union"
+  },
+  {
+   "id": "microsoft-details-shadowwraith-windows-backdoor-1212",
+   "k": "inc",
+   "t": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "sev": "med",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd304b035c8"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "ai-powered-cyberattacks-can-be-1212",
+   "k": "inc",
+   "t": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "sev": "med",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "reb2a7f886e"
+   ]
+  },
+  {
+   "id": "fnatic-269-727-accounts-in-1212",
+   "k": "inc",
+   "t": "Fnatic: 269,727 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords. Fnatic confirmed the exposure of personal information , attributing the breach to \"a… Data: Dates of birth, Email addresses, Geographic locations, Passwords, Purchases, Social media profiles.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2cad4c152a"
+   ],
+   "co": "Fnatic"
+  },
+  {
+   "id": "eve-online-data-breach-exposes-1212",
+   "k": "inc",
+   "t": "EVE Online data breach exposes players' real-world identities",
+   "sev": "high",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd39a5d4bbf"
+   ],
+   "co": "EVE Online"
+  }
+ ]
+}
