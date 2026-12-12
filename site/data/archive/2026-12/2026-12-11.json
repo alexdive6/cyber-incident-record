@@ -1,0 +1,1265 @@
+{
+ "meta": {
+  "edition": "2026-12-11",
+  "prev": "2026-12-10",
+  "compiled": "2026-12-11T19:07-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-12T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211",
+   "the-best-gift-you-can-1211",
+   "iis2bleed-researchers-turn-7-5-1209",
+   "fortinet-fortianalyzer-and-fortimanager-1210"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "magnolia-international-ltd-1211",
+  "vite-vite-1211",
+  "lbb-treuhand-listed-by-the-1210",
+  "markel-listed-by-the-everest-1210",
+  "10-million-losses-more-common-1211",
+  "should-organizations-be-required-to-1211",
+  "ai-cyberattacks-are-getting-cheaper-1211",
+  "hackers-use-malicious-chrome-extension-1211",
+  "hackers-reportedly-breach-us-cyber-1211",
+  "thai-opposition-leader-s-iphone-1211",
+  "verimorph-ai-security-framework-aims-1211",
+  "hack-of-fbi-jobs-portal-1211",
+  "sharepoint-0-day-exploited-2-1211",
+  "f5-warns-of-big-ip-1211",
+  "github-says-hackers-breached-4-1211",
+  "avant-data-breach-impacts-close-1211",
+  "authorities-dismantle-chaos-ransomware-infrastructure-1211",
+  "the-best-gift-you-can-1211",
+  "china-linked-hackers-exploit-microsoft-1211",
+  "your-board-knows-the-cybersecurity-1211",
+  "in-other-news-cyber-command-1211",
+  "vulnerabilities-in-six-countries-immigration-1211",
+  "police-seize-chaos-ransomware-sites-1211",
+  "czech-government-shuts-down-it-1211",
+  "github-tightens-security-for-development-1211",
+  "nemesiis-exploitation-surges-as-attackers-1211",
+  "us-labor-department-coordinating-with-1211",
+  "ryanair-data-breach-at-payment-1211",
+  "cyberattack-on-investment-giant-principal-1211"
+ ],
+ "updated": [
+  "palo-alto-networks-patches-fragnesia-1125",
+  "fortinet-fortianalyzer-and-fortimanager-1210",
+  "microsoft-net-framework-1209",
+  "high-rise-financial-llc-listed-1129",
+  "nemesiis-is-living-up-to-1209",
+  "attackers-exploit-critical-microsoft-exchange-1207",
+  "uca-general-insurance-services-inc-1122"
+ ],
+ "kevNew": [
+  "CVE-2026-140097",
+  "CVE-2026-141170"
+ ],
+ "entries": [
+  {
+   "id": "uca-general-insurance-services-inc-1122",
+   "k": "inc",
+   "t": "UCA General Insurance Services, Inc listed by the EndZone ransomware group",
+   "sev": "med",
+   "iso": "2026-11-22",
+   "added": "2026-11-22",
+   "when": "22 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The EndZone group listed UCA General Insurance Services, Inc (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Atlantis Financial listed by the N0n ransomware group"
+    ],
+    [
+     "28 Nov",
+     "New reporting: Brit Ltd / Brit Insurance (britinsurance.com) listed by the incransom ransomware group"
+    ],
+    [
+     "30 Nov",
+     "New reporting: WRLD Capital Holdings Inc. listed by the qilin ransomware group"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Trueway Insurance listed by the qilin ransomware group"
+    ],
+    [
+     "11 Dec",
+     "New reporting: PT Perta Life Insurance listed by the interlock ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45054d7c94",
+    "r93d2d71774",
+    "r7235037804",
+    "rf32ddf94e6",
+    "rc5478189d6",
+    "r672f171438",
+    "rd024bfac8c",
+    "r1e0c29bd48"
+   ],
+   "co": "UCA General Insurance Services",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "palo-alto-networks-patches-fragnesia-1125",
+   "k": "inc",
+   "t": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "China",
+   "e": "flaw",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "A China-linked hacking group chained PHP2Shell with Fragnesia in AI-assisted attacks that hit 25 servers.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks"
+    ],
+    [
+     "10 Dec",
+     "New reporting: New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6a20b92f56",
+    "r50a53afadc",
+    "r1b4ba6ffeb",
+    "r781c85401a"
+   ],
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "high-rise-financial-llc-listed-1129",
+   "k": "inc",
+   "t": "High Rise Financial LLC listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The qilin group listed High Rise Financial LLC (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Brinet Financial listed by the N0n ransomware group"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Lendistry listed by the 2027 Dataleaks ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb33316c12f",
+    "r56f92ccde9",
+    "rd65eb43c2b",
+    "r1f80d9f529",
+    "r74b96a3661"
+   ],
+   "co": "High Rise Financial LLC",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "attackers-exploit-critical-microsoft-exchange-1207",
+   "k": "inc",
+   "t": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re625dc42ba",
+    "re6916d1668",
+    "ra1a2256693",
+    "rebb69547bd"
+   ],
+   "sw": "Microsoft Exchange Server, Microsoft Outlook",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ],
+    [
+     "10 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exploitation of NemesIIS .NET Framework Flaw Surges"
+    ],
+    [
+     "11 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65",
+    "r96c47fcb07",
+    "r29ae645734",
+    "r050ac2fef7",
+    "re25416299e",
+    "ree5320adac",
+    "rf1a870ee65",
+    "r1cd8bdcd92",
+    "r913a412e7d",
+    "rdf5ee73f28",
+    "r9675ffafb6",
+    "r4682b140e9",
+    "rf142342981"
+   ],
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "nemesiis-is-living-up-to-1209",
+   "k": "inc",
+   "t": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by CyberScoop"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r29ae645734",
+    "r84420e3b9d"
+   ],
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "fortinet-fortianalyzer-and-fortimanager-1210",
+   "k": "flaw",
+   "t": "Fortinet FortiAnalyzer and FortiManager: Improper Authentication",
+   "sw": "Fortinet FortiAnalyzer and FortiManager",
+   "cve": "CVE-2026-147577 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-10",
+   "when": "10 Dec",
+   "e": "flaw",
+   "added": "2026-12-10",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "10 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "13 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "10 Dec",
+     "New reporting: Fortinet Warns of Exploited FortiManager Vulnerability"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r1522cb50ef",
+    "rbc5c1afcce",
+    "r2ed658a905",
+    "r781c85401a",
+    "re05dc292a2",
+    "r725357d27b"
+   ],
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "magnolia-international-ltd-1211",
+   "k": "flaw",
+   "t": "Magnolia International Ltd. : Exploited flaw (ENISA)",
+   "sw": "Magnolia International Ltd.",
+   "cve": "CVE-2026-141170 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "when": "11 Dec",
+   "e": "flaw",
+   "added": "2026-12-11",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Server-side template injection in the FreeMarker-based e-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows an unauthenticated remote attacker to execute arbitrary code on the server by submitting crafted input through public forms or the public user registration function. This issue affects Magnolia 6.2 before 6.2.78-sp1, 6.3 before 6.3.28-sp1 and 6.4 before 6.4.11-sp1.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "11 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "vite-vite-1211",
+   "k": "flaw",
+   "t": "Vite Vite: Improper Encoding or Escaping of Output",
+   "sw": "Vite Vite",
+   "cve": "CVE-2026-140097 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "when": "11 Dec",
+   "e": "flaw",
+   "added": "2026-12-11",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "11 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "14 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "lbb-treuhand-listed-by-the-1210",
+   "k": "inc",
+   "t": "LBB Treuhand listed by the bravox ransomware group",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-11",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The bravox group listed LBB Treuhand (Financial Services, DE) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfce50a4cd0"
+   ],
+   "co": "LBB Treuhand"
+  },
+  {
+   "id": "markel-listed-by-the-everest-1210",
+   "k": "inc",
+   "t": "Markel listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-11",
+   "when": "10 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Markel (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra50c1a0dd9"
+   ],
+   "co": "Markel"
+  },
+  {
+   "id": "10-million-losses-more-common-1211",
+   "k": "inc",
+   "t": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI Agent Security Risks. At 40.7% of organizations, an AI agent had already led to a security incident. More than half of respondents said their organizations…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7a0db42b8e"
+   ]
+  },
+  {
+   "id": "should-organizations-be-required-to-1211",
+   "k": "inc",
+   "t": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agent-related incident…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re27c29d9f2"
+   ]
+  },
+  {
+   "id": "ai-cyberattacks-are-getting-cheaper-1211",
+   "k": "inc",
+   "t": "AI cyberattacks are getting cheaper, and security spending has to change",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards about risk without…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd696d27825"
+   ]
+  },
+  {
+   "id": "hackers-use-malicious-chrome-extension-1211",
+   "k": "inc",
+   "t": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7a2c7fe020"
+   ],
+   "sw": "Windows, Google Chrome"
+  },
+  {
+   "id": "hackers-reportedly-breach-us-cyber-1211",
+   "k": "inc",
+   "t": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf905860283"
+   ]
+  },
+  {
+   "id": "thai-opposition-leader-s-iphone-1211",
+   "k": "inc",
+   "t": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb8d2019336"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "verimorph-ai-security-framework-aims-1211",
+   "k": "inc",
+   "t": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) “A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r457bb3aff2"
+   ]
+  },
+  {
+   "id": "hack-of-fbi-jobs-portal-1211",
+   "k": "inc",
+   "t": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The information of White House personnel, federal judges and congressional staff was compromised.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3ca338a17d"
+   ]
+  },
+  {
+   "id": "sharepoint-0-day-exploited-2-1211",
+   "k": "inc",
+   "t": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "China",
+   "e": "flaw",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1108d4cb65"
+   ],
+   "sw": "Citrix NetScaler, Microsoft SharePoint"
+  },
+  {
+   "id": "f5-warns-of-big-ip-1211",
+   "k": "inc",
+   "t": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5d221824c4"
+   ],
+   "co": "F5",
+   "sw": "F5 BIG-IP"
+  },
+  {
+   "id": "github-says-hackers-breached-4-1211",
+   "k": "inc",
+   "t": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "11 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r66a252309a",
+    "rb3ddc07874",
+    "r6751ced816"
+   ],
+   "co": "GitHub"
+  },
+  {
+   "id": "avant-data-breach-impacts-close-1211",
+   "k": "inc",
+   "t": "Avant Data Breach Impacts Close to 11 Million People",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4939b72162"
+   ]
+  },
+  {
+   "id": "authorities-dismantle-chaos-ransomware-infrastructure-1211",
+   "k": "inc",
+   "t": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Ukraine",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "11 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3049ecb46a",
+    "r7576f24162"
+   ]
+  },
+  {
+   "id": "the-best-gift-you-can-1211",
+   "k": "flaw",
+   "t": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Check the vendor advisory for the fixed version.",
+   "s": [
+    "rcb3dae09b9"
+   ],
+   "cve": "CVE-2024-12847"
+  },
+  {
+   "id": "china-linked-hackers-exploit-microsoft-1211",
+   "k": "inc",
+   "t": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [
+    "state"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0cba08a6ec"
+   ],
+   "sw": "Microsoft SharePoint"
+  },
+  {
+   "id": "your-board-knows-the-cybersecurity-1211",
+   "k": "inc",
+   "t": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1e4f01741d"
+   ]
+  },
+  {
+   "id": "in-other-news-cyber-command-1211",
+   "k": "inc",
+   "t": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "China",
+   "e": "undisc",
+   "tags": [],
+   "sec": "LOG",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4a02f97000"
+   ]
+  },
+  {
+   "id": "vulnerabilities-in-six-countries-immigration-1211",
+   "k": "inc",
+   "t": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd2ceeede05"
+   ]
+  },
+  {
+   "id": "police-seize-chaos-ransomware-sites-1211",
+   "k": "inc",
+   "t": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3dc86ab79e"
+   ]
+  },
+  {
+   "id": "czech-government-shuts-down-it-1211",
+   "k": "inc",
+   "t": "Czech government shuts down IT systems to contain cyberattack",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3e6a960f86"
+   ]
+  },
+  {
+   "id": "github-tightens-security-for-development-1211",
+   "k": "inc",
+   "t": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9a083be75e"
+   ]
+  },
+  {
+   "id": "nemesiis-exploitation-surges-as-attackers-1211",
+   "k": "inc",
+   "t": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd1b6540d1"
+   ]
+  },
+  {
+   "id": "us-labor-department-coordinating-with-1211",
+   "k": "inc",
+   "t": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2c53f46bb3"
+   ]
+  },
+  {
+   "id": "ryanair-data-breach-at-payment-1211",
+   "k": "inc",
+   "t": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "sev": "high",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Ireland",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4de1312a6e"
+   ],
+   "co": "Ryanair"
+  },
+  {
+   "id": "cyberattack-on-investment-giant-principal-1211",
+   "k": "inc",
+   "t": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8df47c6e1f"
+   ]
+  }
+ ]
+}
