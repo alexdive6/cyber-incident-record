@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "edition": "2026-12-13",
+  "prev": "2026-12-12",
+  "compiled": "2026-12-13T17:32-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-14T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211",
+   "the-best-gift-you-can-1211",
+   "iis2bleed-researchers-turn-7-5-1209",
+   "fortinet-fortianalyzer-and-fortimanager-1210"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "china-linked-hackers-use-nepal-1213",
+  "artexpot-defensive-deception-sun-dec-1213"
+ ],
+ "updated": [],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "china-linked-hackers-use-nepal-1213",
+   "k": "inc",
+   "t": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "sev": "med",
+   "iso": "2026-12-13",
+   "added": "2026-12-13",
+   "when": "13 Dec",
+   "where": "China",
+   "e": "social",
+   "tags": [
+    "human",
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "13 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r56a924eb7a"
+   ]
+  },
+  {
+   "id": "artexpot-defensive-deception-sun-dec-1213",
+   "k": "inc",
+   "t": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "sev": "med",
+   "iso": "2026-12-13",
+   "added": "2026-12-13",
+   "when": "13 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "13 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r32293f17b7"
+   ]
+  }
+ ]
+}
