@@ -1,0 +1,1220 @@
+{
+ "meta": {
+  "edition": "2026-12-14",
+  "prev": "2026-12-13",
+  "compiled": "2026-12-14T22:08-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-15T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211",
+   "the-best-gift-you-can-1211",
+   "fortinet-fortianalyzer-and-fortimanager-1210",
+   "jetbrains-teamcity-1210"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "atlantique-caisses-syst-mes-acs-1213",
+  "aisoc-open-source-ai-security-1214",
+  "mitel-issues-revised-micollab-hardening-1214",
+  "five-european-airlines-disclose-customer-1214",
+  "cyber-incident-disrupts-microsoft-services-1214",
+  "uk-holds-largest-ever-cyber-1214",
+  "deloitte-discloses-data-breach-affecting-1214",
+  "british-leader-says-russia-was-1214",
+  "international-law-enforcement-dismantles-kazu-1214",
+  "medcom-solutions-data-breach-affects-1214",
+  "social-security-administration-cuts-off-1214",
+  "official-zotero-mcp-server-release-1214",
+  "researchers-identify-kryptos-logic-as-1214",
+  "microsoft-365-flaw-let-hackers-1214",
+  "deloitte-breach-exposes-employees-bank-1214",
+  "pre-security-s-forenseek-uses-1214",
+  "medical-imaging-giant-radnet-discloses-1214",
+  "suspected-kazu-ransomware-operator-arrested-1214",
+  "moscow-film-school-suspends-instructor-1214",
+  "police-disrupt-over-300-servers-1214",
+  "backup-is-now-a-security-1214",
+  "akira-ransomware-gang-s-infrastructure-1214",
+  "stormbamboo-uses-nepali-disaster-to-1214",
+  "takaful-ae-listed-by-the-1214",
+  "booba-project-a-new-extortion-1214"
+ ],
+ "updated": [
+  "vite-vite-1211",
+  "microsoft-net-framework-1209",
+  "eve-online-data-breach-exposes-1212",
+  "monash-ivf-data-breach-exposes-1206",
+  "recap-exchange-0-day-iphone-1207",
+  "crocoblock-1125",
+  "velocity-trade-listed-by-the-1206",
+  "researchers-trick-offensive-ai-agents-1210",
+  "hackers-poison-wordpress-plugin-notification-1209"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "crocoblock-1125",
+   "k": "flaw",
+   "t": "Crocoblock : Exploited flaw (ENISA)",
+   "sw": "Crocoblock",
+   "cve": "CVE-2026-3496 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-11-25",
+   "when": "25 Nov",
+   "e": "flaw",
+   "added": "2026-11-25",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The JetBooking plugin for WordPress is vulnerable to SQL Injection via the 'check_in_date' parameter in all versions up to, and including, 4.0.3. This is due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that…",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "25 Nov",
+     "Added to ENISA's exploited list."
+    ],
+    [
+     "25 Nov",
+     "New reporting: Drupal Flaw Found by Anthropic Scanner Exploited in Attacks"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Critical Juniper Session Smart Conductor Flaw Exploited in Attacks"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Vite Flaw Exploited to Steal AI Coding Tool Logins"
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d",
+    "rf44f10d640",
+    "rbb9d1e6ae5",
+    "re86a4e017a"
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "monash-ivf-data-breach-exposes-1206",
+   "k": "inc",
+   "t": "Monash IVF data breach exposes fertility, patient data",
+   "sev": "high",
+   "iso": "2026-12-06",
+   "added": "2026-12-06",
+   "when": "6 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Monash IVF Patient Data Published Online Following Cyber-Attack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3873e33ee2",
+    "r6cdf444adf"
+   ],
+   "co": "Monash IVF",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "velocity-trade-listed-by-the-1206",
+   "k": "inc",
+   "t": "Velocity Trade listed by the 2027 Dataleaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-06",
+   "added": "2026-12-07",
+   "when": "6 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The 2027 Dataleaks group listed Velocity Trade (Financial Services, AU) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "14 Dec",
+     "New reporting: FNZ Bank SE listed by the 2027 Dataleaks ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r172a2d1393",
+    "rba644fa4b0"
+   ],
+   "co": "Velocity Trade",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "recap-exchange-0-day-iphone-1207",
+   "k": "inc",
+   "t": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TEL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "14 Dec",
+     "New reporting: ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2859342fb0",
+    "r3992292084"
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ],
+    [
+     "10 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exploitation of NemesIIS .NET Framework Flaw Surges"
+    ],
+    [
+     "11 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Scores of US Government Sites Compromised by NemesIIS and ARTEX"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65",
+    "r96c47fcb07",
+    "r29ae645734",
+    "r050ac2fef7",
+    "re25416299e",
+    "ree5320adac",
+    "rf1a870ee65",
+    "r1cd8bdcd92",
+    "r913a412e7d",
+    "rdf5ee73f28",
+    "r9675ffafb6",
+    "r4682b140e9",
+    "rf142342981",
+    "r705f0e959d",
+    "r5ff47bf485",
+    "r43033bae5a",
+    "re783a32bf3"
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "hackers-poison-wordpress-plugin-notification-1209",
+   "k": "inc",
+   "t": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1726a447b5",
+    "ra0ba47e25f"
+   ],
+   "sw": "WordPress plugin",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "researchers-trick-offensive-ai-agents-1210",
+   "k": "inc",
+   "t": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "sev": "med",
+   "iso": "2026-12-10",
+   "added": "2026-12-10",
+   "when": "10 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "10 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Researchers baited AI agents with retro video games. It worked."
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0588752629",
+    "r51fc2bdebf"
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "vite-vite-1211",
+   "k": "flaw",
+   "t": "Vite Vite: Improper Encoding or Escaping of Output",
+   "sw": "Vite Vite",
+   "cve": "CVE-2026-140097 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "when": "11 Dec",
+   "e": "flaw",
+   "added": "2026-12-11",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "11 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "14 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "14 Dec",
+     "New reporting: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r3e56e12bb5",
+    "r31e7110cd7"
+   ],
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "eve-online-data-breach-exposes-1212",
+   "k": "inc",
+   "t": "EVE Online data breach exposes players' real-world identities",
+   "sev": "high",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "14 Dec",
+     "New reporting: EVE Online players warned their secret identities are no longer safe after data breach"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd39a5d4bbf",
+    "r50aff0f0cd"
+   ],
+   "co": "EVE Online",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "atlantique-caisses-syst-mes-acs-1213",
+   "k": "inc",
+   "t": "Atlantique Caisses Systèmes (ACS) listed by the Alduin ransomware group",
+   "sev": "med",
+   "iso": "2026-12-13",
+   "added": "2026-12-14",
+   "when": "13 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The Alduin group listed Atlantique Caisses Systèmes (ACS) (Financial Services, FR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "13 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb23b382a99"
+   ],
+   "co": "Atlantique Caisses Systèmes (ACS)"
+  },
+  {
+   "id": "aisoc-open-source-ai-security-1214",
+   "k": "inc",
+   "t": "AiSOC: Open-source AI security operations center",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI agent, which gathers…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ref11cf2c3a"
+   ]
+  },
+  {
+   "id": "mitel-issues-revised-micollab-hardening-1214",
+   "k": "inc",
+   "t": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r42c9ac6e16"
+   ]
+  },
+  {
+   "id": "five-european-airlines-disclose-customer-1214",
+   "k": "inc",
+   "t": "Five European Airlines Disclose Customer Data Breaches",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0d972e5b30"
+   ]
+  },
+  {
+   "id": "cyber-incident-disrupts-microsoft-services-1214",
+   "k": "inc",
+   "t": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+   "sev": "crit",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source. “We can confirm that following a cyber security incident, we have closed some of our Microsoft…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r533e00b080"
+   ]
+  },
+  {
+   "id": "uk-holds-largest-ever-cyber-1214",
+   "k": "inc",
+   "t": "UK Holds Largest Ever Cyber-Attack Exercise",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Hundreds of experts recently gathered for four-and-a-half-day cyber-preparedness exercise",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdd08306232"
+   ]
+  },
+  {
+   "id": "deloitte-discloses-data-breach-affecting-1214",
+   "k": "inc",
+   "t": "Deloitte discloses data breach affecting employee payroll info",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r35d88e5af9",
+    "r6e879cc027"
+   ],
+   "co": "Deloitte"
+  },
+  {
+   "id": "british-leader-says-russia-was-1214",
+   "k": "inc",
+   "t": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "14 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7ee9d368aa",
+    "ra830359167"
+   ]
+  },
+  {
+   "id": "international-law-enforcement-dismantles-kazu-1214",
+   "k": "inc",
+   "t": "International Law Enforcement Dismantles Kazu Ransomware Operation",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "14 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "14 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r79fea521b6",
+    "rb24172937a",
+    "r6be4848a93"
+   ]
+  },
+  {
+   "id": "medcom-solutions-data-breach-affects-1214",
+   "k": "inc",
+   "t": "MedCom Solutions Data Breach Affects 500,000 People",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1ac1c1c88c"
+   ]
+  },
+  {
+   "id": "social-security-administration-cuts-off-1214",
+   "k": "inc",
+   "t": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "14 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3c502d57a0",
+    "rd696ab801f"
+   ]
+  },
+  {
+   "id": "official-zotero-mcp-server-release-1214",
+   "k": "inc",
+   "t": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r44d4ce5377",
+    "r8b4c150c76"
+   ],
+   "sw": "Windows, Apple iOS / macOS"
+  },
+  {
+   "id": "researchers-identify-kryptos-logic-as-1214",
+   "k": "inc",
+   "t": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2e4e0e7733"
+   ]
+  },
+  {
+   "id": "microsoft-365-flaw-let-hackers-1214",
+   "k": "inc",
+   "t": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human",
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r866887b8bf"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "deloitte-breach-exposes-employees-bank-1214",
+   "k": "inc",
+   "t": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "US",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. What happened? In a sample data breach notification letter dated December 11 and filed with the California Attorney General’s office, the firm says an unauthorized third party got into “certain internal data relating to personnel payroll records”.…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf4d4e5bc59"
+   ]
+  },
+  {
+   "id": "pre-security-s-forenseek-uses-1214",
+   "k": "inc",
+   "t": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization’s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached and what they took.…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r70e0b8bf0d"
+   ]
+  },
+  {
+   "id": "medical-imaging-giant-radnet-discloses-1214",
+   "k": "inc",
+   "t": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc66761e38d"
+   ]
+  },
+  {
+   "id": "suspected-kazu-ransomware-operator-arrested-1214",
+   "k": "inc",
+   "t": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "14 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb39a79c950",
+    "rff6e448e63"
+   ]
+  },
+  {
+   "id": "moscow-film-school-suspends-instructor-1214",
+   "k": "inc",
+   "t": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r56c1b8662f"
+   ]
+  },
+  {
+   "id": "police-disrupt-over-300-servers-1214",
+   "k": "inc",
+   "t": "Police disrupt over 300 servers and domains used by Akira ransomware",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Ukraine",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "CRYPTO",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided bulletproof hosting…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfdabf48e26",
+    "r898ba13ce5",
+    "r1f785d3760"
+   ]
+  },
+  {
+   "id": "backup-is-now-a-security-1214",
+   "k": "inc",
+   "t": "Backup is now a security control: Building the 2027 MSP stack",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r147f053cda"
+   ],
+   "sw": "Kaseya VSA"
+  },
+  {
+   "id": "akira-ransomware-gang-s-infrastructure-1214",
+   "k": "inc",
+   "t": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+   "sev": "high",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rced29966cd"
+   ]
+  },
+  {
+   "id": "stormbamboo-uses-nepali-disaster-to-1214",
+   "k": "inc",
+   "t": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "China",
+   "e": "social",
+   "tags": [
+    "human",
+    "mail",
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf3c1d6a9e2"
+   ]
+  },
+  {
+   "id": "takaful-ae-listed-by-the-1214",
+   "k": "inc",
+   "t": "takaful.ae listed by the lockbit5 ransomware group",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The lockbit5 group listed takaful.ae (Financial Services, AE) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r158225941d"
+   ],
+   "co": "takaful.ae"
+  },
+  {
+   "id": "booba-project-a-new-extortion-1214",
+   "k": "inc",
+   "t": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd982b6e35c"
+   ]
+  }
+ ]
+}
