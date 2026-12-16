@@ -1,0 +1,1140 @@
+{
+ "meta": {
+  "edition": "2026-12-16",
+  "prev": "2026-12-15",
+  "compiled": "2026-12-16T12:45-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-17T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "trellix-1216",
+   "onlyoffice-workspace-1215",
+   "broadcom-vmware-vcenter-server-1215",
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "jetmonsters-1216",
+  "trellix-1216",
+  "ai-attack-tools-are-making-1215",
+  "new-randreaper-uefi-wiper-targets-1216",
+  "cisa-ransomware-gangs-now-exploiting-1216",
+  "crypto-attacks-triple-to-hit-1216",
+  "allstate-blames-service-disruptions-on-1216",
+  "nine-in-10-companies-report-1216",
+  "hackers-exploit-cvss-10-0-1216",
+  "japanese-cybersecurity-giant-trend-micro-1216",
+  "mussap-m-tua-d-assegurances-1216",
+  "governors-of-missouri-and-virginia-1216",
+  "cyberattack-wave-hits-us-insurers-1216",
+  "scottish-health-board-warned-twice-1216",
+  "uk-retailers-hit-by-wave-1216",
+  "recently-patched-fortiweb-vulnerability-comes-1216",
+  "czech-pm-blames-years-of-1216",
+  "attacker-rigged-bex-log-redactor-1216",
+  "the-real-challenge-isn-t-1216",
+  "new-pendlock-rust-backdoor-runs-1216",
+  "com-linked-extortion-group-shows-1216",
+  "four-states-sued-ai-companies-1216",
+  "hackers-breach-julia-programming-language-1216",
+  "germany-sends-security-alerts-to-1216",
+  "city-of-omaha-and-surrounding-1216"
+ ],
+ "updated": [
+  "microsoft-net-framework-1209",
+  "trend-micro-discloses-data-breach-1215",
+  "broadcom-vmware-vcenter-server-1215",
+  "metlife-confirms-cyberattack-that-exposed-1215",
+  "n-able-patches-critical-flaw-1123",
+  "acronis-acronis-backup-1203",
+  "lockebridge-capital-partners-listed-by-1126"
+ ],
+ "kevNew": [
+  "CVE-2026-54196",
+  "CVE-2026-107105",
+  "CVE-2026-4373"
+ ],
+ "entries": [
+  {
+   "id": "n-able-patches-critical-flaw-1123",
+   "k": "inc",
+   "t": "N-able Patches Critical Flaw Discovered After Mail Assure Cyberattack",
+   "sev": "med",
+   "iso": "2026-11-23",
+   "added": "2026-11-24",
+   "when": "23 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The company has restored access to the affected services and continues to monitor the affected environments.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "23 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "16 Dec",
+     "New reporting: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red11d95a72",
+    "rbcce8936e7"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "lockebridge-capital-partners-listed-by-1126",
+   "k": "inc",
+   "t": "LockeBridge Capital Partners listed by the PixelLeaks ransomware group",
+   "sev": "med",
+   "iso": "2026-11-26",
+   "added": "2026-11-27",
+   "when": "26 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The PixelLeaks group listed Keyes Financial Strategies Inc. (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Pacific Capital listed by the qilin ransomware group"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Uwharrie Capital listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9d001d30a8",
+    "r2f797b494e",
+    "r79b1b13400",
+    "r04869416e3",
+    "r4b3d710f7b"
+   ],
+   "co": "LockeBridge Capital Partners, MHC Financial Inc, Keyes Financial Strategies Inc.",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "acronis-acronis-backup-1203",
+   "k": "flaw",
+   "t": "Acronis Acronis Backup: Incorrect Authorization",
+   "sw": "Acronis Acronis Backup",
+   "cve": "CVE-2026-87887 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "when": "3 Dec",
+   "e": "flaw",
+   "added": "2026-12-04",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "3 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "17 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers exploit new Acronis Backup vulnerability in the wild"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r00eb51171e",
+    "r1e6bab83f9",
+    "rf9a9baf3dd",
+    "r924e41f241",
+    "r9ce497644b"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ],
+    [
+     "10 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exploitation of NemesIIS .NET Framework Flaw Surges"
+    ],
+    [
+     "11 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Scores of US Government Sites Compromised by NemesIIS and ARTEX"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Hackers automate NemesIIS exploitation with self-spreading malware"
+    ],
+    [
+     "16 Dec",
+     "New reporting: NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65",
+    "r96c47fcb07",
+    "r29ae645734",
+    "r050ac2fef7",
+    "re25416299e",
+    "ree5320adac",
+    "rf1a870ee65",
+    "r1cd8bdcd92",
+    "r913a412e7d",
+    "rdf5ee73f28",
+    "r9675ffafb6",
+    "r4682b140e9",
+    "rf142342981",
+    "r705f0e959d",
+    "r5ff47bf485",
+    "r43033bae5a",
+    "re783a32bf3",
+    "r25c4a64832",
+    "r97523fa240",
+    "re9529022ad",
+    "r49454a89d2",
+    "rf52831b730",
+    "rd6d70ab88a",
+    "r8745427e6d"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "broadcom-vmware-vcenter-server-1215",
+   "k": "flaw",
+   "t": "Broadcom VMware vCenter Server: Improper Authentication",
+   "sw": "Broadcom VMware vCenter Server",
+   "cve": "CVE-2026-123903 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "when": "15 Dec",
+   "e": "flaw",
+   "added": "2026-12-15",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "15 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "18 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "16 Dec",
+     "New reporting: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r7241a00f6f",
+    "rf48f74f09b",
+    "r5f79b12195",
+    "rbded8154ec"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "trend-micro-discloses-data-breach-1215",
+   "k": "inc",
+   "t": "Trend Micro discloses data breach after NemesIIS attacks",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Trend Micro discloses data breach after NemesIIS attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "raf19ba0e8c",
+    "r24a5919027"
+   ],
+   "co": "Trend Micro",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "metlife-confirms-cyberattack-that-exposed-1215",
+   "k": "inc",
+   "t": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Insurance giant MetLife discloses breach of groups benefits portals"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5707298eb3",
+    "r1a7483ef24"
+   ],
+   "co": "MetLife",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "jetmonsters-1216",
+   "k": "flaw",
+   "t": "jetmonsters : Exploited flaw (ENISA)",
+   "sw": "jetmonsters",
+   "cve": "CVE-2026-54196 · CVE-2026-4373 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-16",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Incorrect Privilege Assignment vulnerability in Jetmonsters JetFormBuilder allows Privilege Escalation. This issue affects JetFormBuilder: from n/a through 3.6.1. The JetFormBuilder plugin for WordPress is vulnerable to arbitrary file read via path traversal in all versions up to, and including, 3.5.6.2. This is due to the 'Uploaded_File::set_from_array' method accepting user-supplied file paths from the Media Field preset JSON payload without validating that the path belongs to the WordPress uploads directory. Combined with an insufficient same-file check…",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "trellix-1216",
+   "k": "flaw",
+   "t": "Trellix : Exploited flaw (ENISA)",
+   "sw": "Trellix",
+   "cve": "CVE-2026-107105 · CVSS 9.2",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-16",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "ai-attack-tools-are-making-1215",
+   "k": "inc",
+   "t": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-16",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by Krebs"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8d286c5d2a"
+   ]
+  },
+  {
+   "id": "new-randreaper-uefi-wiper-targets-1216",
+   "k": "inc",
+   "t": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Israel",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc8ae270527",
+    "rb11e4ef71b"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "cisa-ransomware-gangs-now-exploiting-1216",
+   "k": "inc",
+   "t": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcebddd228a"
+   ]
+  },
+  {
+   "id": "crypto-attacks-triple-to-hit-1216",
+   "k": "inc",
+   "t": "Crypto Attacks Triple to Hit $9bn in Losses",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd523ed071b"
+   ]
+  },
+  {
+   "id": "allstate-blames-service-disruptions-on-1216",
+   "k": "inc",
+   "t": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "16 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra8fd15d0d4",
+    "r6484cc7b2e"
+   ]
+  },
+  {
+   "id": "nine-in-10-companies-report-1216",
+   "k": "inc",
+   "t": "Nine in 10 Companies Report a Printer Compromise",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0d574bc684"
+   ]
+  },
+  {
+   "id": "hackers-exploit-cvss-10-0-1216",
+   "k": "inc",
+   "t": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "16 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r33b1db4364",
+    "rdfdd22e584",
+    "r680302cefb"
+   ],
+   "sw": "SAP NetWeaver"
+  },
+  {
+   "id": "japanese-cybersecurity-giant-trend-micro-1216",
+   "k": "inc",
+   "t": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Japan",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3749dfefdf"
+   ]
+  },
+  {
+   "id": "mussap-m-tua-d-assegurances-1216",
+   "k": "inc",
+   "t": "MUSSAP Mútua d'Assegurances listed by the aurora ransomware group",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The aurora group listed MUSSAP Mútua d'Assegurances (Financial Services, AD) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r42235100c4"
+   ],
+   "co": "MUSSAP Mútua d'Assegurances"
+  },
+  {
+   "id": "governors-of-missouri-and-virginia-1216",
+   "k": "inc",
+   "t": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The cyberattacks across the country hit several states’ unemployment insurance portals.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r55f7efff60"
+   ]
+  },
+  {
+   "id": "cyberattack-wave-hits-us-insurers-1216",
+   "k": "inc",
+   "t": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r022f09b65b"
+   ]
+  },
+  {
+   "id": "scottish-health-board-warned-twice-1216",
+   "k": "inc",
+   "t": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "HEALTH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r358afb00df"
+   ]
+  },
+  {
+   "id": "uk-retailers-hit-by-wave-1216",
+   "k": "inc",
+   "t": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra217d4e2b9"
+   ]
+  },
+  {
+   "id": "recently-patched-fortiweb-vulnerability-comes-1216",
+   "k": "flaw",
+   "t": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Check the vendor advisory for the fixed version.",
+   "s": [
+    "rc267cac1c7"
+   ],
+   "sw": "Fortinet FortiWeb",
+   "cve": "CVE-2026-142383"
+  },
+  {
+   "id": "czech-pm-blames-years-of-1216",
+   "k": "inc",
+   "t": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r077d449a00"
+   ]
+  },
+  {
+   "id": "attacker-rigged-bex-log-redactor-1216",
+   "k": "inc",
+   "t": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r39af4bfcb8"
+   ]
+  },
+  {
+   "id": "the-real-challenge-isn-t-1216",
+   "k": "inc",
+   "t": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd258602b7f"
+   ]
+  },
+  {
+   "id": "new-pendlock-rust-backdoor-runs-1216",
+   "k": "inc",
+   "t": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Italy",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re6870311d6"
+   ]
+  },
+  {
+   "id": "com-linked-extortion-group-shows-1216",
+   "k": "inc",
+   "t": "Com-linked extortion group shows signs of using ARTEX",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r98248a074e"
+   ]
+  },
+  {
+   "id": "four-states-sued-ai-companies-1216",
+   "k": "inc",
+   "t": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r22d90cee03"
+   ]
+  },
+  {
+   "id": "hackers-breach-julia-programming-language-1216",
+   "k": "inc",
+   "t": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6d181fbae6"
+   ],
+   "sw": "PyPI package"
+  },
+  {
+   "id": "germany-sends-security-alerts-to-1216",
+   "k": "inc",
+   "t": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Germany",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9aeecdebea"
+   ],
+   "sw": "Android"
+  },
+  {
+   "id": "city-of-omaha-and-surrounding-1216",
+   "k": "inc",
+   "t": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd98356197d"
+   ]
+  }
+ ]
+}
