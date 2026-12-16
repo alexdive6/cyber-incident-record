@@ -1,0 +1,1010 @@
+{
+ "meta": {
+  "edition": "2026-12-15",
+  "prev": "2026-12-14",
+  "compiled": "2026-12-15T21:46-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-16T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "onlyoffice-workspace-1215",
+   "broadcom-vmware-vcenter-server-1215",
+   "magnolia-international-ltd-1211",
+   "vite-vite-1211",
+   "the-best-gift-you-can-1211"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "onlyoffice-workspace-1215",
+  "broadcom-vmware-vcenter-server-1215",
+  "fannie-mae-listed-by-the-1215",
+  "william-blair-company-listed-by-1215",
+  "barnes-noble-discloses-data-breach-1215",
+  "hacker-conversations-alon-noy-growing-1215",
+  "citizen-developer-security-why-every-1215",
+  "woolworths-reports-180-million-sales-1215",
+  "akira-ransomware-disrupted-bulletproof-hosting-1215",
+  "supply-chain-attack-on-engine-1215",
+  "lg-probe-puts-south-korea-1215",
+  "eu-sanctions-iranian-hackers-over-1215",
+  "apple-patches-december-2026-tue-1215",
+  "apple-ios-27-3-brings-1215",
+  "cloud-security-credentials-can-be-1215",
+  "pendlock-backdoor-waits-for-attacker-1215",
+  "trend-micro-discloses-data-breach-1215",
+  "bex-supply-chain-attack-dumps-1215",
+  "metlife-confirms-cyberattack-that-exposed-1215",
+  "ai-powered-attack-hijacked-deutz-1215",
+  "hackers-breach-redsys-payment-gateway-1215"
+ ],
+ "updated": [
+  "microsoft-net-framework-1209",
+  "4http2shell-cacti-vulnerability-exploited-in-1130",
+  "vite-vite-1211",
+  "woolworths-shuts-down-website-online-1208",
+  "pacifico-com-ar-listed-by-1121",
+  "microsoft-365-flaw-let-hackers-1214",
+  "researchers-identify-kryptos-logic-as-1214"
+ ],
+ "kevNew": [
+  "CVE-2026-142119",
+  "CVE-2026-123903"
+ ],
+ "entries": [
+  {
+   "id": "pacifico-com-ar-listed-by-1121",
+   "k": "inc",
+   "t": "pacifico.com.ar listed by the safepay ransomware group",
+   "sev": "med",
+   "iso": "2026-11-21",
+   "added": "2026-11-22",
+   "when": "21 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The safepay group listed pacifico.com.ar (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Nov",
+     "New reporting: fiwealth.com listed by the incransom ransomware group"
+    ],
+    [
+     "5 Dec",
+     "New reporting: marinercapital.com listed by the Scarlettgroup ransomware group"
+    ],
+    [
+     "15 Dec",
+     "New reporting: montereyfinancial.com listed by the BrainCipher ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcf3876882f",
+    "rf06b5c91ed",
+    "rba64377848",
+    "rca0737c23d"
+   ],
+   "co": "pacifico.com.ar",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "4http2shell-cacti-vulnerability-exploited-in-1130",
+   "k": "inc",
+   "t": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Dec",
+     "New reporting: ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Vulnerability Exploited in Chrome Among 347 Fixed by Apple"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5e955290",
+    "r8704d10219",
+    "rfa5dc94dd9"
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "woolworths-shuts-down-website-online-1208",
+   "k": "inc",
+   "t": "Woolworths shuts down website, online shopping after new breach",
+   "sev": "high",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Woolworths halts online shopping after second cyberattack, customer data offered on dark web"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdc67830f29",
+    "r8ea07d2f6c",
+    "r7b41a388b8"
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "microsoft-net-framework-1209",
+   "k": "flaw",
+   "t": "Microsoft .NET Framework: Code Injection",
+   "sw": "Microsoft .NET Framework",
+   "cve": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-09",
+   "when": "9 Dec",
+   "e": "flaw",
+   "added": "2026-12-09",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "9 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "12 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    ],
+    [
+     "10 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Exploitation of NemesIIS .NET Framework Flaw Surges"
+    ],
+    [
+     "11 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Scores of US Government Sites Compromised by NemesIIS and ARTEX"
+    ],
+    [
+     "14 Dec",
+     "New reporting: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Hackers automate NemesIIS exploitation with self-spreading malware"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r134cf6f58f",
+    "r27bfce7b1d",
+    "r738d16ee7a",
+    "rad756720ee",
+    "r8c99ca2c65",
+    "r96c47fcb07",
+    "r29ae645734",
+    "r050ac2fef7",
+    "re25416299e",
+    "ree5320adac",
+    "rf1a870ee65",
+    "r1cd8bdcd92",
+    "r913a412e7d",
+    "rdf5ee73f28",
+    "r9675ffafb6",
+    "r4682b140e9",
+    "rf142342981",
+    "r705f0e959d",
+    "r5ff47bf485",
+    "r43033bae5a",
+    "re783a32bf3",
+    "r25c4a64832",
+    "r97523fa240",
+    "re9529022ad",
+    "r49454a89d2"
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "vite-vite-1211",
+   "k": "flaw",
+   "t": "Vite Vite: Improper Encoding or Escaping of Output",
+   "sw": "Vite Vite",
+   "cve": "CVE-2026-140097 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "when": "11 Dec",
+   "e": "flaw",
+   "added": "2026-12-11",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "11 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "14 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "14 Dec",
+     "New reporting: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r3e56e12bb5",
+    "r31e7110cd7",
+    "rb697dcf65e"
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "researchers-identify-kryptos-logic-as-1214",
+   "k": "inc",
+   "t": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2e4e0e7733",
+    "r8909b37296"
+   ],
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "microsoft-365-flaw-let-hackers-1214",
+   "k": "inc",
+   "t": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human",
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "15 Dec",
+     "New reporting: 'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r866887b8bf",
+    "r3f511570b6"
+   ],
+   "sw": "Microsoft 365 / Entra ID",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "onlyoffice-workspace-1215",
+   "k": "flaw",
+   "t": "ONLYOFFICE Workspace: Insufficient Verification of Data Authenticity",
+   "sw": "ONLYOFFICE Workspace",
+   "cve": "CVE-2026-142119 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "when": "15 Dec",
+   "e": "flaw",
+   "added": "2026-12-15",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "15 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "18 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "broadcom-vmware-vcenter-server-1215",
+   "k": "flaw",
+   "t": "Broadcom VMware vCenter Server: Improper Authentication",
+   "sw": "Broadcom VMware vCenter Server",
+   "cve": "CVE-2026-123903 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "when": "15 Dec",
+   "e": "flaw",
+   "added": "2026-12-15",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "15 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "18 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "fannie-mae-listed-by-the-1215",
+   "k": "inc",
+   "t": "Fannie Mae listed by the emperador ransomware group",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The emperador group listed Fannie Mae (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r938a25fd47"
+   ],
+   "co": "Fannie Mae"
+  },
+  {
+   "id": "william-blair-company-listed-by-1215",
+   "k": "inc",
+   "t": "William Blair & Company listed by the Handsome Boy Hacking Club ransomware group",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The Handsome Boy Hacking Club group listed William Blair & Company (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb8d278d464"
+   ],
+   "co": "William Blair & Company"
+  },
+  {
+   "id": "barnes-noble-discloses-data-breach-1215",
+   "k": "inc",
+   "t": "Barnes & Noble discloses data breach exposing customer info",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4941ee6ec4"
+   ],
+   "co": "Barnes & Noble"
+  },
+  {
+   "id": "hacker-conversations-alon-noy-growing-1215",
+   "k": "inc",
+   "t": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Israel",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc5bd04e3d0"
+   ]
+  },
+  {
+   "id": "citizen-developer-security-why-every-1215",
+   "k": "inc",
+   "t": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r62a49de440"
+   ]
+  },
+  {
+   "id": "woolworths-reports-180-million-sales-1215",
+   "k": "inc",
+   "t": "Woolworths reports $180 million sales loss after cyberattacks",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc6540ec126"
+   ],
+   "co": "Woolworths"
+  },
+  {
+   "id": "akira-ransomware-disrupted-bulletproof-hosting-1215",
+   "k": "inc",
+   "t": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r986159cb20"
+   ]
+  },
+  {
+   "id": "supply-chain-attack-on-engine-1215",
+   "k": "inc",
+   "t": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ai",
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3b9e5235c2"
+   ]
+  },
+  {
+   "id": "lg-probe-puts-south-korea-1215",
+   "k": "inc",
+   "t": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r46a428503b"
+   ]
+  },
+  {
+   "id": "eu-sanctions-iranian-hackers-over-1215",
+   "k": "inc",
+   "t": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "15 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5ace6f632b",
+    "r7c0f008a9f"
+   ]
+  },
+  {
+   "id": "apple-patches-december-2026-tue-1215",
+   "k": "inc",
+   "t": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r690619d912"
+   ]
+  },
+  {
+   "id": "apple-ios-27-3-brings-1215",
+   "k": "inc",
+   "t": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r16cdedc1bf"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "cloud-security-credentials-can-be-1215",
+   "k": "inc",
+   "t": "Cloud security: Credentials can be rotated, but trust can't",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb5ee0d0d92"
+   ]
+  },
+  {
+   "id": "pendlock-backdoor-waits-for-attacker-1215",
+   "k": "inc",
+   "t": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Italy",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r116eeedaf5"
+   ]
+  },
+  {
+   "id": "trend-micro-discloses-data-breach-1215",
+   "k": "inc",
+   "t": "Trend Micro discloses data breach after NemesIIS attacks",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "raf19ba0e8c"
+   ],
+   "co": "Trend Micro"
+  },
+  {
+   "id": "bex-supply-chain-attack-dumps-1215",
+   "k": "inc",
+   "t": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9381a719dc"
+   ],
+   "sw": "GitHub Actions"
+  },
+  {
+   "id": "metlife-confirms-cyberattack-that-exposed-1215",
+   "k": "inc",
+   "t": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "sev": "crit",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5707298eb3"
+   ],
+   "co": "MetLife"
+  },
+  {
+   "id": "ai-powered-attack-hijacked-deutz-1215",
+   "k": "inc",
+   "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ai",
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r44d51d4265"
+   ]
+  },
+  {
+   "id": "hackers-breach-redsys-payment-gateway-1215",
+   "k": "inc",
+   "t": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Spain",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6ffc6b38cf"
+   ],
+   "co": "Redsys"
+  }
+ ]
+}
