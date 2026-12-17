@@ -1,0 +1,1720 @@
+{
+ "meta": {
+  "edition": "2026-12-17",
+  "prev": "2026-12-16",
+  "compiled": "2026-12-17T08:57-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-18T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "trellix-1216",
+   "claris-filemaker-server-1216",
+   "veeam-service-provider-console-1216",
+   "trellix-1216x",
+   "sap-netweaver-as-abap-and-1216"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "claris-filemaker-server-1216",
+  "veeam-service-provider-console-1216",
+  "f5-big-ip-1216",
+  "microsoft-windows-1216",
+  "trellix-1216x",
+  "cisco-secure-firewall-adaptive-security-1216",
+  "sap-netweaver-as-abap-and-1216",
+  "adobe-experience-manager-1216",
+  "adodb-adodb-1216",
+  "liferay-portal-and-dxp-1216",
+  "grafana-grafana-1216",
+  "vercel-next-js-1216",
+  "apache-http-server-1216",
+  "argo-project-argo-cd-1216",
+  "google-chromium-1216",
+  "apache-tomcat-1216",
+  "apple-multiple-products-1216",
+  "zyxel-multiple-firewalls-1216",
+  "24-year-old-oracle24shell-database-1216",
+  "ardian-listed-by-the-whitearmor-1216",
+  "hackers-exploit-critical-fortiweb-flaw-1216",
+  "resy-dining-reservation-service-taken-1216",
+  "cisa-cyber-researchers-warn-of-1216",
+  "eset-identifies-new-wiper-malware-1216",
+  "hostelworld-data-breach-exposes-guest-1216",
+  "luxury-watchmaker-omega-discloses-data-1216",
+  "philippine-british-assurance-listed-by-1216",
+  "uae-saudi-institutions-targeted-by-1217",
+  "what-you-type-can-leak-1217",
+  "your-build-pipeline-is-someone-1217",
+  "hackers-breach-u-s-justice-1217",
+  "ico-fines-nhs-dumfries-galloway-1217",
+  "suspected-hack-for-hire-group-1217",
+  "harness-automates-container-image-hardening-1217",
+  "google-opens-its-new-zero-1217",
+  "google-unveils-gemini-titanium-ai-1217",
+  "when-attackers-move-at-machine-1217",
+  "hackers-abuse-jsdelivr-and-lowe-1217",
+  "redis-swaps-signing-key-after-1217"
+ ],
+ "updated": [
+  "recently-patched-fortiweb-vulnerability-comes-1216",
+  "trend-micro-discloses-data-breach-1215",
+  "new-randreaper-uefi-wiper-targets-1216",
+  "velocity-trade-listed-by-the-1206",
+  "hackers-exploited-cvss-10-0-1125",
+  "italy-and-switzerland-warn-of-1125",
+  "uk-s-biggest-spending-government-1130",
+  "hackers-now-exploit-critical-drupal-1125",
+  "attackers-exploit-critical-microsoft-exchange-1207",
+  "avant-data-breach-impacts-close-1211",
+  "ransomware-attacks-surge-23-in-1125"
+ ],
+ "kevNew": [
+  "CVE-2022-32793",
+  "CVE-2022-26771",
+  "CVE-2024-3157",
+  "CVE-2026-120017",
+  "CVE-2025-29927",
+  "CVE-2026-86934",
+  "CVE-2026-58072",
+  "CVE-2026-58073",
+  "CVE-2026-41225",
+  "CVE-2025-54249",
+  "CVE-2025-4576",
+  "CVE-2025-4123",
+  "CVE-2025-4388",
+  "CVE-2025-46337",
+  "CVE-2024-38474",
+  "CVE-2024-25608",
+  "CVE-2024-37152",
+  "CVE-2023-45648",
+  "CVE-2022-0342",
+  "CVE-2026-142383",
+  "CVE-2026-131524",
+  "CVE-2026-145705",
+  "CVE-2026-13403"
+ ],
+ "entries": [
+  {
+   "id": "hackers-exploited-cvss-10-0-1125",
+   "k": "inc",
+   "t": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by The Hacker News"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r916629091c",
+    "r85e7263061",
+    "rb8d645fae3"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "hackers-now-exploit-critical-drupal-1125",
+   "k": "inc",
+   "t": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7bb089ac45",
+    "r852a324e96",
+    "rd8320cc8fc"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "ransomware-attacks-surge-23-in-1125",
+   "k": "inc",
+   "t": "Ransomware Attacks Surge 23% in October Following Record Quarter",
+   "sev": "high",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The continued rise in ransomware attacks may reflect a new cyber environment, NCC Group researchers have warned",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Ransomware Attacks Hit Record Monthly High in November"
+    ],
+    [
+     "17 Dec",
+     "New reporting: N0n Group Makes Up Quarter of Ransomware Attacks in November"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r791c47d893",
+    "re708e3ef16",
+    "rc89dadd631"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "italy-and-switzerland-warn-of-1125",
+   "k": "inc",
+   "t": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Italy",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Switzerland warns of surge in cyberattacks on its critical infrastructure"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r63da0c2dc0",
+    "r36f091734c"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "uk-s-biggest-spending-government-1130",
+   "k": "inc",
+   "t": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "sev": "crit",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat"
+    ],
+    [
+     "17 Dec",
+     "New reporting: US Justice Department confirms cyberattack amid AI hacking wave"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9413ce11cc",
+    "r7aac286178",
+    "r25817a02b5"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "velocity-trade-listed-by-the-1206",
+   "k": "inc",
+   "t": "Velocity Trade listed by the 2027 Dataleaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-06",
+   "added": "2026-12-07",
+   "when": "6 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The 2027 Dataleaks group listed Velocity Trade (Financial Services, AU) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "14 Dec",
+     "New reporting: FNZ Bank SE listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "17 Dec",
+     "New reporting: bondturner.com listed by the 2027 Dataleaks ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r172a2d1393",
+    "rba644fa4b0",
+    "r8b75ee9ce9",
+    "re87763d8b4",
+    "r3a018b77f1"
+   ],
+   "co": "Velocity Trade",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "attackers-exploit-critical-microsoft-exchange-1207",
+   "k": "inc",
+   "t": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re625dc42ba",
+    "re6916d1668",
+    "ra1a2256693",
+    "rebb69547bd",
+    "r7829509fb2"
+   ],
+   "sw": "Microsoft Exchange Server, Microsoft Outlook",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "avant-data-breach-impacts-close-1211",
+   "k": "inc",
+   "t": "Avant Data Breach Impacts Close to 11 Million People",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Abbott Data Breach Reportedly Impacts 14.5 Million People"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4939b72162",
+    "r8d05e35d6b"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "trend-micro-discloses-data-breach-1215",
+   "k": "inc",
+   "t": "Trend Micro discloses data breach after NemesIIS attacks",
+   "sev": "high",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Trend Micro discloses data breach after NemesIIS attacks"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "raf19ba0e8c",
+    "r24a5919027",
+    "r8745427e6d",
+    "r4181c01c28"
+   ],
+   "co": "Trend Micro",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "new-randreaper-uefi-wiper-targets-1216",
+   "k": "inc",
+   "t": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Israel",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "17 Dec",
+     "New reporting: RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc8ae270527",
+    "rb11e4ef71b",
+    "r548c8e1007"
+   ],
+   "sw": "Windows",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "recently-patched-fortiweb-vulnerability-comes-1216",
+   "k": "flaw",
+   "t": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "17 Dec",
+     "New reporting: Recently Patched FortiWeb Vulnerability Comes Under Attack"
+    ]
+   ],
+   "fix": "Check the vendor advisory for the fixed version.",
+   "s": [
+    "rc267cac1c7",
+    "r7947132cac",
+    "rbd106659f9"
+   ],
+   "sw": "Fortinet FortiWeb",
+   "cve": "CVE-2026-142383",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "claris-filemaker-server-1216",
+   "k": "flaw",
+   "t": "Claris FileMaker Server: Authorization Bypass Through User-Controlled Key",
+   "sw": "Claris FileMaker Server",
+   "cve": "CVE-2026-86934 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "veeam-service-provider-console-1216",
+   "k": "flaw",
+   "t": "Veeam Service Provider Console: Authentication Bypass Using an Alternate Path or Channel",
+   "sw": "Veeam Service Provider Console",
+   "cve": "CVE-2026-58073 · CVE-2026-58072 · CVSS 9.5",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "f5-big-ip-1216",
+   "k": "flaw",
+   "t": "F5 BIG-IP: Incorrect Use of Privileged APIs",
+   "sw": "F5 BIG-IP",
+   "cve": "CVE-2026-41225 · CVSS 8.6",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "microsoft-windows-1216",
+   "k": "flaw",
+   "t": "Microsoft Windows: Out-of-bounds Read",
+   "sw": "Microsoft Windows",
+   "cve": "CVE-2026-145705",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "17 Dec",
+     "New reporting: Microsoft: Windows IIS2Bleed flaw now exploited in attacks"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "rf5301bb035",
+    "r0187562893"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "trellix-1216x",
+   "k": "flaw",
+   "t": "Trellix : Exploited flaw (ENISA)",
+   "sw": "Trellix",
+   "cve": "CVE-2026-13403 · CVSS 10.0",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "cisco-secure-firewall-adaptive-security-1216",
+   "k": "flaw",
+   "t": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Heap-based Buffer Overflow",
+   "sw": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "cve": "CVE-2026-131524",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "17 Dec",
+     "New reporting: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "rbcce8936e7",
+    "r399e2435fe",
+    "r6a4e2f1f08"
+   ],
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "sap-netweaver-as-abap-and-1216",
+   "k": "flaw",
+   "t": "SAP NetWeaver AS ABAP and ABAP Platform: Improper Verification of Cryptographic Signature",
+   "sw": "SAP NetWeaver AS ABAP and ABAP Platform",
+   "cve": "CVE-2026-120017 · CVSS 10.0",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "adobe-experience-manager-1216",
+   "k": "flaw",
+   "t": "Adobe Experience Manager: Server-Side Request Forgery",
+   "sw": "Adobe Experience Manager",
+   "cve": "CVE-2025-54249 · CVSS 6.5",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "30 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "adodb-adodb-1216",
+   "k": "flaw",
+   "t": "ADOdb ADOdb: SQL Injection",
+   "sw": "ADOdb ADOdb",
+   "cve": "CVE-2025-46337 · CVSS 10.0",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "liferay-portal-and-dxp-1216",
+   "k": "flaw",
+   "t": "Liferay Portal and DXP: Cross-Site Scripting",
+   "sw": "Liferay Portal and DXP",
+   "cve": "CVE-2025-4576 · CVE-2025-4388 · CVE-2024-25608 · CVSS 6.9",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote ",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "grafana-grafana-1216",
+   "k": "flaw",
+   "t": "Grafana Grafana: Cross-Site Scripting and Open Redirect",
+   "sw": "Grafana Grafana",
+   "cve": "CVE-2025-4123 · CVSS 6.1",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized…",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "30 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "vercel-next-js-1216",
+   "k": "flaw",
+   "t": "Vercel Next.js: Improper Authorization",
+   "sw": "Vercel Next.js",
+   "cve": "CVE-2025-29927 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "apache-http-server-1216",
+   "k": "flaw",
+   "t": "Apache HTTP Server: Improper Encoding or Escaping of Output",
+   "sw": "Apache HTTP Server",
+   "cve": "CVE-2024-38474 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "argo-project-argo-cd-1216",
+   "k": "flaw",
+   "t": "Argo Project Argo CD: Improper Authentication",
+   "sw": "Argo Project Argo CD",
+   "cve": "CVE-2024-37152 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "google-chromium-1216",
+   "k": "flaw",
+   "t": "Google Chromium: Out-of-Bounds Write",
+   "sw": "Google Chromium",
+   "cve": "CVE-2024-3157 · CVSS 9.6",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "30 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "apache-tomcat-1216",
+   "k": "flaw",
+   "t": "Apache Tomcat: Improper Input Validation",
+   "sw": "Apache Tomcat",
+   "cve": "CVE-2023-45648 · CVSS 5.3",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "apple-multiple-products-1216",
+   "k": "flaw",
+   "t": "Apple Multiple Products: Out-of-Bounds Write",
+   "sw": "Apple Multiple Products",
+   "cve": "CVE-2022-32793 · CVE-2022-26771 · CVSS 7.8",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "zyxel-multiple-firewalls-1216",
+   "k": "flaw",
+   "t": "Zyxel Multiple Firewalls: Improper Authentication",
+   "sw": "Zyxel Multiple Firewalls",
+   "cve": "CVE-2022-0342 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-17",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "19 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "24-year-old-oracle24shell-database-1216",
+   "k": "inc",
+   "t": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd48dfdfb3e"
+   ]
+  },
+  {
+   "id": "ardian-listed-by-the-whitearmor-1216",
+   "k": "inc",
+   "t": "Ardian listed by the Whitearmor ransomware group",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The Whitearmor group listed Ardian (Financial Services, FR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r732a757ee5"
+   ],
+   "co": "Ardian"
+  },
+  {
+   "id": "hackers-exploit-critical-fortiweb-flaw-1216",
+   "k": "inc",
+   "t": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r05223b703a"
+   ],
+   "sw": "Fortinet FortiWeb"
+  },
+  {
+   "id": "resy-dining-reservation-service-taken-1216",
+   "k": "inc",
+   "t": "Resy dining reservation service taken offline after security incident",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r15568c30b1"
+   ]
+  },
+  {
+   "id": "cisa-cyber-researchers-warn-of-1216",
+   "k": "inc",
+   "t": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rab60c85c03"
+   ]
+  },
+  {
+   "id": "eset-identifies-new-wiper-malware-1216",
+   "k": "inc",
+   "t": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Israel",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4f3db81319"
+   ]
+  },
+  {
+   "id": "hostelworld-data-breach-exposes-guest-1216",
+   "k": "inc",
+   "t": "Hostelworld data breach exposes guest bookings, contact details",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0e570f4b2e"
+   ],
+   "co": "Hostelworld"
+  },
+  {
+   "id": "luxury-watchmaker-omega-discloses-data-1216",
+   "k": "inc",
+   "t": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "Switzerland",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe64bcefc2"
+   ]
+  },
+  {
+   "id": "philippine-british-assurance-listed-by-1216",
+   "k": "inc",
+   "t": "Philippine British Assurance listed by the thegentlemen ransomware group",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-17",
+   "when": "16 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The thegentlemen group listed Philippine British Assurance (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "refc121b43a"
+   ],
+   "co": "Philippine British Assurance"
+  },
+  {
+   "id": "uae-saudi-institutions-targeted-by-1217",
+   "k": "inc",
+   "t": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rabbda4a40d"
+   ]
+  },
+  {
+   "id": "what-you-type-can-leak-1217",
+   "k": "inc",
+   "t": "What you type can leak when AI agents train on your device",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not. The agents were trained with federated learning, a…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb83d745e27"
+   ]
+  },
+  {
+   "id": "your-build-pipeline-is-someone-1217",
+   "k": "inc",
+   "t": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, ……",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfacee0595a"
+   ]
+  },
+  {
+   "id": "hackers-breach-u-s-justice-1217",
+   "k": "inc",
+   "t": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "sev": "crit",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r13cb8a387c"
+   ]
+  },
+  {
+   "id": "ico-fines-nhs-dumfries-galloway-1217",
+   "k": "inc",
+   "t": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd84bdc102e"
+   ]
+  },
+  {
+   "id": "suspected-hack-for-hire-group-1217",
+   "k": "inc",
+   "t": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human",
+    "state"
+   ],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf999c1ba40"
+   ]
+  },
+  {
+   "id": "harness-automates-container-image-hardening-1217",
+   "k": "inc",
+   "t": "Harness automates container image hardening to accelerate zero-day remediation",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re838a68e6a"
+   ]
+  },
+  {
+   "id": "google-opens-its-new-zero-1217",
+   "k": "inc",
+   "t": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4f7f45e5ea"
+   ]
+  },
+  {
+   "id": "google-unveils-gemini-titanium-ai-1217",
+   "k": "inc",
+   "t": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9f5a42575f"
+   ]
+  },
+  {
+   "id": "when-attackers-move-at-machine-1217",
+   "k": "inc",
+   "t": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r09daa46bdf"
+   ]
+  },
+  {
+   "id": "hackers-abuse-jsdelivr-and-lowe-1217",
+   "k": "inc",
+   "t": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf0b3597877"
+   ]
+  },
+  {
+   "id": "redis-swaps-signing-key-after-1217",
+   "k": "inc",
+   "t": "Redis Swaps Signing Key After Attack on Its Build Systems",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r771b1127b8"
+   ]
+  }
+ ]
+}
