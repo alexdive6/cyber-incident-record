@@ -1,0 +1,1349 @@
+{
+ "meta": {
+  "edition": "2026-12-18",
+  "prev": "2026-12-17",
+  "compiled": "2026-12-18T08:36-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-19T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "barracuda-networks-email-security-gateway-1217",
+   "ping-identity-pingam-1217",
+   "trellix-1216",
+   "sonicwall-warns-of-suspected-exploitation-1218",
+   "claris-filemaker-server-1216"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "drupal-core-1217",
+  "barracuda-networks-email-security-gateway-1217",
+  "ping-identity-pingam-1217",
+  "us-justice-department-reportedly-hacked-1217",
+  "ai-agents-at-fortune-500-1217",
+  "canada-s-alberta-province-says-1217",
+  "pour-one-out-for-our-1217",
+  "redis-suffers-security-breach-exposing-1217",
+  "iranian-espionage-campaign-targeting-academics-1217",
+  "booking-com-warns-of-third-1217",
+  "abbott-suffers-14m-data-breach-1217",
+  "russian-man-gets-100-months-1217",
+  "crypto-thefts-top-record-10-1217",
+  "russian-hacker-jailed-for-attacks-1217",
+  "proactive-leadership-communication-as-part-1217",
+  "hackers-exploit-two-more-acronis-1218",
+  "hawaii-real-estate-loan-document-1218",
+  "deloitte-data-breach-exposed-info-1218",
+  "gitlab-19-7-adds-safeguards-1218",
+  "suspected-iranian-hackers-use-fake-1218",
+  "north-korean-hackers-set-up-1218"
+ ],
+ "updated": [
+  "iqstel-inc-iqst-reports-a-1119",
+  "barclays-plc-listed-by-the-1209",
+  "redis-swaps-signing-key-after-1217",
+  "hackers-exploit-cvss-10-0-1216",
+  "nemesiis-exploitation-surges-as-attackers-1211",
+  "germany-sends-security-alerts-to-1216",
+  "threatsday-ai-attacks-hit-100-1203",
+  "negofin-saeca-listed-by-the-1203",
+  "us-air-force-cloud-platform-1127",
+  "lockebridge-capital-partners-listed-by-1126",
+  "fannie-mae-listed-by-the-1215",
+  "uk-retailers-hit-by-wave-1216",
+  "banco-de-san-juan-listed-1204",
+  "velocity-trade-listed-by-the-1206",
+  "drupal-warns-of-new-site-1127",
+  "4http2shell-cacti-vulnerability-exploited-in-1130"
+ ],
+ "kevNew": [
+  "CVE-2026-151754",
+  "CVE-2026-154269",
+  "CVE-2026-133146"
+ ],
+ "entries": [
+  {
+   "id": "iqstel-inc-iqst-reports-a-1119",
+   "k": "inc",
+   "t": "iQSTEL Inc  (IQST) reports a material cybersecurity incident to the SEC",
+   "sev": "high",
+   "iso": "2026-11-19",
+   "added": "2026-11-21",
+   "when": "19 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "iQSTEL Inc  (IQST) filed a Form 8-K under Item 1.05, the item US-listed companies use for a cybersecurity incident they judge material.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Nov",
+     "Reported by SEC"
+    ],
+    [
+     "25 Nov",
+     "New reporting: KAVILCO INC/WA/ reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "8 Dec",
+     "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "9 Dec",
+     "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Soluna Holdings, Inc  (SLNH, SLNHP) reports a material cybersecurity incident to the SEC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb6df6880b9",
+    "r1f63dfa342",
+    "r6ffb05aee3",
+    "r8bac52ba8a",
+    "r3617657762"
+   ],
+   "co": "iQSTEL Inc",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lockebridge-capital-partners-listed-by-1126",
+   "k": "inc",
+   "t": "LockeBridge Capital Partners listed by the PixelLeaks ransomware group",
+   "sev": "med",
+   "iso": "2026-11-26",
+   "added": "2026-11-27",
+   "when": "26 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The PixelLeaks group listed Keyes Financial Strategies Inc. (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: Pacific Capital listed by the qilin ransomware group"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Uwharrie Capital listed by the qilin ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Bain Capital listed by the emperador ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9d001d30a8",
+    "r2f797b494e",
+    "r79b1b13400",
+    "r04869416e3",
+    "r4b3d710f7b",
+    "r05e5aed9bc",
+    "r827ab7840d"
+   ],
+   "co": "LockeBridge Capital Partners, MHC Financial Inc, Keyes Financial Strategies Inc.",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "drupal-warns-of-new-site-1127",
+   "k": "inc",
+   "t": "Drupal warns of new site takeover flaw exploited in attacks",
+   "sev": "high",
+   "iso": "2026-11-27",
+   "added": "2026-11-27",
+   "when": "27 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "27 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Second Anthropic-Found Drupal Flaw Comes Under Attack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r30a43f231a",
+    "rc738d75e21"
+   ],
+   "co": "Drupal",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "us-air-force-cloud-platform-1127",
+   "k": "inc",
+   "t": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "sev": "high",
+   "iso": "2026-11-27",
+   "added": "2026-11-27",
+   "when": "27 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "18 Dec",
+     "New reporting: What We Missed: Chinese Code Found in Air Force's Platform One"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2778b393e6",
+    "r166f2de100"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "4http2shell-cacti-vulnerability-exploited-in-1130",
+   "k": "inc",
+   "t": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Dec",
+     "New reporting: ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Vulnerability Exploited in Chrome Among 347 Fixed by Apple"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Critical Ping Identity Vulnerability Exploited in Attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5e955290",
+    "r8704d10219",
+    "rfa5dc94dd9",
+    "r52eb28b41e"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "threatsday-ai-attacks-hit-100-1203",
+   "k": "inc",
+   "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "18 Dec",
+     "New reporting: ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8ec3d30069",
+    "rdc804eb1f5"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "negofin-saeca-listed-by-the-1203",
+   "k": "inc",
+   "t": "Negofin SAECA listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The qilin group listed Negofin SAECA (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Paycheck Advance listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1dbb0bb674",
+    "r25972d0268"
+   ],
+   "co": "Negofin SAECA",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "banco-de-san-juan-listed-1204",
+   "k": "inc",
+   "t": "Banco de San Juan listed by the thegentlemen ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The thegentlemen group listed Banco de San Juan (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Ibercaja Banco S.A listed by the medusalocker ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9395d890f9",
+    "r8f34e639ea"
+   ],
+   "co": "Banco de San Juan",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "velocity-trade-listed-by-the-1206",
+   "k": "inc",
+   "t": "Velocity Trade listed by the 2027 Dataleaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-06",
+   "added": "2026-12-07",
+   "when": "6 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The 2027 Dataleaks group listed Velocity Trade (Financial Services, AU) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "14 Dec",
+     "New reporting: FNZ Bank SE listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "17 Dec",
+     "New reporting: bondturner.com listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: BSP Equity Trade Documents listed by the medusalocker ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r172a2d1393",
+    "rba644fa4b0",
+    "r8b75ee9ce9",
+    "re87763d8b4",
+    "r3a018b77f1",
+    "r545eb10ed6"
+   ],
+   "co": "Velocity Trade",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "barclays-plc-listed-by-the-1209",
+   "k": "inc",
+   "t": "Barclays PLC listed by the N0n ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: HSBC Holdings plc listed by the N0n ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: N0n Group Makes Up Quarter of Ransomware Attacks in November"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45ef8781de",
+    "r56337b6a50",
+    "rc89dadd631",
+    "r878ef2d8fa"
+   ],
+   "co": "Barclays PLC",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "nemesiis-exploitation-surges-as-attackers-1211",
+   "k": "inc",
+   "t": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "sev": "med",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys"
+    ],
+    [
+     "18 Dec",
+     "New reporting: NemesIIS exploitation: From reconnaissance to ransomware"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd1b6540d1",
+    "ra998381d83",
+    "r0a2deefea7"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "fannie-mae-listed-by-the-1215",
+   "k": "inc",
+   "t": "Fannie Mae listed by the emperador ransomware group",
+   "sev": "med",
+   "iso": "2026-12-15",
+   "added": "2026-12-15",
+   "when": "15 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The emperador group listed Fannie Mae (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "15 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Blackstone listed by the emperador ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r938a25fd47",
+    "rb267f756d1"
+   ],
+   "co": "Fannie Mae",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "hackers-exploit-cvss-10-0-1216",
+   "k": "inc",
+   "t": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "16 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Hackers now exploit max-severity SAP NetWeaver flaw in attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r33b1db4364",
+    "rdfdd22e584",
+    "r680302cefb",
+    "r4c83a0ad4a"
+   ],
+   "sw": "SAP NetWeaver",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "uk-retailers-hit-by-wave-1216",
+   "k": "inc",
+   "t": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "18 Dec",
+     "New reporting: More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra217d4e2b9",
+    "rda5dc26b98"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "germany-sends-security-alerts-to-1216",
+   "k": "inc",
+   "t": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Germany",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Germany sends Android device alerts to Keenadu malware victims"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9aeecdebea",
+    "r099115c886"
+   ],
+   "sw": "Android",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "redis-swaps-signing-key-after-1217",
+   "k": "inc",
+   "t": "Redis Swaps Signing Key After Attack on Its Build Systems",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Redis Swaps Signing Key After Attack on Its Build Systems"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r771b1127b8",
+    "r8b06de2473"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "drupal-core-1217",
+   "k": "flaw",
+   "t": "Drupal Core: Missing Authorization",
+   "sw": "Drupal Core",
+   "cve": "CVE-2026-154269 · CVSS 5.3",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "when": "17 Dec",
+   "e": "flaw",
+   "added": "2026-12-18",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "17 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "20 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "barracuda-networks-email-security-gateway-1217",
+   "k": "flaw",
+   "t": "Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection",
+   "sw": "Barracuda Networks Email Security Gateway (ESG)",
+   "cve": "CVE-2026-151754 · CVSS 9.2",
+   "sev": "crit",
+   "iso": "2026-12-17",
+   "when": "17 Dec",
+   "e": "flaw",
+   "added": "2026-12-18",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "17 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "20 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "18 Dec",
+     "New reporting: Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "rad4e33f9e9",
+    "r6536eaddc3",
+    "r309bc5a2a1"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "ping-identity-pingam-1217",
+   "k": "flaw",
+   "t": "Ping Identity PingAM: Incomplete List of Disallowed Inputs",
+   "sw": "Ping Identity PingAM",
+   "cve": "CVE-2026-133146 · CVSS 9.5",
+   "sev": "crit",
+   "iso": "2026-12-17",
+   "when": "17 Dec",
+   "e": "flaw",
+   "added": "2026-12-18",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "17 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "20 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "18 Dec",
+     "New reporting: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r73d77e45cf"
+   ],
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "us-justice-department-reportedly-hacked-1217",
+   "k": "inc",
+   "t": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "US",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4181c01c28"
+   ]
+  },
+  {
+   "id": "ai-agents-at-fortune-500-1217",
+   "k": "inc",
+   "t": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ai",
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd5942b39bf"
+   ]
+  },
+  {
+   "id": "canada-s-alberta-province-says-1217",
+   "k": "inc",
+   "t": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1fb003b9e7"
+   ]
+  },
+  {
+   "id": "pour-one-out-for-our-1217",
+   "k": "inc",
+   "t": "Pour one out for our incident response friends",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Talos"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf743e2a9e9"
+   ]
+  },
+  {
+   "id": "redis-suffers-security-breach-exposing-1217",
+   "k": "inc",
+   "t": "Redis suffers security breach exposing customer database backups",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2dd4c3192c"
+   ],
+   "co": "Redis"
+  },
+  {
+   "id": "iranian-espionage-campaign-targeting-academics-1217",
+   "k": "inc",
+   "t": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6ced31b4e4"
+   ]
+  },
+  {
+   "id": "booking-com-warns-of-third-1217",
+   "k": "inc",
+   "t": "Booking.com warns of third-party breach exposing ID verification data",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user. Booking.com didn’t name the provider or disclose when the unauthorized access…",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "18 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r03ae1b5cd9",
+    "ra9c06c4df1"
+   ],
+   "co": "Booking.com"
+  },
+  {
+   "id": "abbott-suffers-14m-data-breach-1217",
+   "k": "inc",
+   "t": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45b9ec9960"
+   ]
+  },
+  {
+   "id": "russian-man-gets-100-months-1217",
+   "k": "inc",
+   "t": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by CyberScoop"
+    ],
+    [
+     "18 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3101a052be",
+    "r5a757784d6"
+   ]
+  },
+  {
+   "id": "crypto-thefts-top-record-10-1217",
+   "k": "inc",
+   "t": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "sev": "crit",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "state"
+   ],
+   "sec": "CRYPTO",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8f64ba1416"
+   ]
+  },
+  {
+   "id": "russian-hacker-jailed-for-attacks-1217",
+   "k": "inc",
+   "t": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbfad511bba"
+   ]
+  },
+  {
+   "id": "proactive-leadership-communication-as-part-1217",
+   "k": "inc",
+   "t": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: \"Saw this in the news: are we vulnerable? What are we…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by SANS ISC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r231abe09eb"
+   ]
+  },
+  {
+   "id": "hackers-exploit-two-more-acronis-1218",
+   "k": "inc",
+   "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2621a25523"
+   ]
+  },
+  {
+   "id": "hawaii-real-estate-loan-document-1218",
+   "k": "inc",
+   "t": "Hawaii Real Estate Loan Document Archive listed by the medusalocker ransomware group",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The medusalocker group listed Hawaii Real Estate Loan Document Archive (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5f18182e92"
+   ],
+   "co": "Hawaii Real Estate Loan Document Archive"
+  },
+  {
+   "id": "deloitte-data-breach-exposed-info-1218",
+   "k": "inc",
+   "t": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf23de44869"
+   ],
+   "co": "Deloitte"
+  },
+  {
+   "id": "gitlab-19-7-adds-safeguards-1218",
+   "k": "inc",
+   "t": "GitLab 19.7 adds safeguards for agent-driven software development",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, and that speed only…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r48dc054715"
+   ],
+   "sw": "GitLab"
+  },
+  {
+   "id": "suspected-iranian-hackers-use-fake-1218",
+   "k": "inc",
+   "t": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r12db1dfe53"
+   ],
+   "sw": "Windows, Apple iOS / macOS"
+  },
+  {
+   "id": "north-korean-hackers-set-up-1218",
+   "k": "inc",
+   "t": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "state"
+   ],
+   "sec": "CRYPTO",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re3f0981b12"
+   ]
+  }
+ ]
+}

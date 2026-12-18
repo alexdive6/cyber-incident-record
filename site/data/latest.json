@@ -1,19 +1,19 @@
 {
 "schema": 1,
 "meta": {
-"edition": "2026-12-17",
-"prev": "2026-12-16",
-"compiled": "2026-12-17T08:57-05:00",
+"edition": "2026-12-18",
+"prev": "2026-12-17",
+"compiled": "2026-12-18T08:36-05:00",
 "tz": "America/New_York",
 "mode": "live",
-"nextRun": "2026-12-18T02:00-05:00",
+"nextRun": "2026-12-19T02:00-05:00",
 "from": "2026-10-01",
 "actNow": [
+"barracuda-networks-email-security-gateway-1217",
+"ping-identity-pingam-1217",
 "trellix-1216",
-"claris-filemaker-server-1216",
-"veeam-service-provider-console-1216",
-"trellix-1216x",
-"sap-netweaver-as-abap-and-1216"
+"sonicwall-warns-of-suspected-exploitation-1218",
+"claris-filemaker-server-1216"
 ],
 "health": {
 "ok": 30,
@@ -24,7 +24,7 @@
 },
 {
 "n": "Australian Cyber Security Centre",
-"err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+"err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
 }
 ],
 "total": 36
@@ -4033,6 +4033,10 @@
 [
 "9 Dec",
 "New reporting: AGCO CORP /DE  (AGCO) reports a material cybersecurity incident to the SEC"
+],
+[
+"18 Dec",
+"New reporting: Soluna Holdings, Inc  (SLNH, SLNHP) reports a material cybersecurity incident to the SEC"
 ]
 ],
 "fix": "Under investigation.",
@@ -4040,10 +4044,11 @@
 "rb6df6880b9",
 "r1f63dfa342",
 "r6ffb05aee3",
-"r8bac52ba8a"
+"r8bac52ba8a",
+"r3617657762"
 ],
 "co": "iQSTEL Inc",
-"updated": "2026-12-09"
+"updated": "2026-12-18"
 },
 {
 "id": "careers360-3-609-421-accounts-1119",
@@ -7538,6 +7543,10 @@
 [
 "16 Dec",
 "New reporting: Uwharrie Capital listed by the qilin ransomware group"
+],
+[
+"18 Dec",
+"New reporting: Bain Capital listed by the emperador ransomware group"
 ]
 ],
 "fix": "Under investigation.",
@@ -7546,10 +7555,12 @@
 "r2f797b494e",
 "r79b1b13400",
 "r04869416e3",
-"r4b3d710f7b"
+"r4b3d710f7b",
+"r05e5aed9bc",
+"r827ab7840d"
 ],
 "co": "LockeBridge Capital Partners, MHC Financial Inc, Keyes Financial Strategies Inc.",
-"updated": "2026-12-16"
+"updated": "2026-12-18"
 },
 {
 "id": "cyberattack-disrupts-global-news-distribution-1126",
@@ -7869,13 +7880,19 @@
 [
 "27 Nov",
 "Reported by BleepingComputer"
+],
+[
+"18 Dec",
+"New reporting: Second Anthropic-Found Drupal Flaw Comes Under Attack"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r30a43f231a"
+"r30a43f231a",
+"rc738d75e21"
 ],
-"co": "Drupal"
+"co": "Drupal",
+"updated": "2026-12-18"
 },
 {
 "id": "in-other-news-tanker-cyberattacks-1127",
@@ -8038,12 +8055,18 @@
 [
 "27 Nov",
 "Reported by BleepingComputer"
+],
+[
+"18 Dec",
+"New reporting: What We Missed: Chinese Code Found in Air Force's Platform One"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r2778b393e6"
-]
+"r2778b393e6",
+"r166f2de100"
+],
+"updated": "2026-12-18"
 },
 {
 "id": "suspected-vietnam-linked-hackers-target-1127",
@@ -9200,15 +9223,20 @@
 [
 "15 Dec",
 "New reporting: Vulnerability Exploited in Chrome Among 347 Fixed by Apple"
+],
+[
+"18 Dec",
+"New reporting: Critical Ping Identity Vulnerability Exploited in Attacks"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
 "rfe5e955290",
 "r8704d10219",
-"rfa5dc94dd9"
+"rfa5dc94dd9",
+"r52eb28b41e"
 ],
-"updated": "2026-12-15"
+"updated": "2026-12-18"
 },
 {
 "id": "german-drugstore-dm-discloses-bazaarvoice-1130",
@@ -10888,12 +10916,18 @@
 [
 "3 Dec",
 "Reported by The Hacker News"
+],
+[
+"18 Dec",
+"New reporting: ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r8ec3d30069"
-]
+"r8ec3d30069",
+"rdc804eb1f5"
+],
+"updated": "2026-12-18"
 },
 {
 "id": "uk-to-ban-ransom-payments-1203",
@@ -10976,13 +11010,19 @@
 [
 "3 Dec",
 "Reported by ransomware.live"
+],
+[
+"18 Dec",
+"New reporting: Paycheck Advance listed by the qilin ransomware group"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r1dbb0bb674"
+"r1dbb0bb674",
+"r25972d0268"
 ],
-"co": "Negofin SAECA"
+"co": "Negofin SAECA",
+"updated": "2026-12-18"
 },
 {
 "id": "doordash-discloses-data-breach-caused-1203",
@@ -11682,13 +11722,19 @@
 [
 "4 Dec",
 "Reported by ransomware.live"
+],
+[
+"18 Dec",
+"New reporting: Ibercaja Banco S.A listed by the medusalocker ransomware group"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r9395d890f9"
+"r9395d890f9",
+"r8f34e639ea"
 ],
-"co": "Banco de San Juan"
+"co": "Banco de San Juan",
+"updated": "2026-12-18"
 },
 {
 "id": "g-skill-website-hacked-to-1204",
@@ -11950,6 +11996,10 @@
 [
 "17 Dec",
 "New reporting: bondturner.com listed by the 2027 Dataleaks ransomware group"
+],
+[
+"18 Dec",
+"New reporting: BSP Equity Trade Documents listed by the medusalocker ransomware group"
 ]
 ],
 "fix": "Under investigation.",
@@ -11958,10 +12008,11 @@
 "rba644fa4b0",
 "r8b75ee9ce9",
 "re87763d8b4",
-"r3a018b77f1"
+"r3a018b77f1",
+"r545eb10ed6"
 ],
 "co": "Velocity Trade",
-"updated": "2026-12-17"
+"updated": "2026-12-18"
 },
 {
 "id": "fbi-urges-automated-defenses-against-1206",
@@ -14023,7 +14074,7 @@
 ],
 "sec": "FIN",
 "reg": "GLOBAL",
-"conf": "claim",
+"conf": "confirmed",
 "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
 "how": "Not disclosed.",
 "tl": [
@@ -14034,15 +14085,21 @@
 [
 "10 Dec",
 "New reporting: HSBC Holdings plc listed by the N0n ransomware group"
+],
+[
+"18 Dec",
+"New reporting: N0n Group Makes Up Quarter of Ransomware Attacks in November"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
 "r45ef8781de",
-"r56337b6a50"
+"r56337b6a50",
+"rc89dadd631",
+"r878ef2d8fa"
 ],
 "co": "Barclays PLC",
-"updated": "2026-12-10"
+"updated": "2026-12-18"
 },
 {
 "id": "clickfix-attacks-install-opencode-ai-1209",
@@ -15790,14 +15847,19 @@
 [
 "12 Dec",
 "New reporting: NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys"
+],
+[
+"18 Dec",
+"New reporting: NemesIIS exploitation: From reconnaissance to ransomware"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
 "rcd1b6540d1",
-"ra998381d83"
+"ra998381d83",
+"r0a2deefea7"
 ],
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "id": "us-labor-department-coordinating-with-1211",
@@ -16974,13 +17036,19 @@
 [
 "15 Dec",
 "Reported by ransomware.live"
+],
+[
+"18 Dec",
+"New reporting: Blackstone listed by the emperador ransomware group"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r938a25fd47"
+"r938a25fd47",
+"rb267f756d1"
 ],
-"co": "Fannie Mae"
+"co": "Fannie Mae",
+"updated": "2026-12-18"
 },
 {
 "id": "william-blair-company-listed-by-1215",
@@ -17785,15 +17853,21 @@
 [
 "16 Dec",
 "Reported by Help Net Security"
+],
+[
+"18 Dec",
+"New reporting: Hackers now exploit max-severity SAP NetWeaver flaw in attacks"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
 "r33b1db4364",
 "rdfdd22e584",
-"r680302cefb"
+"r680302cefb",
+"r4c83a0ad4a"
 ],
-"sw": "SAP NetWeaver"
+"sw": "SAP NetWeaver",
+"updated": "2026-12-18"
 },
 {
 "id": "japanese-cybersecurity-giant-trend-micro-1216",
@@ -17958,12 +18032,18 @@
 [
 "16 Dec",
 "Reported by Infosecurity"
+],
+[
+"18 Dec",
+"New reporting: More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"ra217d4e2b9"
-]
+"ra217d4e2b9",
+"rda5dc26b98"
+],
+"updated": "2026-12-18"
 },
 {
 "id": "recently-patched-fortiweb-vulnerability-comes-1216",
@@ -18220,13 +18300,19 @@
 [
 "16 Dec",
 "Reported by The Hacker News"
+],
+[
+"18 Dec",
+"New reporting: Germany sends Android device alerts to Keenadu malware victims"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r9aeecdebea"
+"r9aeecdebea",
+"r099115c886"
 ],
-"sw": "Android"
+"sw": "Android",
+"updated": "2026-12-18"
 },
 {
 "id": "city-of-omaha-and-surrounding-1216",
@@ -19423,11 +19509,651 @@
 [
 "17 Dec",
 "Reported by Infosecurity"
+],
+[
+"18 Dec",
+"New reporting: Redis Swaps Signing Key After Attack on Its Build Systems"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"r771b1127b8"
+"r771b1127b8",
+"r8b06de2473"
+],
+"updated": "2026-12-18"
+},
+{
+"id": "drupal-core-1217",
+"k": "flaw",
+"t": "Drupal Core: Missing Authorization",
+"sw": "Drupal Core",
+"cve": "CVE-2026-154269 · CVSS 5.3",
+"sev": "med",
+"iso": "2026-12-17",
+"when": "17 Dec",
+"e": "flaw",
+"added": "2026-12-18",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+"how": "Exploited in the wild, per CISA.",
+"tl": [
+[
+"17 Dec",
+"Added to CISA's exploited list."
+],
+[
+"20 Dec",
+"CISA deadline for US federal agencies."
+]
+],
+"fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"s": [
+"r7947132cac"
+]
+},
+{
+"id": "barracuda-networks-email-security-gateway-1217",
+"k": "flaw",
+"t": "Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection",
+"sw": "Barracuda Networks Email Security Gateway (ESG)",
+"cve": "CVE-2026-151754 · CVSS 9.2",
+"sev": "crit",
+"iso": "2026-12-17",
+"when": "17 Dec",
+"e": "flaw",
+"added": "2026-12-18",
+"tags": [
+"mail"
+],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+"how": "Exploited in the wild, per CISA.",
+"tl": [
+[
+"17 Dec",
+"Added to CISA's exploited list."
+],
+[
+"20 Dec",
+"CISA deadline for US federal agencies."
+],
+[
+"18 Dec",
+"New reporting: Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+]
+],
+"fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"s": [
+"r7947132cac",
+"rad4e33f9e9",
+"r6536eaddc3",
+"r309bc5a2a1"
+],
+"updated": "2026-12-18"
+},
+{
+"id": "ping-identity-pingam-1217",
+"k": "flaw",
+"t": "Ping Identity PingAM: Incomplete List of Disallowed Inputs",
+"sw": "Ping Identity PingAM",
+"cve": "CVE-2026-133146 · CVSS 9.5",
+"sev": "crit",
+"iso": "2026-12-17",
+"when": "17 Dec",
+"e": "flaw",
+"added": "2026-12-18",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+"how": "Exploited in the wild, per CISA.",
+"tl": [
+[
+"17 Dec",
+"Added to CISA's exploited list."
+],
+[
+"20 Dec",
+"CISA deadline for US federal agencies."
+],
+[
+"18 Dec",
+"New reporting: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+]
+],
+"fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"s": [
+"r7947132cac",
+"r73d77e45cf"
+],
+"updated": "2026-12-18"
+},
+{
+"id": "us-justice-department-reportedly-hacked-1217",
+"k": "inc",
+"t": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "US",
+"e": "third",
+"tags": [
+"vendor"
+],
+"sec": "X",
+"reg": "AMER",
+"conf": "reported",
+"sum": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.",
+"how": "Through a third party or supplier.",
+"tl": [
+[
+"17 Dec",
+"Reported by SecurityWeek"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r4181c01c28"
+]
+},
+{
+"id": "ai-agents-at-fortune-500-1217",
+"k": "inc",
+"t": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+"sev": "med",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "third",
+"tags": [
+"ai",
+"vendor"
+],
+"sec": "TECH",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+"how": "Through a third party or supplier.",
+"tl": [
+[
+"17 Dec",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"rd5942b39bf"
+]
+},
+{
+"id": "canada-s-alberta-province-says-1217",
+"k": "inc",
+"t": "Canada’s Alberta province says citizen data stolen during cyberattack",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Canada",
+"e": "undisc",
+"tags": [],
+"sec": "GOV",
+"reg": "AMER",
+"conf": "reported",
+"sum": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by The Record"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r1fb003b9e7"
+]
+},
+{
+"id": "pour-one-out-for-our-1217",
+"k": "inc",
+"t": "Pour one out for our incident response friends",
+"sev": "med",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by Talos"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"rf743e2a9e9"
+]
+},
+{
+"id": "redis-suffers-security-breach-exposing-1217",
+"k": "inc",
+"t": "Redis suffers security breach exposing customer database backups",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [],
+"sec": "TECH",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by BleepingComputer"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r2dd4c3192c"
+],
+"co": "Redis"
+},
+{
+"id": "iranian-espionage-campaign-targeting-academics-1217",
+"k": "inc",
+"t": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+"sev": "med",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [
+"state"
+],
+"sec": "GOV",
+"reg": "EMEA",
+"conf": "reported",
+"sum": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by CyberScoop"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r6ced31b4e4"
+]
+},
+{
+"id": "booking-com-warns-of-third-1217",
+"k": "inc",
+"t": "Booking.com warns of third-party breach exposing ID verification data",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "third",
+"tags": [
+"vendor"
+],
+"sec": "RETAIL",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user. Booking.com didn’t name the provider or disclose when the unauthorized access…",
+"how": "Through a third party or supplier.",
+"tl": [
+[
+"17 Dec",
+"Reported by BleepingComputer"
+],
+[
+"18 Dec",
+"Reported by Help Net Security"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r03ae1b5cd9",
+"ra9c06c4df1"
+],
+"co": "Booking.com"
+},
+{
+"id": "abbott-suffers-14m-data-breach-1217",
+"k": "inc",
+"t": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [],
+"sec": "HEALTH",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by Dark Reading"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r45b9ec9960"
+]
+},
+{
+"id": "russian-man-gets-100-months-1217",
+"k": "inc",
+"t": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+"sev": "high",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Russia",
+"e": "undisc",
+"tags": [],
+"sec": "GOV",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to…",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by CyberScoop"
+],
+[
+"18 Dec",
+"Reported by Help Net Security"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r3101a052be",
+"r5a757784d6"
+]
+},
+{
+"id": "crypto-thefts-top-record-10-1217",
+"k": "inc",
+"t": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+"sev": "crit",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "South Korea",
+"e": "undisc",
+"tags": [
+"finance",
+"state"
+],
+"sec": "CRYPTO",
+"reg": "APAC",
+"conf": "reported",
+"sum": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by The Record"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r8f64ba1416"
+]
+},
+{
+"id": "russian-hacker-jailed-for-attacks-1217",
+"k": "inc",
+"t": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+"sev": "med",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Russia",
+"e": "undisc",
+"tags": [],
+"sec": "IND",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+"how": "Not disclosed.",
+"tl": [
+[
+"17 Dec",
+"Reported by The Record"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"rbfad511bba"
+]
+},
+{
+"id": "proactive-leadership-communication-as-part-1217",
+"k": "inc",
+"t": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+"sev": "med",
+"iso": "2026-12-17",
+"added": "2026-12-18",
+"when": "17 Dec",
+"where": "Global",
+"e": "flaw",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: \"Saw this in the news: are we vulnerable? What are we…",
+"how": "Software flaw exploited.",
+"tl": [
+[
+"17 Dec",
+"Reported by SANS ISC"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r231abe09eb"
+]
+},
+{
+"id": "hackers-exploit-two-more-acronis-1218",
+"k": "inc",
+"t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+"sev": "med",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "Global",
+"e": "flaw",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+"how": "Software flaw exploited.",
+"tl": [
+[
+"18 Dec",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r2621a25523"
+]
+},
+{
+"id": "hawaii-real-estate-loan-document-1218",
+"k": "inc",
+"t": "Hawaii Real Estate Loan Document Archive listed by the medusalocker ransomware group",
+"sev": "med",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "US",
+"e": "undisc",
+"tags": [
+"finance",
+"ransom"
+],
+"sec": "FIN",
+"reg": "AMER",
+"conf": "claim",
+"sum": "The medusalocker group listed Hawaii Real Estate Loan Document Archive (Financial Services, US) on its leak site. Not confirmed by the victim.",
+"how": "Not disclosed.",
+"tl": [
+[
+"18 Dec",
+"Reported by ransomware.live"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r5f18182e92"
+],
+"co": "Hawaii Real Estate Loan Document Archive"
+},
+{
+"id": "deloitte-data-breach-exposed-info-1218",
+"k": "inc",
+"t": "Deloitte data breach exposed info of nearly 390,000 employees",
+"sev": "high",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+"how": "Not disclosed.",
+"tl": [
+[
+"18 Dec",
+"Reported by BleepingComputer"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"rf23de44869"
+],
+"co": "Deloitte"
+},
+{
+"id": "gitlab-19-7-adds-safeguards-1218",
+"k": "inc",
+"t": "GitLab 19.7 adds safeguards for agent-driven software development",
+"sev": "high",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "Global",
+"e": "cred",
+"tags": [],
+"sec": "TECH",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, and that speed only…",
+"how": "Stolen or leaked credentials and keys.",
+"tl": [
+[
+"18 Dec",
+"Reported by Help Net Security"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r48dc054715"
+],
+"sw": "GitLab"
+},
+{
+"id": "suspected-iranian-hackers-use-fake-1218",
+"k": "inc",
+"t": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"sev": "med",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "Global",
+"e": "undisc",
+"tags": [
+"state"
+],
+"sec": "X",
+"reg": "EMEA",
+"conf": "reported",
+"sum": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+"how": "Not disclosed.",
+"tl": [
+[
+"18 Dec",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r12db1dfe53"
+],
+"sw": "Windows, Apple iOS / macOS"
+},
+{
+"id": "north-korean-hackers-set-up-1218",
+"k": "inc",
+"t": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+"sev": "high",
+"iso": "2026-12-18",
+"added": "2026-12-18",
+"when": "18 Dec",
+"where": "South Korea",
+"e": "undisc",
+"tags": [
+"finance",
+"state"
+],
+"sec": "CRYPTO",
+"reg": "APAC",
+"conf": "reported",
+"sum": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+"how": "Not disclosed.",
+"tl": [
+[
+"18 Dec",
+"Reported by Infosecurity"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"re3f0981b12"
 ]
 }
 ],
@@ -20026,6 +20752,51 @@
 ],
 "kev": [
 {
+"cve": "CVE-2026-154269",
+"v": "Drupal",
+"p": "Core",
+"n": "Missing Authorization",
+"a": "2026-12-17",
+"d": "2026-12-20",
+"rw": false,
+"desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+"act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"link": "drupal-core-1217",
+"pub": "2026-12-17",
+"cvss": 5.3
+},
+{
+"cve": "CVE-2026-151754",
+"v": "Barracuda Networks",
+"p": "Email Security Gateway (ESG)",
+"n": "Barracuda Email Security Gateway OS Command Injection",
+"a": "2026-12-17",
+"d": "2026-12-20",
+"rw": false,
+"desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+"act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"link": "barracuda-networks-email-security-gateway-1217",
+"epss_prev": null,
+"epss_d": "2026-12-18",
+"epss": 0.0115,
+"pub": "2026-12-16",
+"cvss": 9.2
+},
+{
+"cve": "CVE-2026-133146",
+"v": "Ping Identity",
+"p": "PingAM",
+"n": "Incomplete List of Disallowed Inputs",
+"a": "2026-12-17",
+"d": "2026-12-20",
+"rw": false,
+"desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+"act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+"link": "ping-identity-pingam-1217",
+"pub": "2026-12-17",
+"cvss": 9.5
+},
+{
 "cve": "CVE-2026-86934",
 "v": "Claris",
 "p": "FileMaker Server",
@@ -20036,9 +20807,9 @@
 "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "claris-filemaker-server-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0032,
+"epss_prev": 0.0032,
+"epss_d": "2026-12-18",
+"epss": 0.0081,
 "pub": "2026-09-23",
 "cvss": 9.1
 },
@@ -20053,9 +20824,9 @@
 "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "veeam-service-provider-console-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0032,
+"epss_prev": 0.0032,
+"epss_d": "2026-12-18",
+"epss": 0.0153,
 "pub": "2026-08-04",
 "cvss": 9.5
 },
@@ -20070,9 +20841,9 @@
 "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "veeam-service-provider-console-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0047,
+"epss_prev": 0.0047,
+"epss_d": "2026-12-18",
+"epss": 0.0129,
 "pub": "2026-08-04",
 "cvss": 9.0
 },
@@ -20088,7 +20859,7 @@
 "link": "jetmonsters-1216",
 "cvss": 6.8,
 "epss_prev": 0.0024,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0024,
 "pub": "2026-06-17"
 },
@@ -20104,7 +20875,7 @@
 "link": "jetmonsters-1216",
 "cvss": 7.5,
 "epss_prev": 0.0046,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0046,
 "pub": "2026-03-21"
 },
@@ -20119,9 +20890,9 @@
 "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "f5-big-ip-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0037,
+"epss_prev": 0.0037,
+"epss_d": "2026-12-18",
+"epss": 0.0079,
 "pub": "2026-05-13",
 "cvss": 8.6
 },
@@ -20136,9 +20907,11 @@
 "desc": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-windows-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.7691
+"epss_prev": 0.7691,
+"epss_d": "2026-12-18",
+"epss": 0.7458,
+"pub": "2026-12-08",
+"cvss": 7.5
 },
 {
 "cve": "CVE-2026-142383",
@@ -20151,9 +20924,9 @@
 "desc": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "recently-patched-fortiweb-vulnerability-comes-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0247,
+"epss_prev": 0.0247,
+"epss_d": "2026-12-18",
+"epss": 0.0479,
 "pub": "2026-12-09",
 "cvss": 9.8
 },
@@ -20168,9 +20941,10 @@
 "src": "EUVD",
 "link": "trellix-1216x",
 "cvss": 10.0,
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0068
+"epss_prev": 0.0068,
+"epss_d": "2026-12-18",
+"epss": 0.0068,
+"pub": "2026-12-14"
 },
 {
 "cve": "CVE-2026-131524",
@@ -20182,7 +20956,12 @@
 "rw": false,
 "desc": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-"link": "cisco-secure-firewall-adaptive-security-1216"
+"link": "cisco-secure-firewall-adaptive-security-1216",
+"epss_prev": null,
+"epss_d": "2026-12-18",
+"epss": 0.0944,
+"pub": "2026-12-16",
+"cvss": 10.0
 },
 {
 "cve": "CVE-2026-120017",
@@ -20195,9 +20974,9 @@
 "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "sap-netweaver-as-abap-and-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0044,
+"epss_prev": 0.0044,
+"epss_d": "2026-12-18",
+"epss": 0.0097,
 "pub": "2026-11-10",
 "cvss": 10.0
 },
@@ -20213,7 +20992,7 @@
 "link": "trellix-1216",
 "cvss": 9.2,
 "epss_prev": 0.007,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.007,
 "pub": "2026-12-14"
 },
@@ -20228,9 +21007,9 @@
 "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "adobe-experience-manager-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0225,
+"epss_prev": 0.0225,
+"epss_d": "2026-12-18",
+"epss": 0.2463,
 "pub": "2025-09-09",
 "cvss": 6.5
 },
@@ -20245,9 +21024,9 @@
 "desc": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "adodb-adodb-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0077,
+"epss_prev": 0.0077,
+"epss_d": "2026-12-18",
+"epss": 0.0137,
 "pub": "2025-05-01",
 "cvss": 10.0
 },
@@ -20262,9 +21041,9 @@
 "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0065,
+"epss_prev": 0.0065,
+"epss_d": "2026-12-18",
+"epss": 0.0351,
 "pub": "2025-08-08",
 "cvss": 6.9
 },
@@ -20279,9 +21058,9 @@
 "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0389,
+"epss_prev": 0.0389,
+"epss_d": "2026-12-18",
+"epss": 0.1656,
 "pub": "2025-05-06",
 "cvss": 6.9
 },
@@ -20296,9 +21075,9 @@
 "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized…",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "grafana-grafana-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.974,
+"epss_prev": 0.974,
+"epss_d": "2026-12-18",
+"epss": 0.9881,
 "pub": "2025-05-22",
 "cvss": 6.1
 },
@@ -20313,9 +21092,9 @@
 "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
 "act": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
 "link": "vercel-next-js-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.9922,
+"epss_prev": 0.9922,
+"epss_d": "2026-12-18",
+"epss": 0.9921,
 "pub": "2025-03-21",
 "cvss": 9.1
 },
@@ -20330,9 +21109,9 @@
 "desc": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apache-http-server-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0246,
+"epss_prev": 0.0246,
+"epss_d": "2026-12-18",
+"epss": 0.0411,
 "pub": "2024-07-01",
 "cvss": 9.8
 },
@@ -20347,9 +21126,9 @@
 "desc": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "argo-project-argo-cd-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0235,
+"epss_prev": 0.0235,
+"epss_d": "2026-12-18",
+"epss": 0.1862,
 "pub": "2024-06-06",
 "cvss": 7.5
 },
@@ -20364,9 +21143,9 @@
 "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "google-chromium-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0086,
+"epss_prev": 0.0086,
+"epss_d": "2026-12-18",
+"epss": 0.0164,
 "pub": "2024-04-10",
 "cvss": 9.6
 },
@@ -20381,9 +21160,9 @@
 "desc": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0097,
+"epss_prev": 0.0097,
+"epss_d": "2026-12-18",
+"epss": 0.0196,
 "pub": "2024-02-20",
 "cvss": 6.1
 },
@@ -20398,9 +21177,9 @@
 "desc": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apache-tomcat-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0588,
+"epss_prev": 0.0588,
+"epss_d": "2026-12-18",
+"epss": 0.2519,
 "pub": "2023-10-10",
 "cvss": 5.3
 },
@@ -20415,9 +21194,9 @@
 "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apple-multiple-products-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.0119,
+"epss_prev": 0.0119,
+"epss_d": "2026-12-18",
+"epss": 0.019,
 "pub": "2022-08-24",
 "cvss": 7.5
 },
@@ -20432,9 +21211,9 @@
 "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apple-multiple-products-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.011,
+"epss_prev": 0.011,
+"epss_d": "2026-12-18",
+"epss": 0.0234,
 "pub": "2022-05-26",
 "cvss": 7.8
 },
@@ -20449,9 +21228,9 @@
 "desc": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "zyxel-multiple-firewalls-1216",
-"epss_prev": null,
-"epss_d": "2026-12-17",
-"epss": 0.9487,
+"epss_prev": 0.9487,
+"epss_d": "2026-12-18",
+"epss": 0.9993,
 "pub": "2022-03-28",
 "cvss": 9.8
 },
@@ -20467,8 +21246,8 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "onlyoffice-workspace-1215",
 "epss_prev": 0.2646,
-"epss_d": "2026-12-17",
-"epss": 0.2646,
+"epss_d": "2026-12-18",
+"epss": 0.2841,
 "pub": "2026-12-07",
 "cvss": 9.8
 },
@@ -20484,8 +21263,8 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "broadcom-vmware-vcenter-server-1215",
 "epss_prev": 0.8524,
-"epss_d": "2026-12-17",
-"epss": 0.8524,
+"epss_d": "2026-12-18",
+"epss": 0.8556,
 "pub": "2026-11-26",
 "cvss": 9.8
 },
@@ -20502,7 +21281,7 @@
 "cvss": 9.8,
 "pub": "2026-12-11",
 "epss_prev": 0.0146,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0146
 },
 {
@@ -20517,8 +21296,8 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "vite-vite-1211",
 "epss_prev": 0.5638,
-"epss_d": "2026-12-17",
-"epss": 0.5638,
+"epss_d": "2026-12-18",
+"epss": 0.5948,
 "pub": "2026-11-30",
 "cvss": 9.1
 },
@@ -20534,7 +21313,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "fortinet-fortianalyzer-and-fortimanager-1210",
 "epss_prev": 0.04,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.04,
 "pub": "2026-12-09",
 "cvss": 9.8
@@ -20551,7 +21330,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "jetbrains-teamcity-1210",
 "epss_prev": 0.685,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.685,
 "pub": "2026-12-02",
 "cvss": 9.1
@@ -20570,8 +21349,8 @@
 "pub": "2026-12-10",
 "cvss": 8.1,
 "epss_prev": 0.9576,
-"epss_d": "2026-12-17",
-"epss": 0.9576
+"epss_d": "2026-12-18",
+"epss": 0.9857
 },
 {
 "cve": "CVE-2026-0342",
@@ -20585,7 +21364,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "palo-alto-networks-pan-os-1210",
 "epss_prev": 0.0432,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0432,
 "pub": "2026-12-09",
 "cvss": 8.3
@@ -20602,7 +21381,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "linux-kernel-1209",
 "epss_prev": 0.0067,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0067,
 "pub": "2026-06-19",
 "cvss": 7.8
@@ -20619,7 +21398,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "meta-platforms-whatsapp-1209",
 "epss_prev": 0.0266,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0266,
 "pub": "2026-11-20",
 "cvss": 3.5
@@ -20638,7 +21417,7 @@
 "pub": "2026-12-09",
 "cvss": 9.3,
 "epss_prev": 0.1246,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.1246
 },
 {
@@ -20655,7 +21434,7 @@
 "pub": "2026-12-09",
 "cvss": 8.5,
 "epss_prev": 0.051,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.051
 },
 {
@@ -20670,8 +21449,8 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-net-framework-1209",
 "epss_prev": 0.9999,
-"epss_d": "2026-12-17",
-"epss": 0.9999,
+"epss_d": "2026-12-18",
+"epss": 0.998,
 "pub": "2026-12-08",
 "cvss": 9.8
 },
@@ -20689,8 +21468,8 @@
 "pub": "2026-12-09",
 "cvss": 6.5,
 "epss_prev": 0.0997,
-"epss_d": "2026-12-17",
-"epss": 0.0997
+"epss_d": "2026-12-18",
+"epss": 0.1018
 },
 {
 "cve": "CVE-2026-145693",
@@ -20706,7 +21485,7 @@
 "pub": "2026-12-07",
 "cvss": 9.3,
 "epss_prev": 0.3028,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.3028
 },
 {
@@ -20721,7 +21500,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "ping-identity-pingidm-1204",
 "epss_prev": 0.0253,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0253,
 "pub": "2026-12-02",
 "cvss": 9.3
@@ -20738,7 +21517,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "ping-identity-pingidm-1204",
 "epss_prev": 0.3715,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.3715,
 "pub": "2026-12-02",
 "cvss": 9.3
@@ -20755,7 +21534,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-azure-api-management-apim-1204",
 "epss_prev": 0.1168,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.1168,
 "pub": "2026-12-04",
 "cvss": 9.8
@@ -20772,8 +21551,8 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "acronis-acronis-backup-1203",
 "epss_prev": 0.0483,
-"epss_d": "2026-12-17",
-"epss": 0.0483,
+"epss_d": "2026-12-18",
+"epss": 0.0485,
 "pub": "2026-12-03",
 "cvss": 7.5
 },
@@ -20789,7 +21568,7 @@
 "link": "n-a-1202",
 "cvss": 9.8,
 "epss_prev": 0.006,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.006,
 "pub": "2025-08-08"
 },
@@ -20805,7 +21584,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "rejetto-http-file-server-hfs-1130",
 "epss_prev": 0.5559,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.5559,
 "pub": "2026-07-13",
 "cvss": 9.3
@@ -20822,7 +21601,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "typo3-typo3-cms-1130",
 "epss_prev": 0.0092,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0092,
 "pub": "2026-11-17",
 "cvss": 6.3
@@ -20839,7 +21618,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "drupal-core-1127",
 "epss_prev": 0.5534,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.5534,
 "pub": "2026-11-26",
 "cvss": 9.8
@@ -20858,7 +21637,7 @@
 "pub": "2026-11-30",
 "cvss": 8.8,
 "epss_prev": 0.3958,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.3958
 },
 {
@@ -20875,7 +21654,7 @@
 "pub": "2026-11-30",
 "cvss": 8.6,
 "epss_prev": 0.3969,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.3969
 },
 {
@@ -20891,7 +21670,7 @@
 "cvss": 7.5,
 "epss": 0.0032,
 "epss_prev": 0.0032,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-03-11"
 },
 {
@@ -20906,7 +21685,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "vates-xen-orchestra-1125",
 "epss_prev": 0.3332,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.3332,
 "pub": "2026-11-23",
 "cvss": 9.8
@@ -20923,7 +21702,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0097,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0097,
 "pub": "2026-11-19",
 "cvss": 5.3
@@ -20940,7 +21719,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.1242,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.1242,
 "pub": "2026-11-19",
 "cvss": 9.8
@@ -20957,7 +21736,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0113,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0113,
 "pub": "2026-11-19",
 "cvss": 5.9
@@ -20974,7 +21753,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0155,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0155,
 "pub": "2026-11-19",
 "cvss": 9.8
@@ -20991,7 +21770,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.009,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.009,
 "pub": "2026-11-19",
 "cvss": 5.3
@@ -21010,7 +21789,7 @@
 "epss": 0.0182,
 "cvss": 9.8,
 "epss_prev": 0.0182,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-28"
 },
 {
@@ -21025,7 +21804,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.0509,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.0509,
 "pub": "2025-05-08",
 "cvss": 7.5
@@ -21042,7 +21821,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.2832,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.2832,
 "pub": "2023-08-21",
 "cvss": 8.8
@@ -21059,7 +21838,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.2205,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "epss": 0.2205,
 "pub": "2023-08-21",
 "cvss": 8.8
@@ -21078,7 +21857,7 @@
 "epss": 0.0112,
 "cvss": 7.1,
 "epss_prev": 0.0112,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-18"
 },
 {
@@ -21094,8 +21873,8 @@
 "link": "drupal-core-1124",
 "pub": "2026-11-26",
 "epss_prev": 0.1685,
-"epss_d": "2026-12-17",
-"epss": 0.1685,
+"epss_d": "2026-12-18",
+"epss": 0.773,
 "cvss": 9.8
 },
 {
@@ -21112,7 +21891,7 @@
 "epss": 0.0424,
 "cvss": 9.3,
 "epss_prev": 0.0424,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-19"
 },
 {
@@ -21129,7 +21908,7 @@
 "epss": 0.0186,
 "cvss": 9.3,
 "epss_prev": 0.0186,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-22"
 },
 {
@@ -21146,7 +21925,7 @@
 "epss": 0.7821,
 "cvss": 9.8,
 "epss_prev": 0.7821,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-20"
 },
 {
@@ -21163,7 +21942,7 @@
 "epss": 0.027,
 "cvss": 9.8,
 "epss_prev": 0.027,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-21"
 },
 {
@@ -21180,7 +21959,7 @@
 "epss": 0.5177,
 "cvss": 9.8,
 "epss_prev": 0.5177,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-17"
 },
 {
@@ -21197,7 +21976,7 @@
 "epss": 0.1379,
 "cvss": 9.8,
 "epss_prev": 0.1379,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-19"
 },
 {
@@ -21214,7 +21993,7 @@
 "epss": 0.011,
 "cvss": 6.5,
 "epss_prev": 0.011,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2025-11-11"
 },
 {
@@ -21231,7 +22010,7 @@
 "epss": 0.3758,
 "cvss": 9.8,
 "epss_prev": 0.3758,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-20"
 },
 {
@@ -21248,7 +22027,7 @@
 "epss": 0.7186,
 "cvss": 9.8,
 "epss_prev": 0.7186,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-06"
 },
 {
@@ -21265,7 +22044,7 @@
 "epss": 0.8403,
 "cvss": 8.8,
 "epss_prev": 0.8403,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-04-10"
 },
 {
@@ -21282,7 +22061,7 @@
 "epss": 0.0309,
 "cvss": 9.8,
 "epss_prev": 0.0309,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2025-03-19"
 },
 {
@@ -21299,7 +22078,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.1227,
 "epss_prev": 0.1227,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-03"
 },
 {
@@ -21316,7 +22095,7 @@
 "epss": 0.0327,
 "cvss": 7.8,
 "epss_prev": 0.0327,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-12"
 },
 {
@@ -21333,7 +22112,7 @@
 "epss": 0.102,
 "cvss": 7.7,
 "epss_prev": 0.102,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-08"
 },
 {
@@ -21350,7 +22129,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0268,
 "epss_prev": 0.0268,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-08-19"
 },
 {
@@ -21367,7 +22146,7 @@
 "epss": 0.0683,
 "cvss": 8.8,
 "epss_prev": 0.0683,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-10"
 },
 {
@@ -21384,7 +22163,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.2489,
 "epss_prev": 0.2489,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-10"
 },
 {
@@ -21401,7 +22180,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.7709,
 "epss_prev": 0.7709,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-02"
 },
 {
@@ -21418,7 +22197,7 @@
 "epss": 0.0132,
 "cvss": 4.3,
 "epss_prev": 0.0132,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-16"
 },
 {
@@ -21435,7 +22214,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.6646,
 "epss_prev": 0.6646,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-02"
 },
 {
@@ -21452,7 +22231,7 @@
 "epss": 0.0101,
 "cvss": 9.8,
 "epss_prev": 0.0101,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-07"
 },
 {
@@ -21469,7 +22248,7 @@
 "epss": 0.8963,
 "cvss": 8.1,
 "epss_prev": 0.8963,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-05"
 },
 {
@@ -21486,7 +22265,7 @@
 "epss": 0.4369,
 "cvss": 9.8,
 "epss_prev": 0.4369,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-05"
 },
 {
@@ -21503,7 +22282,7 @@
 "epss": 0.2014,
 "cvss": 9.8,
 "epss_prev": 0.2014,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-04"
 },
 {
@@ -21520,7 +22299,7 @@
 "epss": 0.0804,
 "cvss": 7.5,
 "epss_prev": 0.0804,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-06"
 },
 {
@@ -21537,7 +22316,7 @@
 "epss": 0.0103,
 "cvss": 5.5,
 "epss_prev": 0.0103,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2024-05-14"
 },
 {
@@ -21554,7 +22333,7 @@
 "epss": 0.5707,
 "cvss": 8.1,
 "epss_prev": 0.5707,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-31"
 },
 {
@@ -21571,7 +22350,7 @@
 "epss": 0.0777,
 "cvss": 4.3,
 "epss_prev": 0.0777,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-11-03"
 },
 {
@@ -21588,7 +22367,7 @@
 "epss": 0.01,
 "cvss": 7.0,
 "epss_prev": 0.01,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-15"
 },
 {
@@ -21605,7 +22384,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.7645,
 "epss_prev": 0.7645,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-13"
 },
 {
@@ -21622,7 +22401,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0898,
 "epss_prev": 0.0898,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-28"
 },
 {
@@ -21639,7 +22418,7 @@
 "epss": 0.2356,
 "cvss": 7.8,
 "epss_prev": 0.2356,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-05-23"
 },
 {
@@ -21656,7 +22435,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.009,
 "epss_prev": 0.009,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-07-30"
 },
 {
@@ -21673,7 +22452,7 @@
 "epss": 0.759,
 "cvss": 9.3,
 "epss_prev": 0.759,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-07-14"
 },
 {
@@ -21690,7 +22469,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-22"
 },
 {
@@ -21707,7 +22486,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-21"
 },
 {
@@ -21724,7 +22503,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-21"
 },
 {
@@ -21741,7 +22520,7 @@
 "epss": 0.0901,
 "cvss": 9.4,
 "epss_prev": 0.0901,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-22"
 },
 {
@@ -21758,7 +22537,7 @@
 "epss": 0.7683,
 "cvss": 9.2,
 "epss_prev": 0.7683,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-14"
 },
 {
@@ -21775,7 +22554,7 @@
 "epss": 0.3047,
 "cvss": 8.6,
 "epss_prev": 0.3047,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-23"
 },
 {
@@ -21792,7 +22571,7 @@
 "epss": 0.158,
 "cvss": 5.3,
 "epss_prev": 0.158,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-23"
 },
 {
@@ -21809,7 +22588,7 @@
 "epss": 0.1862,
 "cvss": 6.9,
 "epss_prev": 0.1862,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-23"
 },
 {
@@ -21826,7 +22605,7 @@
 "epss": 0.2063,
 "cvss": 5.3,
 "epss_prev": 0.2063,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-23"
 },
 {
@@ -21843,7 +22622,7 @@
 "epss": 0.0046,
 "cvss": 8.4,
 "epss_prev": 0.0046,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-15"
 },
 {
@@ -21860,7 +22639,7 @@
 "epss": 0.0253,
 "cvss": 8.5,
 "epss_prev": 0.0253,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-14"
 },
 {
@@ -21877,7 +22656,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.6066,
 "epss_prev": 0.6066,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-15"
 },
 {
@@ -21894,7 +22673,7 @@
 "epss": 0.0137,
 "cvss": 6.5,
 "epss_prev": 0.0137,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-04-14"
 },
 {
@@ -21911,7 +22690,7 @@
 "epss": 0.9095,
 "cvss": 9.3,
 "epss_prev": 0.9095,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-05"
 },
 {
@@ -21928,7 +22707,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0662,
 "epss_prev": 0.0662,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-14"
 },
 {
@@ -21942,10 +22721,10 @@
 "desc": "Ahsay AhsayCBS contains a command injection vulnerability that could allow a remote attacker to execute operating system commands via manipulation of the random parameter in the Replication Receiver component’s /rps/api/json/UpdateReceivers.do endpoint. This vulnerability can be chained with CVE-2026-105133.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "ahsay-ahsaycbs-1014",
-"epss": 0.8744,
+"epss": 0.8812,
 "cvss": 10.0,
 "epss_prev": 0.8744,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-04"
 },
 {
@@ -21962,7 +22741,7 @@
 "epss": 0.8448,
 "cvss": 6.9,
 "epss_prev": 0.8448,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-04"
 },
 {
@@ -21979,7 +22758,7 @@
 "epss": 0.0237,
 "cvss": 8.6,
 "epss_prev": 0.0237,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-14"
 },
 {
@@ -21996,7 +22775,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.1309,
 "epss_prev": 0.1309,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-13"
 },
 {
@@ -22013,7 +22792,7 @@
 "epss": 0.931,
 "cvss": 8.6,
 "epss_prev": 0.931,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-13"
 },
 {
@@ -22030,7 +22809,7 @@
 "epss": 0.0375,
 "cvss": 4.9,
 "epss_prev": 0.0375,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2023-04-19"
 },
 {
@@ -22047,7 +22826,7 @@
 "epss": 0.8871,
 "cvss": 9.8,
 "epss_prev": 0.8871,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2021-01-26"
 },
 {
@@ -22064,7 +22843,7 @@
 "epss": 0.9692,
 "cvss": 8.1,
 "epss_prev": 0.9692,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2016-04-26"
 },
 {
@@ -22081,7 +22860,7 @@
 "epss": 0.9958,
 "cvss": 7.5,
 "epss_prev": 0.9958,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2015-07-29"
 },
 {
@@ -22098,7 +22877,7 @@
 "epss": 0.995,
 "cvss": 10.0,
 "epss_prev": 0.995,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2015-05-18"
 },
 {
@@ -22115,7 +22894,7 @@
 "epss": 0.1141,
 "cvss": 8.7,
 "epss_prev": 0.1141,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-04"
 },
 {
@@ -22132,7 +22911,7 @@
 "epss": 0.123,
 "cvss": 9.4,
 "epss_prev": 0.123,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-30"
 },
 {
@@ -22149,7 +22928,7 @@
 "epss": 0.4991,
 "cvss": 9.4,
 "epss_prev": 0.4991,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-09-30"
 },
 {
@@ -22166,7 +22945,7 @@
 "epss": 0.4844,
 "cvss": 9.8,
 "epss_prev": 0.4844,
-"epss_d": "2026-12-17",
+"epss_d": "2026-12-18",
 "pub": "2026-10-01"
 }
 ],
@@ -22193,9 +22972,65 @@
 "rbfc8b50758",
 "r13f39e1091"
 ]
+},
+{
+"id": "sonicwall-warns-of-suspected-exploitation-1218",
+"t": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+"cve": "CVE-2026-152654",
+"d": "2026-12-18",
+"sev": "crit",
+"fixed": "2026-12-18",
+"sum": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+"act": "Apply the vendor's fixed version and check which systems run it.",
+"s": [
+"r7ad7d1ad5b",
+"r776ffbdb8e"
+]
 }
 ],
 "advisories": [
+{
+"d": "2026-12-18",
+"org": "BSI",
+"t": "[NEU] [kritisch] ServiceNow AI Platform: Mehrere Schwachstellen",
+"s": "ra61e90f182",
+"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5413"
+},
+{
+"d": "2026-12-18",
+"org": "BSI",
+"t": "[NEU] [kritisch] PingIdentity PingAM: Schwachstelle ermöglicht Privilegieneskalation",
+"s": "r169362b0f7",
+"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5411"
+},
+{
+"d": "2026-12-18",
+"org": "BSI",
+"t": "[NEU] [kritisch] SonicWall SMA: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+"s": "r87f3069197",
+"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5410"
+},
+{
+"d": "2026-12-18",
+"org": "BSI",
+"t": "[NEU] [kritisch] xwiki: Mehrere Schwachstellen ermöglichen Codeausführung",
+"s": "rb1293ce50b",
+"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5405"
+},
+{
+"d": "2026-12-18",
+"org": "Canada CCCS",
+"t": "ServiceNow security advisory (AV26-1285)",
+"s": "rbf88ecbb08",
+"url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+},
+{
+"d": "2026-12-18",
+"org": "Canada CCCS",
+"t": "Progress security advisory (AV26-1284)",
+"s": "r3852da035c",
+"url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284"
+},
 {
 "d": "2026-12-17",
 "org": "CERT-EU",
@@ -22260,6 +23095,160 @@
 "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243"
 },
 {
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Inductive Automation Ignition",
+"s": "r5947cea239",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Lantronix Inc. EDS5000",
+"s": "rf55ad5cd99",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "DPS Telecom NetGuardian832-G5",
+"s": "rea5b4978a7",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Crebri Technologies ERP",
+"s": "r58e0f1a220",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Tenda Technology Co. HG15",
+"s": "r1dee270ca7",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"s": "r608a7b5f5d",
+"url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Tozed Kangwei ZLT X300 5G CPE Router",
+"s": "rbb877131d1",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Tycon Systems TPDIN-SC48-20",
+"s": "r2953cf3dbc",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "OFFIS DCMTK",
+"s": "rb361d26558",
+"url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Netis Systems MW5360",
+"s": "r0f2ed5b966",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "Oxford Instruments Imaris Viewer",
+"s": "rcbc26c00e4",
+"url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+},
+{
+"d": "2026-12-17",
+"org": "CISA",
+"t": "LPD-MAX LPD-503",
+"s": "r0b45e1f95c",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+},
+{
+"d": "2026-12-17",
+"org": "CERT-FR",
+"t": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+"s": "r9573f03c57",
+"url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Tenable security advisory (AV26-1283)",
+"s": "rb532138c13",
+"url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Zimbra security advisory (AV26-1282)",
+"s": "r6cfbbc7a0d",
+"url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Acronis security advisory (AV26-1281)",
+"s": "r6297573b34",
+"url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Apache Software Foundation security advisory (AV26-1280)",
+"s": "ra04e4d4c89",
+"url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "VMware security advisory (AV26-1279)",
+"s": "rb9b255375e",
+"url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Drupal security advisory (AV26-1276) – Update 1",
+"s": "ra1a8681a1a",
+"url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "PHP security advisory (AV26-1278)",
+"s": "rad996940aa",
+"url": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "SonicWall security advisory (AV26-1277)",
+"s": "r0e0046954a",
+"url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277"
+},
+{
+"d": "2026-12-17",
+"org": "Canada CCCS",
+"t": "Barracuda security advisory (AV26-1275) – Update 1",
+"s": "r1a05b26e49",
+"url": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275"
+},
+{
 "d": "2026-12-16",
 "org": "UK NCSC",
 "t": "Supporting the UK through the migration to post-quantum cryptography",
@@ -22279,202 +23268,6 @@
 "t": "[UPDATE] [kritisch] SAP Patch Day November 2026: Mehrere Schwachstellen",
 "s": "r67724ca39a",
 "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4420"
-},
-{
-"d": "2026-12-16",
-"org": "BSI",
-"t": "[UPDATE] [kritisch] VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools: Mehrere Schwachstellen",
-"s": "rc5aa6c74ce",
-"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769"
-},
-{
-"d": "2026-12-16",
-"org": "BSI",
-"t": "[UPDATE] [kritisch] Node.js: Mehrere Schwachstellen",
-"s": "rf60afe0989",
-"url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4117"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "JetBrains security advisory (AV26-1272)",
-"s": "r590a1452e5",
-"url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "Google security advisory (AV26-1271)",
-"s": "r9d36d4fed5",
-"url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "Oracle Corporation security advisory (AV26-1270)",
-"s": "rdfe774808f",
-"url": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "SolarWinds security advisory (AV26-1269)",
-"s": "r4372362a16",
-"url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269"
-},
-{
-"d": "2026-12-16",
-"org": "CERT/CC",
-"t": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
-"s": "r58f64886f9",
-"url": "https://kb.cert.org/vuls/id/234332"
-},
-{
-"d": "2026-12-16",
-"org": "CISA",
-"t": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-"s": "r5699739de2",
-"url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-},
-{
-"d": "2026-12-16",
-"org": "CERT-FR",
-"t": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-"s": "r2e02405169",
-"url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "Nokia security advisory (AV26-1274)",
-"s": "rbac4237726",
-"url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "Cisco security advisory (AV26-1273) – Update 1",
-"s": "rc802561633",
-"url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
-"s": "r70e499cd59",
-"url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "F5 security advisory (AV26-461) - Update 1",
-"s": "rf3f27819c2",
-"url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461"
-},
-{
-"d": "2026-12-16",
-"org": "Canada CCCS",
-"t": "Fortinet security advisory (AV26-1256) – Update 2",
-"s": "rab18dea5b4",
-"url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens Polarion",
-"s": "r993bf72a48",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens COMOS",
-"s": "r9dae1759e8",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens WIBU CodeMeter Runtime",
-"s": "r66f9073e55",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Schneider Electric PowerLogic Engineering Suite",
-"s": "r6889123e11",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens SENTRON 7KT PAC1261 Data Manager",
-"s": "r193061f201",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-"s": "re34630868a",
-"url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens SIMATIC S7 PLCs Web Server",
-"s": "r04a7cf3ac9",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-"s": "rbaa8b775c7",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Schneider Electric Google Brotli Decoder",
-"s": "r7c0546592b",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens SCALANCE LPE9403 and LPE9423",
-"s": "rfcfc1b4ea8",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens debsbom",
-"s": "r9805d51c4e",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens Tecnomatix Plant Simulation",
-"s": "rc36d7b0e99",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Siemens Building X Access for Android/iOS",
-"s": "r9e9c476c9d",
-"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
-},
-{
-"d": "2026-12-15",
-"org": "CISA",
-"t": "Advance Care IP Nurse Call System",
-"s": "r15555283e1",
-"url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
 }
 ],
 "notAttacks": null,
@@ -22499,12 +23292,12 @@
 },
 "2026-12": {
 "auto": true,
-"head": "December so far: 328 entries, 41 critical; most hit: tech, cloud and software vendors.",
+"head": "December so far: 349 entries, 44 critical; most hit: tech, cloud and software vendors.",
 "pts": [
 "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools (17 Dec).",
-"Trellix : Exploited flaw (ENISA) (16 Dec).",
-"Crypto Attacks Triple to Hit $9bn in Losses (16 Dec).",
-"Allstate blames service disruptions on AI-driven cyberattacks (16 Dec)."
+"Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection (17 Dec).",
+"Ping Identity PingAM: Incomplete List of Disallowed Inputs (17 Dec).",
+"Crypto thefts top record $10 billion in 2026, with North Korea behind most losses (17 Dec)."
 ]
 }
 },
@@ -25825,62 +26618,6 @@
 "Unit 42: Booba Project: A New Extortion Group Targeting Healthcare",
 "https://unit42.paloaltonetworks.com/booba-project-extortion/"
 ],
-"r993bf72a48": [
-"CISA: Siemens Polarion",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
-],
-"r9dae1759e8": [
-"CISA: Siemens COMOS",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
-],
-"r66f9073e55": [
-"CISA: Siemens WIBU CodeMeter Runtime",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
-],
-"r6889123e11": [
-"CISA: Schneider Electric PowerLogic Engineering Suite",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
-],
-"r193061f201": [
-"CISA: Siemens SENTRON 7KT PAC1261 Data Manager",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
-],
-"re34630868a": [
-"CISA: CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-"https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-],
-"r04a7cf3ac9": [
-"CISA: Siemens SIMATIC S7 PLCs Web Server",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
-],
-"rbaa8b775c7": [
-"CISA: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
-],
-"r7c0546592b": [
-"CISA: Schneider Electric Google Brotli Decoder",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-],
-"rfcfc1b4ea8": [
-"CISA: Siemens SCALANCE LPE9403 and LPE9423",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-],
-"r9805d51c4e": [
-"CISA: Siemens debsbom",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
-],
-"rc36d7b0e99": [
-"CISA: Siemens Tecnomatix Plant Simulation",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
-],
-"r9e9c476c9d": [
-"CISA: Siemens Building X Access for Android/iOS",
-"https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
-],
-"r15555283e1": [
-"CISA: Advance Care IP Nurse Call System",
-"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
-],
 "r938a25fd47": [
 "ransomware.live: Fannie Mae listed by the emperador ransomware group",
 "https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I="
@@ -26012,34 +26749,6 @@
 "r67724ca39a": [
 "BSI: [UPDATE] [kritisch] SAP Patch Day November 2026: Mehrere Schwachstellen",
 "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4420"
-],
-"rc5aa6c74ce": [
-"BSI: [UPDATE] [kritisch] VMware Cloud Foundation, vSphere, vCenter Server, ESXi, Workstation, Fusion und Tools",
-"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769"
-],
-"rf60afe0989": [
-"BSI: [UPDATE] [kritisch] Node.js: Mehrere Schwachstellen",
-"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4117"
-],
-"r590a1452e5": [
-"Canada CCCS: JetBrains security advisory (AV26-1272)",
-"https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272"
-],
-"r9d36d4fed5": [
-"Canada CCCS: Google security advisory (AV26-1271)",
-"https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271"
-],
-"rdfe774808f": [
-"Canada CCCS: Oracle Corporation security advisory (AV26-1270)",
-"https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270"
-],
-"r4372362a16": [
-"Canada CCCS: SolarWinds security advisory (AV26-1269)",
-"https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269"
-],
-"r58f64886f9": [
-"CERT/CC: VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dil",
-"https://kb.cert.org/vuls/id/234332"
 ],
 "rf52831b730": [
 "The Record: Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
@@ -26197,10 +26906,6 @@
 "The Record: City of Omaha and surrounding county government offices closed after cyberattack",
 "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
 ],
-"r5699739de2": [
-"CISA: CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-"https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-],
 "r84af5212a8": [
 "CERT-EU: 2026-029: Critical Vulnerability in Keycloak",
 "https://cert.europa.eu/publications/security-advisories/2026-029/"
@@ -26208,10 +26913,6 @@
 "r2d7781fd88": [
 "CERT-EU: 2026-028: Critical Vulnerability in Cisco ASA and FTD",
 "https://cert.europa.eu/publications/security-advisories/2026-028/"
-],
-"r2e02405169": [
-"CERT-FR: Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
 ],
 "rf764a2164f": [
 "BSI: [NEU] [kritisch] Barracuda Networks Email Security Gateway: Schwachstelle ermöglicht Ausführen von belieb",
@@ -26240,26 +26941,6 @@
 "rdd4a2b337b": [
 "Canada CCCS: Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
 "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243"
-],
-"rbac4237726": [
-"Canada CCCS: Nokia security advisory (AV26-1274)",
-"https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274"
-],
-"rc802561633": [
-"Canada CCCS: Cisco security advisory (AV26-1273) – Update 1",
-"https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273"
-],
-"r70e499cd59": [
-"Canada CCCS: SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
-"https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137"
-],
-"rf3f27819c2": [
-"Canada CCCS: F5 security advisory (AV26-461) - Update 1",
-"https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461"
-],
-"rab18dea5b4": [
-"Canada CCCS: Fortinet security advisory (AV26-1256) – Update 2",
-"https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256"
 ],
 "r399e2435fe": [
 "SecurityWeek: Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
@@ -26416,6 +27097,286 @@
 "r771b1127b8": [
 "Infosecurity: Redis Swaps Signing Key After Attack on Its Build Systems",
 "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
+],
+"r5947cea239": [
+"CISA: Inductive Automation Ignition",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+],
+"rf55ad5cd99": [
+"CISA: Lantronix Inc. EDS5000",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+],
+"rea5b4978a7": [
+"CISA: DPS Telecom NetGuardian832-G5",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+],
+"r58e0f1a220": [
+"CISA: Crebri Technologies ERP",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+],
+"r1dee270ca7": [
+"CISA: Tenda Technology Co. HG15",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+],
+"r608a7b5f5d": [
+"CISA: CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+],
+"rbb877131d1": [
+"CISA: Tozed Kangwei ZLT X300 5G CPE Router",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+],
+"r2953cf3dbc": [
+"CISA: Tycon Systems TPDIN-SC48-20",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+],
+"rb361d26558": [
+"CISA: OFFIS DCMTK",
+"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+],
+"r0f2ed5b966": [
+"CISA: Netis Systems MW5360",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+],
+"rcbc26c00e4": [
+"CISA: Oxford Instruments Imaris Viewer",
+"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+],
+"r0b45e1f95c": [
+"CISA: LPD-MAX LPD-503",
+"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+],
+"r9573f03c57": [
+"CERT-FR: Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+],
+"ra61e90f182": [
+"BSI: [NEU] [kritisch] ServiceNow AI Platform: Mehrere Schwachstellen",
+"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5413"
+],
+"r169362b0f7": [
+"BSI: [NEU] [kritisch] PingIdentity PingAM: Schwachstelle ermöglicht Privilegieneskalation",
+"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5411"
+],
+"r87f3069197": [
+"BSI: [NEU] [kritisch] SonicWall SMA: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
+"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5410"
+],
+"rb1293ce50b": [
+"BSI: [NEU] [kritisch] xwiki: Mehrere Schwachstellen ermöglichen Codeausführung",
+"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5405"
+],
+"rbf88ecbb08": [
+"Canada CCCS: ServiceNow security advisory (AV26-1285)",
+"https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285"
+],
+"r3852da035c": [
+"Canada CCCS: Progress security advisory (AV26-1284)",
+"https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284"
+],
+"rb532138c13": [
+"Canada CCCS: Tenable security advisory (AV26-1283)",
+"https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283"
+],
+"r6cfbbc7a0d": [
+"Canada CCCS: Zimbra security advisory (AV26-1282)",
+"https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282"
+],
+"r6297573b34": [
+"Canada CCCS: Acronis security advisory (AV26-1281)",
+"https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281"
+],
+"ra04e4d4c89": [
+"Canada CCCS: Apache Software Foundation security advisory (AV26-1280)",
+"https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280"
+],
+"rb9b255375e": [
+"Canada CCCS: VMware security advisory (AV26-1279)",
+"https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279"
+],
+"ra1a8681a1a": [
+"Canada CCCS: Drupal security advisory (AV26-1276) – Update 1",
+"https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276"
+],
+"rad996940aa": [
+"Canada CCCS: PHP security advisory (AV26-1278)",
+"https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278"
+],
+"r0e0046954a": [
+"Canada CCCS: SonicWall security advisory (AV26-1277)",
+"https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277"
+],
+"r1a05b26e49": [
+"Canada CCCS: Barracuda security advisory (AV26-1275) – Update 1",
+"https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275"
+],
+"r3617657762": [
+"SEC: Soluna Holdings, Inc  (SLNH, SLNHP) reports a material cybersecurity incident to the SEC",
+"https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.html"
+],
+"r878ef2d8fa": [
+"ransomware.live: Prima Assicurazioni listed by the N0n ransomware group",
+"https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4="
+],
+"r8b06de2473": [
+"SecurityWeek: Redis Development Systems Hacked, Customer Data Exposed",
+"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+],
+"r4c83a0ad4a": [
+"BleepingComputer: Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+"https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+],
+"rd5942b39bf": [
+"The Hacker News: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experimen",
+"https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+],
+"r0a2deefea7": [
+"BleepingComputer: NemesIIS exploitation: From reconnaissance to ransomware",
+"https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+],
+"r099115c886": [
+"BleepingComputer: Germany sends Android device alerts to Keenadu malware victims",
+"https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+],
+"r1fb003b9e7": [
+"The Record: Canada’s Alberta province says citizen data stolen during cyberattack",
+"https://therecord.media/canada-alberta-cyberattack-data"
+],
+"rdc804eb1f5": [
+"The Hacker News: ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More ",
+"https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+],
+"rf743e2a9e9": [
+"Talos: Pour one out for our incident response friends",
+"https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/"
+],
+"r2dd4c3192c": [
+"BleepingComputer: Redis suffers security breach exposing customer database backups",
+"https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+],
+"r6ced31b4e4": [
+"CyberScoop: Iranian espionage campaign targeting academics, former officials tracks alongside war",
+"https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/"
+],
+"r03ae1b5cd9": [
+"BleepingComputer: Booking.com warns of third-party breach exposing ID verification data",
+"https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+],
+"ra9c06c4df1": [
+"Help Net Security: Booking.com discloses second breach this year, customers’ ID verification data exposed",
+"https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/"
+],
+"r25972d0268": [
+"ransomware.live: Paycheck Advance listed by the qilin ransomware group",
+"https://www.ransomware.live/id/UGF5Y2hlY2sgQWR2YW5jZUBxaWxpbg=="
+],
+"r166f2de100": [
+"Dark Reading: What We Missed: Chinese Code Found in Air Force's Platform One",
+"https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
+],
+"r05e5aed9bc": [
+"ransomware.live: Bain Capital listed by the emperador ransomware group",
+"https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg=="
+],
+"r827ab7840d": [
+"ransomware.live: eToro listed by the emperador ransomware group",
+"https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y"
+],
+"rb267f756d1": [
+"ransomware.live: Blackstone listed by the emperador ransomware group",
+"https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I="
+],
+"r45b9ec9960": [
+"Dark Reading: Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+"https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+],
+"r3101a052be": [
+"CyberScoop: Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+"https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/"
+],
+"r5a757784d6": [
+"Help Net Security: Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind ",
+"https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/"
+],
+"rda5dc26b98": [
+"The Record: More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+"https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+],
+"r8f64ba1416": [
+"The Record: Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+"https://therecord.media/crypto-thefts-hit-record-ten-billion"
+],
+"rbfad511bba": [
+"The Record: Russian hacker jailed for attacks on U.S. and European energy facilities",
+"https://therecord.media/russian-hacker-artem-revenskii-sentenced"
+],
+"r231abe09eb": [
+"SANS ISC: Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+"https://isc.sans.edu/diary/rss/33636"
+],
+"r7ad7d1ad5b": [
+"The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+"https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+],
+"r776ffbdb8e": [
+"Infosecurity: Critical Cisco Vulnerability Under Active Exploitation",
+"https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/"
+],
+"r2621a25523": [
+"The Hacker News: Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+"https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+],
+"r8f34e639ea": [
+"ransomware.live: Ibercaja Banco S.A listed by the medusalocker ransomware group",
+"https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg=="
+],
+"r545eb10ed6": [
+"ransomware.live: BSP Equity Trade Documents listed by the medusalocker ransomware group",
+"https://www.ransomware.live/id/QlNQIEVxdWl0eSBUcmFkZSBEb2N1bWVudHNAbWVkdXNhbG9ja2Vy"
+],
+"r5f18182e92": [
+"ransomware.live: Hawaii Real Estate Loan Document Archive listed by the medusalocker ransomware group",
+"https://www.ransomware.live/id/SGF3YWlpIFJlYWwgRXN0YXRlIExvYW4gRG9jdW1lbnQgQXJjaGl2ZUBtZWR1c2Fsb2NrZXI="
+],
+"r73d77e45cf": [
+"The Hacker News: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+"https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+],
+"rad4e33f9e9": [
+"SecurityWeek: Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+],
+"r6536eaddc3": [
+"BleepingComputer: New Barracuda ESG vulnerability exploited in zero-day attacks",
+"https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+],
+"r309bc5a2a1": [
+"Help Net Security: Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-1517",
+"https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/"
+],
+"rf23de44869": [
+"BleepingComputer: Deloitte data breach exposed info of nearly 390,000 employees",
+"https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+],
+"r48dc054715": [
+"Help Net Security: GitLab 19.7 adds safeguards for agent-driven software development",
+"https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/"
+],
+"rc738d75e21": [
+"SecurityWeek: Second Anthropic-Found Drupal Flaw Comes Under Attack",
+"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+],
+"r12db1dfe53": [
+"The Hacker News: Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+"https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+],
+"r52eb28b41e": [
+"SecurityWeek: Critical Ping Identity Vulnerability Exploited in Attacks",
+"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+],
+"re3f0981b12": [
+"Infosecurity: North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+"https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
 ]
 },
 "claimStats": {
@@ -26828,37 +27789,37 @@
 ]
 },
 "2026-12": {
-"n": 853,
+"n": 903,
 "groups": {
 "SilentRansomGroup": 15,
 "takahashi": 7,
-"Wallstreet": 8,
+"Wallstreet": 9,
 "interlock": 6,
-"Booba Project": 26,
+"Booba Project": 27,
 "Deadlock": 1,
-"play": 18,
-"incransom": 19,
-"N0n": 135,
-"HYFLOCK": 6,
+"play": 22,
+"incransom": 20,
+"N0n": 136,
+"HYFLOCK": 7,
 "spacebears": 3,
-"qilin": 57,
+"qilin": 61,
 "akira": 18,
 "osiris": 4,
-"emperador": 15,
+"emperador": 19,
 "Inception": 13,
 "Whitearmor": 7,
-"Aoqin": 6,
+"Aoqin": 7,
 "everest": 10,
 "clop": 1,
 "Dark Project": 4,
-"Vortex": 30,
+"Vortex": 32,
 "lamashtu": 11,
 "Falcon": 2,
 "anubis": 6,
-"Redwire": 8,
-"m3rx": 34,
+"Redwire": 9,
+"m3rx": 35,
 "Vexy Ransomware": 5,
-"SoulGroup": 5,
+"SoulGroup": 6,
 "bravox": 4,
 "BYOD": 3,
 "Eclipse": 3,
@@ -26871,17 +27832,17 @@
 "thegentlemen": 36,
 "Scarlettgroup": 7,
 "2027 Dataleaks": 96,
-"lockbit5": 8,
+"lockbit5": 11,
 "OBSOFT": 3,
 "Alduin": 4,
-"medusalocker": 5,
+"medusalocker": 20,
 "BrainCipher": 45,
-"AiLock": 1,
-"morpheus": 1,
+"AiLock": 3,
+"morpheus": 2,
 "payload": 4,
 "aurora": 10,
 "TheCabal": 2,
-"rhysida": 15,
+"rhysida": 17,
 "azur": 5,
 "ven0m": 19,
 "Orova": 13,
@@ -26889,15 +27850,17 @@
 "iah6477": 8,
 "Barracuda": 2,
 "Shard": 11,
-"Syntax": 2,
+"Syntax": 3,
 "Gorgona": 16,
 "Shiba": 1,
 "metaencryptor": 5,
 "Handsome Boy Hacking Club": 4,
 "EndZone": 5,
 "safepay": 1,
-"Sub-Rosa": 2,
-"Memory Hole": 7
+"Sub-Rosa": 3,
+"Memory Hole": 7,
+"netrunner": 1,
+"TakeOver": 1
 },
 "seen": [
 "SilentRansomGroup|B... P...",
@@ -27752,7 +28715,57 @@
 "2027 Dataleaks|bbgres.com",
 "2027 Dataleaks|bondturner.com",
 "2027 Dataleaks|careforth.com",
-"2027 Dataleaks|centrak.com"
+"2027 Dataleaks|centrak.com",
+"rhysida|Shelby County, Indiana",
+"Wallstreet|Théâtre français de Toronto",
+"rhysida|Nanc Contabilidade",
+"medusalocker|Lpo Jean Moulin Beziers",
+"medusalocker|Hawaii Real Estate Loan Document Archive",
+"medusalocker|BSP Equity Trade Documents",
+"medusalocker|IT Infrastructure Monitoring Archive",
+"medusalocker|File server document dump",
+"medusalocker|Ibercaja Banco S.A",
+"incransom|issep.be",
+"Vortex|TeamInc",
+"Vortex|Caliburn",
+"medusalocker|J G Combate Comercio Varejista De Moveis",
+"medusalocker|bajagac",
+"HYFLOCK|AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic...",
+"Sub-Rosa|Wi_____ Law Firm",
+"SoulGroup|Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+"medusalocker|Hom Master Equipamentos De Seguranca Ltda",
+"medusalocker|Iti",
+"medusalocker|bacamak",
+"medusalocker|bakazac",
+"medusalocker|Brasbol Alto Da Gloria",
+"emperador|eToro",
+"emperador|Chainstack",
+"emperador|Bain Capital",
+"emperador|Blackstone",
+"play|MTW Solutions",
+"play|Tridus",
+"play|eGain",
+"play|SLM Facilities",
+"netrunner|U*** F***",
+"medusalocker|baiayag",
+"medusalocker|Goods And Services Network Gstn",
+"Aoqin|Union Gap School District",
+"lockbit5|mommyhappy.com",
+"lockbit5|aumund.com",
+"lockbit5|lonsmith.com",
+"Booba Project|Gateway Medical Associates",
+"N0n|Prima Assicurazioni",
+"morpheus|PWX Solutions",
+"Syntax|Digitec Galaxus",
+"AiLock|Vision Products",
+"AiLock|LanzaTech",
+"m3rx|parishmgt.com",
+"Redwire|Stanley Black & Decker",
+"qilin|Paycheck Advance",
+"qilin|Hallcon",
+"qilin|Signal Craft Technologies",
+"qilin|Marshall Municipal Utilities",
+"TakeOver|Americana (KFC)"
 ]
 }
 },
@@ -31884,6 +32897,49 @@
 },
 "quizArchive": [
 {
+"d": "2026-12-17",
+"qs": [
+{
+"cat": "From the record",
+"q": "Which software or service was abused in this incident: \"UpdraftCentral key theft\"?",
+"o": [
+"Liferay Portal and DXP",
+"Windows",
+"Grafana Grafana",
+"UpdraftCentral (WordPress plugin)"
+],
+"a": 3,
+"why": "~400,000 WordPress sites: Theft of central keys from the vendor.",
+"ref": "updraft"
+},
+{
+"cat": "Exploited flaws",
+"q": "CISA lists CVE-2026-90436 (Unsafe Reflection) as exploited. Whose product is affected?",
+"o": [
+"Atlassian",
+"jetmonsters",
+"Apache",
+"Broadcom"
+],
+"a": 2,
+"why": "Apache Axis, added to CISA's list on 2026-11-18. Fix-by date for US agencies: 2026-11-21.",
+"ref": "apache-axis-1118"
+},
+{
+"cat": "Defence",
+"q": "Which three DNS records protect a domain against email spoofing?",
+"o": [
+"MX, A and CNAME",
+"SPF, DKIM and DMARC",
+"DNSSEC, CAA and TLSA",
+"TXT, SRV and PTR"
+],
+"a": 1,
+"why": "SPF lists the senders allowed to mail for the domain, DKIM signs messages, and DMARC tells receivers what to do when both checks fail."
+}
+]
+},
+{
 "d": "2026-12-16",
 "qs": [
 {
@@ -32785,45 +33841,45 @@
 }
 ],
 "quiz": {
-"d": "2026-12-17",
+"d": "2026-12-18",
 "qs": [
 {
 "cat": "From the record",
-"q": "Which software or service was abused in this incident: \"UpdraftCentral key theft\"?",
+"q": "Which software or service was abused in this incident: \"MT5 algo-trading farm (OneFunded funded account, WINSERVER) listed by the PixelLeaks ransomware group\"?",
 "o": [
-"Liferay Portal and DXP",
-"Windows",
-"Grafana Grafana",
-"UpdraftCentral (WordPress plugin)"
+"WordPress WordPress Core",
+"Third-party service provider",
+"Windows server",
+"F5 AI Guardrails and Red Team"
 ],
-"a": 3,
-"why": "~400,000 WordPress sites: Theft of central keys from the vendor.",
-"ref": "updraft"
+"a": 2,
+"why": "MT5 algo-trading farm (OneFunded): The PixelLeaks group listed MT5 algo-trading farm (OneFunded funded account, WINSERVER) (Financial Services, ) on its leak site. Not confirmed by the victim.",
+"ref": "mt5-algo-trading-farm-onefunded-1120"
 },
 {
 "cat": "Exploited flaws",
-"q": "CISA lists CVE-2026-90436 (Unsafe Reflection) as exploited. Whose product is affected?",
+"q": "CISA lists CVE-2024-10441 (Improper Encoding or Escaping of Output) as exploited. Whose product is affected?",
 "o": [
-"Atlassian",
-"jetmonsters",
-"Apache",
-"Broadcom"
+"Perforce",
+"Google",
+"IBM",
+"Synology"
 ],
-"a": 2,
-"why": "Apache Axis, added to CISA's list on 2026-11-18. Fix-by date for US agencies: 2026-11-21.",
-"ref": "apache-axis-1118"
+"a": 3,
+"why": "Synology DiskStation Manager (DSM), added to CISA's list on 2026-11-18. Fix-by date for US agencies: 2026-11-21.",
+"ref": "synology-diskstation-manager-dsm-1118"
 },
 {
-"cat": "Defence",
-"q": "Which three DNS records protect a domain against email spoofing?",
+"cat": "Attacks",
+"q": "What is a software supply-chain attack?",
 "o": [
-"MX, A and CNAME",
-"SPF, DKIM and DMARC",
-"DNSSEC, CAA and TLSA",
-"TXT, SRV and PTR"
+"Buying fake software licences",
+"Stealing laptops in transit",
+"Compromising a vendor, library or update so the attack reaches the vendor's customers",
+"Attacking a company's shipping partner"
 ],
-"a": 1,
-"why": "SPF lists the senders allowed to mail for the domain, DKIM signs messages, and DMARC tells receivers what to do when both checks fail."
+"a": 2,
+"why": "One compromised package or update can reach thousands of organisations at once, as poisoned npm and PyPI releases keep showing."
 }
 ]
 }
