@@ -1,0 +1,744 @@
+{
+ "meta": {
+  "edition": "2026-12-19",
+  "prev": "2026-12-18",
+  "compiled": "2026-12-19T07:55-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-20T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218",
+   "barracuda-networks-email-security-gateway-1217",
+   "sonicwall-warns-of-suspected-exploitation-1218",
+   "ping-identity-pingam-1217"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "mitel-micollab-1218",
+  "acronis-acronis-backup-1218",
+  "mitel-micollab-and-mivoice-1218",
+  "critical-ping-identity-vulnerability-exploited-1218",
+  "in-other-news-deloitte-breach-1218",
+  "the-com-s-identity-centric-1218",
+  "polish-energy-giants-report-cyberattacks-1218",
+  "british-tax-agency-was-hacked-1218",
+  "new-rust-based-suomirat-backdoor-1218",
+  "side-channel-attack-could-leak-1218",
+  "hackers-hit-2-polish-energy-1218",
+  "quest-diagnostics-breach-exposes-health-1218"
+ ],
+ "updated": [
+  "ping-identity-pingam-1217",
+  "north-korean-hackers-set-up-1218",
+  "velocity-trade-listed-by-the-1206",
+  "hackers-now-exploit-critical-drupal-1125",
+  "uca-general-insurance-services-inc-1122",
+  "hackers-exploit-two-more-acronis-1218",
+  "russian-man-gets-100-months-1217"
+ ],
+ "kevNew": [
+  "CVE-2026-152070",
+  "CVE-2026-152079",
+  "CVE-2026-146888",
+  "CVE-2026-146879",
+  "CVE-2026-146868",
+  "CVE-2026-146859",
+  "CVE-2026-146857",
+  "CVE-2026-155117",
+  "CVE-2026-155111",
+  "CVE-2026-155112"
+ ],
+ "entries": [
+  {
+   "id": "uca-general-insurance-services-inc-1122",
+   "k": "inc",
+   "t": "UCA General Insurance Services, Inc listed by the EndZone ransomware group",
+   "sev": "med",
+   "iso": "2026-11-22",
+   "added": "2026-11-22",
+   "when": "22 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The EndZone group listed UCA General Insurance Services, Inc (Financial Services, PH) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "26 Nov",
+     "New reporting: Atlantis Financial listed by the N0n ransomware group"
+    ],
+    [
+     "28 Nov",
+     "New reporting: Brit Ltd / Brit Insurance (britinsurance.com) listed by the incransom ransomware group"
+    ],
+    [
+     "30 Nov",
+     "New reporting: WRLD Capital Holdings Inc. listed by the qilin ransomware group"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Trueway Insurance listed by the qilin ransomware group"
+    ],
+    [
+     "11 Dec",
+     "New reporting: PT Perta Life Insurance listed by the interlock ransomware group"
+    ],
+    [
+     "12 Dec",
+     "New reporting: BGC Group, Inc. listed by the Dark Project ransomware group"
+    ],
+    [
+     "19 Dec",
+     "New reporting: UCA General Insurance Services, Inc. listed by the EndZone ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45054d7c94",
+    "r93d2d71774",
+    "r7235037804",
+    "rf32ddf94e6",
+    "rc5478189d6",
+    "r672f171438",
+    "rd024bfac8c",
+    "r1e0c29bd48",
+    "r6aadb95e82",
+    "r57ec5236d0"
+   ],
+   "co": "UCA General Insurance Services",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "hackers-now-exploit-critical-drupal-1125",
+   "k": "inc",
+   "t": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "30 Nov",
+     "New reporting: Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data"
+    ],
+    [
+     "19 Dec",
+     "New reporting: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7bb089ac45",
+    "r852a324e96",
+    "rd8320cc8fc",
+    "r76687b0fff"
+   ],
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "velocity-trade-listed-by-the-1206",
+   "k": "inc",
+   "t": "Velocity Trade listed by the 2027 Dataleaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-06",
+   "added": "2026-12-07",
+   "when": "6 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The 2027 Dataleaks group listed Velocity Trade (Financial Services, AU) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "14 Dec",
+     "New reporting: FNZ Bank SE listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "17 Dec",
+     "New reporting: bondturner.com listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: BSP Equity Trade Documents listed by the medusalocker ransomware group"
+    ],
+    [
+     "19 Dec",
+     "New reporting: knightsplc.com listed by the 2027 Dataleaks ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r172a2d1393",
+    "rba644fa4b0",
+    "r8b75ee9ce9",
+    "re87763d8b4",
+    "r3a018b77f1",
+    "r545eb10ed6",
+    "rcd9842f271"
+   ],
+   "co": "Velocity Trade",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "ping-identity-pingam-1217",
+   "k": "flaw",
+   "t": "Ping Identity PingAM: Incomplete List of Disallowed Inputs",
+   "sw": "Ping Identity PingAM",
+   "cve": "CVE-2026-133146 · CVSS 9.5",
+   "sev": "crit",
+   "iso": "2026-12-17",
+   "when": "17 Dec",
+   "e": "flaw",
+   "added": "2026-12-18",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "17 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "20 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "18 Dec",
+     "New reporting: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+    ],
+    [
+     "19 Dec",
+     "New reporting: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r73d77e45cf",
+    "r60eaf6ccf8"
+   ],
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "russian-man-gets-100-months-1217",
+   "k": "inc",
+   "t": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "sev": "high",
+   "iso": "2026-12-17",
+   "added": "2026-12-18",
+   "when": "17 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by CyberScoop"
+    ],
+    [
+     "18 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "19 Dec",
+     "New reporting: Russian Jailed in US for Role in ICS Hacking Spree"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3101a052be",
+    "r5a757784d6",
+    "rc4a250f127"
+   ],
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "hackers-exploit-two-more-acronis-1218",
+   "k": "inc",
+   "t": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "19 Dec",
+     "New reporting: Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2621a25523",
+    "rfb7a1aeafc"
+   ],
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "north-korean-hackers-set-up-1218",
+   "k": "inc",
+   "t": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "state"
+   ],
+   "sec": "CRYPTO",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "19 Dec",
+     "New reporting: North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re3f0981b12",
+    "rf0c924e34c"
+   ],
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "mitel-micollab-1218",
+   "k": "flaw",
+   "t": "Mitel MiCollab: Untrusted Search Path",
+   "sw": "Mitel MiCollab",
+   "cve": "CVE-2026-155117 · CVE-2026-155112 · CVE-2026-155111 · CVE-2026-146888 · CVE-2026-146879 · CVE-2026-146859 · CVE-2026-146857 · CVSS 9.0",
+   "sev": "crit",
+   "iso": "2026-12-18",
+   "when": "18 Dec",
+   "e": "flaw",
+   "added": "2026-12-19",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the atta",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "18 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "21 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "acronis-acronis-backup-1218",
+   "k": "flaw",
+   "t": "Acronis Acronis Backup: Backup OS Command Injection",
+   "sw": "Acronis Acronis Backup",
+   "cve": "CVE-2026-152079 · CVE-2026-152070 · CVSS 8.8",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "when": "18 Dec",
+   "e": "flaw",
+   "added": "2026-12-19",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "18 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "mitel-micollab-and-mivoice-1218",
+   "k": "flaw",
+   "t": "Mitel MiCollab and MiVoice: Unrestricted Upload of File with Dangerous Type",
+   "sw": "Mitel MiCollab and MiVoice",
+   "cve": "CVE-2026-146868 · CVSS 9.9",
+   "sev": "crit",
+   "iso": "2026-12-18",
+   "when": "18 Dec",
+   "e": "flaw",
+   "added": "2026-12-19",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context…",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "18 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "21 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "critical-ping-identity-vulnerability-exploited-1218",
+   "k": "inc",
+   "t": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "18 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r52eb28b41e",
+    "r776ffbdb8e"
+   ]
+  },
+  {
+   "id": "in-other-news-deloitte-breach-1218",
+   "k": "inc",
+   "t": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r890f0950b3"
+   ]
+  },
+  {
+   "id": "the-com-s-identity-centric-1218",
+   "k": "inc",
+   "t": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Unit 42"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc5f88e5ab2"
+   ]
+  },
+  {
+   "id": "polish-energy-giants-report-cyberattacks-1218",
+   "k": "inc",
+   "t": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "sev": "crit",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Poland",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd999295a3",
+    "r8e65929329"
+   ]
+  },
+  {
+   "id": "british-tax-agency-was-hacked-1218",
+   "k": "inc",
+   "t": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "UK",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r92642746f4"
+   ],
+   "sw": "Oracle WebLogic"
+  },
+  {
+   "id": "new-rust-based-suomirat-backdoor-1218",
+   "k": "inc",
+   "t": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3f7cfb7c7d"
+   ],
+   "sw": "WordPress"
+  },
+  {
+   "id": "side-channel-attack-could-leak-1218",
+   "k": "inc",
+   "t": "Side-channel attack could leak 1Password vault data to any site",
+   "sev": "med",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r80944e86e4"
+   ]
+  },
+  {
+   "id": "hackers-hit-2-polish-energy-1218",
+   "k": "inc",
+   "t": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "sev": "crit",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Poland",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7174ad189a"
+   ]
+  },
+  {
+   "id": "quest-diagnostics-breach-exposes-health-1218",
+   "k": "inc",
+   "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf2bf7c7ca8"
+   ]
+  }
+ ]
+}
