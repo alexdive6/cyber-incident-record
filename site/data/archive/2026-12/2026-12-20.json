@@ -1,0 +1,286 @@
+{
+ "meta": {
+  "edition": "2026-12-20",
+  "prev": "2026-12-19",
+  "compiled": "2026-12-20T08:00-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-21T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218",
+   "barracuda-networks-email-security-gateway-1217",
+   "sonicwall-warns-of-suspected-exploitation-1218",
+   "ping-identity-pingam-1217"
+  ],
+  "health": {
+   "ok": 28,
+   "failed": [
+    {
+     "n": "CERT-EU",
+     "err": "https://cert.europa.eu/publications/security-advisories-rss: HTTP Error 502: Bad Gateway"
+    },
+    {
+     "n": "CERT-EU",
+     "err": "https://cert.europa.eu/publications/threat-intelligence-rss: HTTP Error 502: Bad Gateway"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "soluna-holdings-inc-slnh-slnhp-1216",
+  "konami-breach-impacts-up-to-1219",
+  "fake-fixes-in-openai-codex-1219",
+  "bolttech-listed-by-the-syntax-1220",
+  "nestl-1-048-287-accounts-1220"
+ ],
+ "updated": [
+  "acronis-acronis-backup-1203",
+  "mitel-issues-revised-micollab-hardening-1214"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "acronis-acronis-backup-1203",
+   "k": "flaw",
+   "t": "Acronis Acronis Backup: Incorrect Authorization",
+   "sw": "Acronis Acronis Backup",
+   "cve": "CVE-2026-87887 · CVSS 7.5",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "when": "3 Dec",
+   "e": "flaw",
+   "added": "2026-12-04",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "3 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "17 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+    ],
+    [
+     "4 Dec",
+     "New reporting: Hackers exploit new Acronis Backup vulnerability in the wild"
+    ],
+    [
+     "16 Dec",
+     "New reporting: Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks"
+    ],
+    [
+     "20 Dec",
+     "New reporting: Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r00eb51171e",
+    "r1e6bab83f9",
+    "rf9a9baf3dd",
+    "r924e41f241",
+    "r9ce497644b",
+    "rbfbb9f36e5"
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mitel-issues-revised-micollab-hardening-1214",
+   "k": "inc",
+   "t": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "sev": "med",
+   "iso": "2026-12-14",
+   "added": "2026-12-14",
+   "when": "14 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "14 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "20 Dec",
+     "New reporting: Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r42c9ac6e16",
+    "rd79cdbe81e"
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "soluna-holdings-inc-slnh-slnhp-1216",
+   "k": "inc",
+   "t": "Soluna Holdings, Inc  (SLNH, SLNHP) reports a material cybersecurity incident to the SEC",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-20",
+   "when": "16 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Soluna Holdings, Inc  (SLNH, SLNHP) filed a Form 8-K under Item 1.05, the item US-listed companies use for a cybersecurity incident they judge material.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SEC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3617657762"
+   ],
+   "co": "Soluna Holdings, Inc  (SLNH, SLNHP)"
+  },
+  {
+   "id": "konami-breach-impacts-up-to-1219",
+   "k": "inc",
+   "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "sev": "high",
+   "iso": "2026-12-19",
+   "added": "2026-12-20",
+   "when": "19 Dec",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdd53c142f6"
+   ]
+  },
+  {
+   "id": "fake-fixes-in-openai-codex-1219",
+   "k": "inc",
+   "t": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "sev": "med",
+   "iso": "2026-12-19",
+   "added": "2026-12-20",
+   "when": "19 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf595eb2636"
+   ]
+  },
+  {
+   "id": "bolttech-listed-by-the-syntax-1220",
+   "k": "inc",
+   "t": "Bolttech listed by the Syntax ransomware group",
+   "sev": "med",
+   "iso": "2026-12-20",
+   "added": "2026-12-20",
+   "when": "20 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The Syntax group listed Bolttech (Financial Services, SG) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "20 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r184c9f0238"
+   ],
+   "co": "Bolttech"
+  },
+  {
+   "id": "nestl-1-048-287-accounts-1220",
+   "k": "inc",
+   "t": "Nestlé: 1,048,287 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-20",
+   "added": "2026-12-20",
+   "when": "20 Dec",
+   "where": "Switzerland",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email addresses along with names, job titles, phone numbers, employers and geographic… Data: Email addresses, Employers, Geographic locations, Job titles, Names, Phone numbers.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "20 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "raa26dc82ae"
+   ],
+   "co": "Nestlé",
+   "sw": "Microsoft 365 / Entra ID"
+  }
+ ]
+}
