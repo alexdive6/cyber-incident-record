@@ -1,0 +1,887 @@
+{
+ "meta": {
+  "edition": "2026-12-21",
+  "prev": "2026-12-20",
+  "compiled": "2026-12-21T11:34-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-22T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218",
+   "barracuda-networks-email-security-gateway-1217",
+   "sonicwall-warns-of-suspected-exploitation-1218",
+   "ping-identity-pingam-1217"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "hacker-sentenced-for-russian-backed-1220",
+  "critical-keycloak-flaw-reportedly-exploited-1220",
+  "your-compromised-ai-agent-may-1221",
+  "konami-data-breach-may-affect-1221",
+  "native-instruments-discloses-customer-data-1221",
+  "vulncheck-flags-sharp-rise-in-1221",
+  "ico-warns-of-record-year-1221",
+  "guitar-center-data-breach-hits-1221",
+  "theresa-lanowitz-on-ai-driven-1221",
+  "european-railway-operator-eurostar-discloses-1221",
+  "attackers-run-malicious-code-in-1221",
+  "nestl-data-breach-exposed-information-1221",
+  "2026-the-year-cybersecurity-changed-1221",
+  "china-linked-attackers-used-ai-1221",
+  "hackers-target-libyan-state-owned-1221",
+  "why-infostealer-stolen-passwords-outlive-1221",
+  "recap-wechat-0-click-microsoft-1221",
+  "coinbase-data-breach-exposes-customer-1221",
+  "eurostar-warns-travelers-of-scams-1221"
+ ],
+ "updated": [
+  "fallon-county-federal-credit-union-1212",
+  "barclays-plc-listed-by-the-1209",
+  "north-korean-hackers-set-up-1218",
+  "konami-breach-impacts-up-to-1219",
+  "british-tax-agency-was-hacked-1218",
+  "polish-energy-giants-report-cyberattacks-1218",
+  "avant-data-breach-impacts-close-1211"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "barclays-plc-listed-by-the-1209",
+   "k": "inc",
+   "t": "Barclays PLC listed by the N0n ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: HSBC Holdings plc listed by the N0n ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: N0n Group Makes Up Quarter of Ransomware Attacks in November"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Company #419 listed by the N0n ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45ef8781de",
+    "r56337b6a50",
+    "rc89dadd631",
+    "r878ef2d8fa",
+    "raadd21c10d",
+    "r0ac970e586"
+   ],
+   "co": "Barclays PLC",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "avant-data-breach-impacts-close-1211",
+   "k": "inc",
+   "t": "Avant Data Breach Impacts Close to 11 Million People",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Abbott Data Breach Reportedly Impacts 14.5 Million People"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Quest Diagnostics Data Breach Impacts 2.45 Million People"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4939b72162",
+    "r8d05e35d6b",
+    "raeb5948dee",
+    "rfacaf60185"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "fallon-county-federal-credit-union-1212",
+   "k": "inc",
+   "t": "Fallon County Federal Credit Union listed by the akira ransomware group",
+   "sev": "med",
+   "iso": "2026-12-12",
+   "added": "2026-12-12",
+   "when": "12 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The akira group listed Fallon County Federal Credit Union (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "12 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "21 Dec",
+     "New reporting: First Community Credit Union listed by the rhysida ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2e5a729451",
+    "r2024f45b6d"
+   ],
+   "co": "Fallon County Federal Credit Union",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "north-korean-hackers-set-up-1218",
+   "k": "inc",
+   "t": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-18",
+   "when": "18 Dec",
+   "where": "South Korea",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "state"
+   ],
+   "sec": "CRYPTO",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "19 Dec",
+     "New reporting: North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI"
+    ],
+    [
+     "21 Dec",
+     "New reporting: FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re3f0981b12",
+    "rf0c924e34c",
+    "rf22b26f961"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "polish-energy-giants-report-cyberattacks-1218",
+   "k": "inc",
+   "t": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "sev": "crit",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Poland",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "IND",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd999295a3",
+    "r8e65929329",
+    "r7143ae5186"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "british-tax-agency-was-hacked-1218",
+   "k": "inc",
+   "t": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "UK",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "21 Dec",
+     "New reporting: British Tax Agency Data Breach Impacts 8.5 Million"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r92642746f4",
+    "r4ce86ff394"
+   ],
+   "sw": "Oracle WebLogic",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "konami-breach-impacts-up-to-1219",
+   "k": "inc",
+   "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "sev": "high",
+   "iso": "2026-12-19",
+   "added": "2026-12-20",
+   "when": "19 Dec",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "19 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Konami data breach may have exposed up to 2.24 million accounts dating back to 2003"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdd53c142f6",
+    "r9b354441b6"
+   ],
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "hacker-sentenced-for-russian-backed-1220",
+   "k": "inc",
+   "t": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "sev": "crit",
+   "iso": "2026-12-20",
+   "added": "2026-12-21",
+   "when": "20 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [
+    "state"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "20 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4c1e91f01a"
+   ]
+  },
+  {
+   "id": "critical-keycloak-flaw-reportedly-exploited-1220",
+   "k": "inc",
+   "t": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "sev": "med",
+   "iso": "2026-12-20",
+   "added": "2026-12-21",
+   "when": "20 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "20 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r922b219737"
+   ]
+  },
+  {
+   "id": "your-compromised-ai-agent-may-1221",
+   "k": "inc",
+   "t": "Your compromised AI agent may look like a productive one",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where ……",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf47e5974a5"
+   ]
+  },
+  {
+   "id": "konami-data-breach-may-affect-1221",
+   "k": "inc",
+   "t": "Konami Data Breach May Affect 2.2 Million Records",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "LOG",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "21 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6943de7bd0",
+    "r88d94b66b7"
+   ]
+  },
+  {
+   "id": "native-instruments-discloses-customer-data-1221",
+   "k": "inc",
+   "t": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2bf8e3b809"
+   ],
+   "co": "Native Instruments"
+  },
+  {
+   "id": "vulncheck-flags-sharp-rise-in-1221",
+   "k": "inc",
+   "t": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra7e5bd7c8c"
+   ]
+  },
+  {
+   "id": "ico-warns-of-record-year-1221",
+   "k": "inc",
+   "t": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1f901c42bc"
+   ]
+  },
+  {
+   "id": "guitar-center-data-breach-hits-1221",
+   "k": "inc",
+   "t": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r87a8c49ee2"
+   ]
+  },
+  {
+   "id": "theresa-lanowitz-on-ai-driven-1221",
+   "k": "inc",
+   "t": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4781ef22d7"
+   ]
+  },
+  {
+   "id": "european-railway-operator-eurostar-discloses-1221",
+   "k": "inc",
+   "t": "European railway operator Eurostar discloses data breach",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "21 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3be4202b51",
+    "r4607a28f0d"
+   ]
+  },
+  {
+   "id": "attackers-run-malicious-code-in-1221",
+   "k": "inc",
+   "t": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "ransom",
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r448dec40e6"
+   ]
+  },
+  {
+   "id": "nestl-data-breach-exposed-information-1221",
+   "k": "inc",
+   "t": "Nestlé data breach exposed information of 1 million accounts",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Switzerland",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfc6d92de1d"
+   ],
+   "co": "Nestlé"
+  },
+  {
+   "id": "2026-the-year-cybersecurity-changed-1221",
+   "k": "inc",
+   "t": "2026: The Year Cybersecurity Changed Speed",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9c1d65794f"
+   ]
+  },
+  {
+   "id": "china-linked-attackers-used-ai-1221",
+   "k": "inc",
+   "t": "China-linked attackers used AI agents to target nearly 300 organizations",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ai",
+    "state"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-linked attacks in…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rebe5bb6f54"
+   ],
+   "sw": "Okta"
+  },
+  {
+   "id": "hackers-target-libyan-state-owned-1221",
+   "k": "inc",
+   "t": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "sev": "crit",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r52d266e151"
+   ],
+   "co": "Libyan"
+  },
+  {
+   "id": "why-infostealer-stolen-passwords-outlive-1221",
+   "k": "inc",
+   "t": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd98fb7b169"
+   ]
+  },
+  {
+   "id": "recap-wechat-0-click-microsoft-1221",
+   "k": "inc",
+   "t": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2bfa370fef"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "coinbase-data-breach-exposes-customer-1221",
+   "k": "inc",
+   "t": "Coinbase data breach exposes customer KYC verification information",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcee293d629"
+   ],
+   "co": "Coinbase"
+  },
+  {
+   "id": "eurostar-warns-travelers-of-scams-1221",
+   "k": "inc",
+   "t": "Eurostar Warns Travelers of Scams After Supplier App Incident",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Eurostar ruled out payment, passport and password data but did not name the supplier or app",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra8e0467a8b"
+   ]
+  }
+ ]
+}
