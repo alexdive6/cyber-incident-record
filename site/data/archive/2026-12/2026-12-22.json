@@ -1,0 +1,990 @@
+{
+ "meta": {
+  "edition": "2026-12-22",
+  "prev": "2026-12-21",
+  "compiled": "2026-12-22T09:46-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-23T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218",
+   "barracuda-networks-email-security-gateway-1217",
+   "sonicwall-warns-of-suspected-exploitation-1218",
+   "ping-identity-pingam-1217"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: The read operation timed out"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "suspected-silver-fox-hackers-target-1221",
+  "shinyhunters-suspect-accused-of-plotting-1221",
+  "ivanti-takes-cloud-itsm-offline-1221",
+  "pig-butchering-scam-adds-mobile-1221",
+  "the-ai-powered-attack-wave-1221",
+  "1password-breach-illustrates-the-dangers-1221",
+  "unsealed-indictment-names-2-more-1221",
+  "yazio-data-breach-exposes-personal-1221",
+  "alleged-shinyhunters-members-indicted-as-1221",
+  "clickdimensions-takes-platform-offline-as-1221",
+  "microsoft-links-ivanti-credential-abuse-1221",
+  "apple-patches-iphone-zero-day-1221",
+  "open-weight-ai-models-are-1222",
+  "us-charges-shinyhunters-members-with-1222",
+  "ico-reprimands-hmrc-for-six-1222",
+  "hackers-use-espionage-grade-iphone-1222",
+  "apple-patches-mobilebackup-zero-day-1222",
+  "microsoft-ceo-satya-nadella-takes-1222",
+  "ivanti-shuts-down-itsm-cloud-1222",
+  "anthropic-puts-limits-on-claude-1222",
+  "cyberattack-disrupts-healthcare-platform-used-1222",
+  "ai-agents-used-in-hacking-1222",
+  "1-million-email-addresses-exposed-1222",
+  "australia-says-criminal-groups-not-1222",
+  "attackers-breach-yodeck-cloud-push-1222",
+  "suspected-cyberattack-disrupts-major-russian-1222"
+ ],
+ "updated": [
+  "coinbase-data-breach-exposes-customer-1221",
+  "quest-diagnostics-breach-exposes-health-1218",
+  "velocity-trade-listed-by-the-1206",
+  "british-tax-agency-was-hacked-1218"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "velocity-trade-listed-by-the-1206",
+   "k": "inc",
+   "t": "Velocity Trade listed by the 2027 Dataleaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-06",
+   "added": "2026-12-07",
+   "when": "6 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The 2027 Dataleaks group listed Velocity Trade (Financial Services, AU) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "6 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "14 Dec",
+     "New reporting: FNZ Bank SE listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "17 Dec",
+     "New reporting: bondturner.com listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: BSP Equity Trade Documents listed by the medusalocker ransomware group"
+    ],
+    [
+     "19 Dec",
+     "New reporting: knightsplc.com listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "22 Dec",
+     "New reporting: fmg.co.nz listed by the 2027 Dataleaks ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r172a2d1393",
+    "rba644fa4b0",
+    "r8b75ee9ce9",
+    "re87763d8b4",
+    "r3a018b77f1",
+    "r545eb10ed6",
+    "rcd9842f271",
+    "rca5fea5657",
+    "rd6569f17ed",
+    "r7739692168"
+   ],
+   "co": "Velocity Trade",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "british-tax-agency-was-hacked-1218",
+   "k": "inc",
+   "t": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "UK",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "21 Dec",
+     "New reporting: British Tax Agency Data Breach Impacts 8.5 Million"
+    ],
+    [
+     "22 Dec",
+     "New reporting: British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r92642746f4",
+    "r4ce86ff394",
+    "rcfa918e76a"
+   ],
+   "sw": "Oracle WebLogic",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "quest-diagnostics-breach-exposes-health-1218",
+   "k": "inc",
+   "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "sev": "high",
+   "iso": "2026-12-18",
+   "added": "2026-12-19",
+   "when": "18 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "18 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "22 Dec",
+     "New reporting: Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf2bf7c7ca8",
+    "rfacaf60185"
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "coinbase-data-breach-exposes-customer-1221",
+   "k": "inc",
+   "t": "Coinbase data breach exposes customer KYC verification information",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-21",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "22 Dec",
+     "New reporting: Coinbase discloses vendor data breach exposing KYC verification info"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcee293d629",
+    "r7bc36d9fc6"
+   ],
+   "co": "Coinbase",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "suspected-silver-fox-hackers-target-1221",
+   "k": "inc",
+   "t": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Russia",
+   "e": "social",
+   "tags": [
+    "human"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r31472bf1e9"
+   ]
+  },
+  {
+   "id": "shinyhunters-suspect-accused-of-plotting-1221",
+   "k": "inc",
+   "t": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Netherlands",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9adcd35687"
+   ]
+  },
+  {
+   "id": "ivanti-takes-cloud-itsm-offline-1221",
+   "k": "inc",
+   "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "UK",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdfc95b7439",
+    "r03beff685c"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "pig-butchering-scam-adds-mobile-1221",
+   "k": "inc",
+   "t": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8aac241eac"
+   ]
+  },
+  {
+   "id": "the-ai-powered-attack-wave-1221",
+   "k": "inc",
+   "t": "The AI-powered attack wave is real, but it’s built on old mistakes",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2f3740c5f5"
+   ]
+  },
+  {
+   "id": "1password-breach-illustrates-the-dangers-1221",
+   "k": "inc",
+   "t": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0453a29bef"
+   ]
+  },
+  {
+   "id": "unsealed-indictment-names-2-more-1221",
+   "k": "inc",
+   "t": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by CyberScoop"
+    ],
+    [
+     "22 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd8b6f2c954",
+    "rbc872b7ed5"
+   ]
+  },
+  {
+   "id": "yazio-data-breach-exposes-personal-1221",
+   "k": "inc",
+   "t": "Yazio data breach exposes personal data of 26.5 million users",
+   "sev": "crit",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3b27e6fce4"
+   ],
+   "co": "Yazio"
+  },
+  {
+   "id": "alleged-shinyhunters-members-indicted-as-1221",
+   "k": "inc",
+   "t": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Krebs"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc529b7d71e"
+   ]
+  },
+  {
+   "id": "clickdimensions-takes-platform-offline-as-1221",
+   "k": "inc",
+   "t": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r42169fa881"
+   ]
+  },
+  {
+   "id": "microsoft-links-ivanti-credential-abuse-1221",
+   "k": "inc",
+   "t": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rabccb1d5f0"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "apple-patches-iphone-zero-day-1221",
+   "k": "flaw",
+   "t": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Check the vendor advisory for the fixed version.",
+   "s": [
+    "rfaf1780da4",
+    "re490a367ae"
+   ],
+   "sw": "Apple iOS / macOS",
+   "cve": "CVE-2026-145459"
+  },
+  {
+   "id": "open-weight-ai-models-are-1222",
+   "k": "inc",
+   "t": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can download, run and…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd00d83c2d9"
+   ]
+  },
+  {
+   "id": "us-charges-shinyhunters-members-with-1222",
+   "k": "inc",
+   "t": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd036d4c567",
+    "r6cbf07ebfe"
+   ]
+  },
+  {
+   "id": "ico-reprimands-hmrc-for-six-1222",
+   "k": "inc",
+   "t": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "UK",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r17f9e8cea6"
+   ]
+  },
+  {
+   "id": "hackers-use-espionage-grade-iphone-1222",
+   "k": "inc",
+   "t": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance",
+    "state"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners’ Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the phone is vulnerable…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6247a9775d"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "apple-patches-mobilebackup-zero-day-1222",
+   "k": "inc",
+   "t": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r21bd7aa4c1"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "microsoft-ceo-satya-nadella-takes-1222",
+   "k": "inc",
+   "t": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45768f51e9"
+   ]
+  },
+  {
+   "id": "ivanti-shuts-down-itsm-cloud-1222",
+   "k": "inc",
+   "t": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5c9dde3476"
+   ]
+  },
+  {
+   "id": "anthropic-puts-limits-on-claude-1222",
+   "k": "inc",
+   "t": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse. Customers participating in Anthropic’s Cyber Verification Program found that Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery. In some cases, the model uncovered…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5b80696d99"
+   ]
+  },
+  {
+   "id": "cyberattack-disrupts-healthcare-platform-used-1222",
+   "k": "inc",
+   "t": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "sev": "crit",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r83ae15a09b"
+   ]
+  },
+  {
+   "id": "ai-agents-used-in-hacking-1222",
+   "k": "inc",
+   "t": "AI agents used in hacking campaign targeting US, European defense industries",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc13c539a86"
+   ]
+  },
+  {
+   "id": "1-million-email-addresses-exposed-1222",
+   "k": "inc",
+   "t": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfa2ba818e0"
+   ],
+   "sw": "Microsoft 365 / Entra ID"
+  },
+  {
+   "id": "australia-says-criminal-groups-not-1222",
+   "k": "inc",
+   "t": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd9ba1ab2b7"
+   ]
+  },
+  {
+   "id": "attackers-breach-yodeck-cloud-push-1222",
+   "k": "inc",
+   "t": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content and data inside Yodeck accounts may…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red76901c7f"
+   ],
+   "co": "Yodeck"
+  },
+  {
+   "id": "suspected-cyberattack-disrupts-major-russian-1222",
+   "k": "inc",
+   "t": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "sev": "crit",
+   "iso": "2026-12-22",
+   "added": "2026-12-22",
+   "when": "22 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r57db85a035"
+   ],
+   "co": "Suspected"
+  }
+ ]
+}
