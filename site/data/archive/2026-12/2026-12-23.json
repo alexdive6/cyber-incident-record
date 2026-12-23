@@ -1,0 +1,1030 @@
+{
+ "meta": {
+  "edition": "2026-12-23",
+  "prev": "2026-12-22",
+  "compiled": "2026-12-23T09:37-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-24T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218",
+   "barracuda-networks-email-security-gateway-1217",
+   "ping-identity-pingam-1217"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "servicenow-servicenow-ai-platform-1222",
+  "hackers-abuse-pymilvus-release-pipeline-1222",
+  "card-skimmer-hides-stolen-data-1222",
+  "usps-confirms-cyberattack-after-the-1222",
+  "vercel-removes-9-100-malicious-1222",
+  "uk-labour-party-confirms-member-1222",
+  "hacker-breaches-w3c-via-critical-1222",
+  "guitar-center-says-4-3-1222",
+  "ai-agents-are-accelerating-cyberattacks-1222",
+  "hackers-breach-microsoft-cloud-partner-1222",
+  "insurance-giant-sompo-warns-of-1222",
+  "bridgeway-inc-data-breach-listed-1222",
+  "blame-for-ai-agent-misbehavior-1223",
+  "hackers-behind-ivanti-breach-signed-1223",
+  "defending-against-agentic-attacks-without-1223",
+  "man-pleads-guilty-to-laundering-1223",
+  "duke-university-and-cmu-restrict-1223",
+  "voya-financial-discloses-data-breach-1223",
+  "cisa-calls-for-urgent-patching-1223",
+  "scylla-attacker-got-back-in-1223",
+  "hackers-deploy-darksword-on-news-1223",
+  "redis-confirms-stolen-credentials-were-1223",
+  "game-marketplace-itch-io-discloses-1223",
+  "hackers-test-bank-accounts-after-1223"
+ ],
+ "updated": [
+  "apple-patches-iphone-zero-day-1221",
+  "alleged-shinyhunters-members-indicted-as-1221",
+  "yazio-data-breach-exposes-personal-1221",
+  "liberty-mutual-listed-by-the-1202",
+  "critical-pingidm-vulnerabilities-exploited-in-1207",
+  "ivanti-takes-cloud-itsm-offline-1221"
+ ],
+ "kevNew": [
+  "CVE-2026-138442",
+  "CVE-2026-145459"
+ ],
+ "entries": [
+  {
+   "id": "liberty-mutual-listed-by-the-1202",
+   "k": "inc",
+   "t": "Liberty Mutual listed by the Redwire ransomware group",
+   "sev": "med",
+   "iso": "2026-12-02",
+   "added": "2026-12-04",
+   "when": "2 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The Redwire group listed Liberty Mutual (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "2 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "7 Dec",
+     "New reporting: Liberty Mutual investigates data breach after hackers email customers"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Protective Life listed by the Redwire ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb3b6e0685d",
+    "raed2d28d20",
+    "rac006c1cf4",
+    "r439f83e443"
+   ],
+   "co": "Liberty Mutual",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "critical-pingidm-vulnerabilities-exploited-in-1207",
+   "k": "inc",
+   "t": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rade8d39d12",
+    "r5e146d23aa",
+    "r96c47fcb07",
+    "r8e0376cbfe"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "ivanti-takes-cloud-itsm-offline-1221",
+   "k": "inc",
+   "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "UK",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Ivanti Takes ITSM Service Offline After ARTEX Attack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdfc95b7439",
+    "r03beff685c",
+    "r12e6fc5eef"
+   ],
+   "sw": "Microsoft 365 / Entra ID",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "yazio-data-breach-exposes-personal-1221",
+   "k": "inc",
+   "t": "Yazio data breach exposes personal data of 26.5 million users",
+   "sev": "crit",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Hackers Accessed Data of 26.5 Million Yazio Users"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3b27e6fce4",
+    "rd64fa61346"
+   ],
+   "co": "Yazio",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "alleged-shinyhunters-members-indicted-as-1221",
+   "k": "inc",
+   "t": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "sev": "med",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by Krebs"
+    ],
+    [
+     "23 Dec",
+     "New reporting: US charges ShinyHunters members with operating BreachForums hacker forum"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc529b7d71e",
+    "rd036d4c567",
+    "r2707303025",
+    "r2deba116ac"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "apple-patches-iphone-zero-day-1221",
+   "k": "flaw",
+   "t": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "22 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "22 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "23 Dec",
+     "New reporting: Apple patches iPhone flaws, including one suspected in targeted attacks"
+    ]
+   ],
+   "fix": "Check the vendor advisory for the fixed version.",
+   "s": [
+    "rfaf1780da4",
+    "re490a367ae",
+    "r7947132cac",
+    "re4f9a260ab"
+   ],
+   "sw": "Apple iOS / macOS",
+   "cve": "CVE-2026-145459",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "servicenow-servicenow-ai-platform-1222",
+   "k": "flaw",
+   "t": "ServiceNow ServiceNow AI Platform: AI Platform Unsafe Reflection",
+   "sw": "ServiceNow ServiceNow AI Platform",
+   "cve": "CVE-2026-138442 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-22",
+   "when": "22 Dec",
+   "e": "flaw",
+   "added": "2026-12-23",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "22 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "25 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "hackers-abuse-pymilvus-release-pipeline-1222",
+   "k": "inc",
+   "t": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7633dadf49"
+   ],
+   "sw": "PyPI package"
+  },
+  {
+   "id": "card-skimmer-hides-stolen-data-1222",
+   "k": "inc",
+   "t": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdc3849c386"
+   ]
+  },
+  {
+   "id": "usps-confirms-cyberattack-after-the-1222",
+   "k": "inc",
+   "t": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "22 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcd20216b17",
+    "r4f9353611e"
+   ],
+   "co": "USPS"
+  },
+  {
+   "id": "vercel-removes-9-100-malicious-1222",
+   "k": "inc",
+   "t": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai",
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb40b894716"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "uk-labour-party-confirms-member-1222",
+   "k": "inc",
+   "t": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3e9c6ee4d1"
+   ]
+  },
+  {
+   "id": "hacker-breaches-w3c-via-critical-1222",
+   "k": "inc",
+   "t": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb0131a4859"
+   ]
+  },
+  {
+   "id": "guitar-center-says-4-3-1222",
+   "k": "inc",
+   "t": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8f586e4934"
+   ],
+   "co": "Guitar Center"
+  },
+  {
+   "id": "ai-agents-are-accelerating-cyberattacks-1222",
+   "k": "inc",
+   "t": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r01bd99f154"
+   ]
+  },
+  {
+   "id": "hackers-breach-microsoft-cloud-partner-1222",
+   "k": "inc",
+   "t": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r084bd07464"
+   ]
+  },
+  {
+   "id": "insurance-giant-sompo-warns-of-1222",
+   "k": "inc",
+   "t": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "sev": "crit",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Japan",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "23 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r51f151ad4a",
+    "r9b0c765aee"
+   ]
+  },
+  {
+   "id": "bridgeway-inc-data-breach-listed-1222",
+   "k": "inc",
+   "t": "Bridgeway, Inc. Data Breach listed by the HYFLOCK ransomware group",
+   "sev": "med",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The HYFLOCK group listed Bridgeway, Inc. Data Breach (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r789e948074"
+   ],
+   "co": "Bridgeway, Inc. Data Breach"
+  },
+  {
+   "id": "blame-for-ai-agent-misbehavior-1223",
+   "k": "inc",
+   "t": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9bbc0a38a1"
+   ]
+  },
+  {
+   "id": "hackers-behind-ivanti-breach-signed-1223",
+   "k": "inc",
+   "t": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd99de70972"
+   ]
+  },
+  {
+   "id": "defending-against-agentic-attacks-without-1223",
+   "k": "inc",
+   "t": "Defending against agentic attacks without replacing your security stack",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built around human-speed…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd40165a8dd"
+   ]
+  },
+  {
+   "id": "man-pleads-guilty-to-laundering-1223",
+   "k": "inc",
+   "t": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "sev": "crit",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Israel",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3645aa3740"
+   ]
+  },
+  {
+   "id": "duke-university-and-cmu-restrict-1223",
+   "k": "inc",
+   "t": "Duke University and CMU Restrict Online Access After AI Attacks",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r698f041751"
+   ]
+  },
+  {
+   "id": "voya-financial-discloses-data-breach-1223",
+   "k": "inc",
+   "t": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r00e330a8dc",
+    "r6a2f2ad436"
+   ]
+  },
+  {
+   "id": "cisa-calls-for-urgent-patching-1223",
+   "k": "inc",
+   "t": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "23 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r38749b4077",
+    "rd4b7e7c996",
+    "rb75fc4cc58"
+   ]
+  },
+  {
+   "id": "scylla-attacker-got-back-in-1223",
+   "k": "inc",
+   "t": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra6a7ee3ff3"
+   ],
+   "sw": "Jenkins"
+  },
+  {
+   "id": "hackers-deploy-darksword-on-news-1223",
+   "k": "inc",
+   "t": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r519f96845a"
+   ]
+  },
+  {
+   "id": "redis-confirms-stolen-credentials-were-1223",
+   "k": "inc",
+   "t": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf8548b41fb"
+   ]
+  },
+  {
+   "id": "game-marketplace-itch-io-discloses-1223",
+   "k": "inc",
+   "t": "Game marketplace itch.io discloses data breach affecting early users",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb818d4dd14"
+   ]
+  },
+  {
+   "id": "hackers-test-bank-accounts-after-1223",
+   "k": "inc",
+   "t": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-23",
+   "when": "23 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8601db45fc"
+   ]
+  }
+ ]
+}
