@@ -1,0 +1,1080 @@
+{
+ "meta": {
+  "edition": "2026-12-24",
+  "prev": "2026-12-23",
+  "compiled": "2026-12-24T09:36-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-25T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "quantum-catdv-1223",
+  "six-apart-movable-type-1223",
+  "attacker-uses-ai-to-hijack-1223",
+  "fidelity-becomes-latest-uk-investment-1223",
+  "new-wa-sync-malware-steals-1223",
+  "syncpress-campaign-kicks-off-wordpress-1223",
+  "digicert-barnes-noble-sites-compromised-1223",
+  "w3c-resets-all-account-passwords-1223",
+  "stanley-black-decker-4-571-1223",
+  "city-of-omaha-confirms-ransomware-1223",
+  "carnegie-mellon-duke-face-ai-1223",
+  "pelayo-seguros-listed-by-the-1223",
+  "australian-agencies-pause-online-services-1223",
+  "ez-pay-buildings-listed-by-1223",
+  "casio-says-yotpo-breach-exposed-1223",
+  "moneygram-agrees-to-5-million-1223",
+  "cnc-catastrophe-national-claims-listed-1223",
+  "com-linked-murder-plot-not-1224",
+  "papercut-ng-mf-servers-targeted-1224",
+  "as-ai-finds-more-flaws-1224",
+  "hackers-plant-card-skimming-loaders-1224"
+ ],
+ "updated": [
+  "unsealed-indictment-names-2-more-1221",
+  "acquia-data-breach-puts-customer-1204",
+  "infratrust-warns-of-exploited-supply-1125",
+  "attackers-exploit-critical-microsoft-exchange-1207",
+  "high-rise-financial-llc-listed-1129",
+  "publication-has-begun-1-5-1204",
+  "1password-breach-exposes-customer-data-1126",
+  "critical-pingidm-vulnerabilities-exploited-in-1207",
+  "new-balance-japan-discloses-cyber-1130"
+ ],
+ "kevNew": [
+  "CVE-2026-156442",
+  "CVE-2026-156441",
+  "CVE-2026-125615",
+  "CVE-2026-144980"
+ ],
+ "entries": [
+  {
+   "id": "infratrust-warns-of-exploited-supply-1125",
+   "k": "inc",
+   "t": "InfraTrust warns of exploited supply chain flaws in network appliances",
+   "sev": "med",
+   "iso": "2026-11-25",
+   "added": "2026-11-25",
+   "when": "25 Nov",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "25 Nov",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "24 Dec",
+     "New reporting: InfraTrust warns of exploited network device flaws, AI-powered attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5d8223f882",
+    "rdf3144809d"
+   ],
+   "co": "InfraTrust",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "1password-breach-exposes-customer-data-1126",
+   "k": "inc",
+   "t": "1Password Breach Exposes Customer Data, Internal Source Code",
+   "sev": "high",
+   "iso": "2026-11-26",
+   "added": "2026-11-26",
+   "when": "26 Nov",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "24 Dec",
+     "New reporting: ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r84ce059e91",
+    "r4586c4d4f4"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "high-rise-financial-llc-listed-1129",
+   "k": "inc",
+   "t": "High Rise Financial LLC listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-11-29",
+   "added": "2026-11-30",
+   "when": "29 Nov",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The qilin group listed High Rise Financial LLC (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Nov",
+     "Reported by ransomware.live"
+    ],
+    [
+     "3 Dec",
+     "New reporting: Brinet Financial listed by the N0n ransomware group"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Lendistry listed by the 2027 Dataleaks ransomware group"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Ardagh Financial listed by the N0n ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb33316c12f",
+    "r56f92ccde9",
+    "rd65eb43c2b",
+    "r1f80d9f529",
+    "r74b96a3661",
+    "r1551983b92",
+    "r07485df569"
+   ],
+   "co": "High Rise Financial LLC",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "new-balance-japan-discloses-cyber-1130",
+   "k": "inc",
+   "t": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+   "sev": "high",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Japan",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "RETAIL",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by Infosecurity"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Australia Post discloses data breach affecting 5 million customers"
+    ],
+    [
+     "24 Dec",
+     "New reporting: KFC Japan warns of data breach affecting up to 17.45 million customers"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3d03f6e1f1",
+    "r1163ce3ad3",
+    "ra1f031812a",
+    "r0bdc250cea"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "acquia-data-breach-puts-customer-1204",
+   "k": "inc",
+   "t": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "sev": "high",
+   "iso": "2026-12-04",
+   "added": "2026-12-04",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r82a2c6db01",
+    "r9b0c765aee"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "publication-has-begun-1-5-1204",
+   "k": "inc",
+   "t": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Publication Has Begun: 1.5 Million Files From a Large US Insurance Company (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Southern Oak Insurance listed by the everest ransomware group"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Pacific Coast Title Company listed by the everest ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r93cba4cb99",
+    "r1a19182518",
+    "rf808d85eab",
+    "rcd745235f4",
+    "rc6682d4990"
+   ],
+   "co": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company, Pantaenius Yacht Insurance",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "critical-pingidm-vulnerabilities-exploited-in-1207",
+   "k": "inc",
+   "t": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Three Movable Type Vulnerabilities Exploited in Attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rade8d39d12",
+    "r5e146d23aa",
+    "r96c47fcb07",
+    "r8e0376cbfe",
+    "rd701f336a6"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "attackers-exploit-critical-microsoft-exchange-1207",
+   "k": "inc",
+   "t": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "mail"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by Dark Reading"
+    ],
+    [
+     "8 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "9 Dec",
+     "New reporting: Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
+    ],
+    [
+     "11 Dec",
+     "New reporting: Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re625dc42ba",
+    "re6916d1668",
+    "ra1a2256693",
+    "rebb69547bd",
+    "r7829509fb2",
+    "r280c9be813",
+    "rd888781c5a"
+   ],
+   "sw": "Microsoft Exchange Server, Microsoft Outlook",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "unsealed-indictment-names-2-more-1221",
+   "k": "inc",
+   "t": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+   "sev": "high",
+   "iso": "2026-12-21",
+   "added": "2026-12-22",
+   "when": "21 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "21 Dec",
+     "Reported by CyberScoop"
+    ],
+    [
+     "22 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd8b6f2c954",
+    "rbc872b7ed5",
+    "r2deba116ac"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "quantum-catdv-1223",
+   "k": "flaw",
+   "t": "Quantum CatDV: Server Improper Neutralization of Special Elements used in an SQL Command",
+   "sw": "Quantum CatDV",
+   "cve": "CVE-2026-156442 · CVE-2026-156441 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-23",
+   "when": "23 Dec",
+   "e": "flaw",
+   "added": "2026-12-24",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "23 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "26 Dec",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "24 Dec",
+     "New reporting: Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "rc3b19866b4"
+   ],
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "six-apart-movable-type-1223",
+   "k": "flaw",
+   "t": "Six Apart Movable Type: Observable Discrepancy",
+   "sw": "Six Apart Movable Type",
+   "cve": "CVE-2026-144980 · CVE-2026-125615 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-23",
+   "when": "23 Dec",
+   "e": "flaw",
+   "added": "2026-12-24",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "23 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "26 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "attacker-uses-ai-to-hijack-1223",
+   "k": "inc",
+   "t": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Russia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf53af1ab99"
+   ],
+   "sw": "Windows"
+  },
+  {
+   "id": "fidelity-becomes-latest-uk-investment-1223",
+   "k": "inc",
+   "t": "Fidelity becomes latest UK investment platform to report data breach",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re893e1ee60"
+   ]
+  },
+  {
+   "id": "new-wa-sync-malware-steals-1223",
+   "k": "inc",
+   "t": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8c199f247f"
+   ]
+  },
+  {
+   "id": "syncpress-campaign-kicks-off-wordpress-1223",
+   "k": "inc",
+   "t": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re6213f2039"
+   ],
+   "sw": "WordPress"
+  },
+  {
+   "id": "digicert-barnes-noble-sites-compromised-1223",
+   "k": "inc",
+   "t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "finance",
+    "vendor"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "reddce57f8f"
+   ]
+  },
+  {
+   "id": "w3c-resets-all-account-passwords-1223",
+   "k": "inc",
+   "t": "W3C resets all account passwords after hackers breach its systems",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc14f20ea46"
+   ]
+  },
+  {
+   "id": "stanley-black-decker-4-571-1223",
+   "k": "inc",
+   "t": "Stanley Black & Decker: 4,571,203 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker , the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the company's global Zendesk support platform. The data contained 4.6M unique email… Data: Email addresses, Names, Phone numbers, Physical addresses, Support tickets, Warranty claims.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re6017a7d53"
+   ],
+   "co": "Stanley Black & Decker"
+  },
+  {
+   "id": "city-of-omaha-confirms-ransomware-1223",
+   "k": "inc",
+   "t": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0754c25319"
+   ]
+  },
+  {
+   "id": "carnegie-mellon-duke-face-ai-1223",
+   "k": "inc",
+   "t": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5e71ec4805"
+   ]
+  },
+  {
+   "id": "pelayo-seguros-listed-by-the-1223",
+   "k": "inc",
+   "t": "Pelayo Seguros listed by the TakeOver ransomware group",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The TakeOver group listed Pelayo Seguros (Financial Services, ES) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7784281940"
+   ],
+   "co": "Pelayo Seguros"
+  },
+  {
+   "id": "australian-agencies-pause-online-services-1223",
+   "k": "inc",
+   "t": "Australian agencies pause online services over holidays to thwart hackers",
+   "sev": "crit",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Australia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r32a3269859"
+   ]
+  },
+  {
+   "id": "ez-pay-buildings-listed-by-1223",
+   "k": "inc",
+   "t": "EZ Pay Buildings listed by the play ransomware group",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The play group listed EZ Pay Buildings (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r642f30f072"
+   ],
+   "co": "EZ Pay Buildings"
+  },
+  {
+   "id": "casio-says-yotpo-breach-exposed-1223",
+   "k": "inc",
+   "t": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r213f4ab6d7"
+   ],
+   "co": "Casio"
+  },
+  {
+   "id": "moneygram-agrees-to-5-million-1223",
+   "k": "inc",
+   "t": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "sev": "high",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbbafc4e6bd"
+   ]
+  },
+  {
+   "id": "cnc-catastrophe-national-claims-listed-1223",
+   "k": "inc",
+   "t": "CNC Catastrophe & National Claims listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-23",
+   "added": "2026-12-24",
+   "when": "23 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The everest group listed CNC Catastrophe & National Claims (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "23 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6c328d7ccd"
+   ],
+   "co": "CNC Catastrophe & National Claims"
+  },
+  {
+   "id": "com-linked-murder-plot-not-1224",
+   "k": "inc",
+   "t": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by Infosecurity"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r319aabcf2f"
+   ]
+  },
+  {
+   "id": "papercut-ng-mf-servers-targeted-1224",
+   "k": "inc",
+   "t": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra6c398fd22"
+   ]
+  },
+  {
+   "id": "as-ai-finds-more-flaws-1224",
+   "k": "inc",
+   "t": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "sev": "high",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbd6b6eeac8"
+   ]
+  },
+  {
+   "id": "hackers-plant-card-skimming-loaders-1224",
+   "k": "inc",
+   "t": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "sev": "high",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r36b882b9de"
+   ]
+  }
+ ]
+}
