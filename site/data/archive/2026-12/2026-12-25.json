@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "edition": "2026-12-25",
+  "prev": "2026-12-24",
+  "compiled": "2026-12-25T09:29-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-26T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: The read operation timed out"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "papercut-warns-of-active-exploitation-1224",
+  "ccijp-84-944-accounts-in-1224",
+  "exposed-servers-reveal-how-ai-1224",
+  "singapore-healthcare-data-breach-impacts-1224",
+  "google-uncovers-linux-backdoor-hidden-1225",
+  "leaked-adoptium-key-used-to-1225",
+  "lazarus-deploys-rewritten-blindingcan-with-1225",
+  "in-other-news-rsa-quantum-1225"
+ ],
+ "updated": [],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "papercut-warns-of-active-exploitation-1224",
+   "k": "inc",
+   "t": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-25",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc56c5ab286"
+   ]
+  },
+  {
+   "id": "ccijp-84-944-accounts-in-1224",
+   "k": "inc",
+   "t": "CCIJP: 84,944 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-24",
+   "added": "2026-12-25",
+   "when": "24 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum . Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed that a compromised account had been used to access other users' data . The breach exposed over 156k records of current, former and retired… Data: Dates of birth, Email addresses, Genders, Names, Nationalities, Phone numbers.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6885bf8c5a"
+   ],
+   "co": "CCIJP"
+  },
+  {
+   "id": "exposed-servers-reveal-how-ai-1224",
+   "k": "inc",
+   "t": "Exposed servers reveal how AI agents are going after the US government",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-25",
+   "when": "24 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r47d94a49f1"
+   ]
+  },
+  {
+   "id": "singapore-healthcare-data-breach-impacts-1224",
+   "k": "inc",
+   "t": "Singapore healthcare data breach impacts 1.1 million people",
+   "sev": "high",
+   "iso": "2026-12-24",
+   "added": "2026-12-25",
+   "when": "24 Dec",
+   "where": "Singapore",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rffab61f442"
+   ]
+  },
+  {
+   "id": "google-uncovers-linux-backdoor-hidden-1225",
+   "k": "inc",
+   "t": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "sev": "med",
+   "iso": "2026-12-25",
+   "added": "2026-12-25",
+   "when": "25 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red64ef5091"
+   ]
+  },
+  {
+   "id": "leaked-adoptium-key-used-to-1225",
+   "k": "inc",
+   "t": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "sev": "high",
+   "iso": "2026-12-25",
+   "added": "2026-12-25",
+   "when": "25 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r352d4106f9"
+   ]
+  },
+  {
+   "id": "lazarus-deploys-rewritten-blindingcan-with-1225",
+   "k": "inc",
+   "t": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "sev": "med",
+   "iso": "2026-12-25",
+   "added": "2026-12-25",
+   "when": "25 Dec",
+   "where": "Japan",
+   "e": "cred",
+   "tags": [
+    "ransom",
+    "state"
+   ],
+   "sec": "X",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rae09608f5f"
+   ],
+   "sw": "Google Chrome"
+  },
+  {
+   "id": "in-other-news-rsa-quantum-1225",
+   "k": "inc",
+   "t": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "sev": "med",
+   "iso": "2026-12-25",
+   "added": "2026-12-25",
+   "when": "25 Dec",
+   "where": "Poland",
+   "e": "flaw",
+   "tags": [
+    "state"
+   ],
+   "sec": "IND",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd40cf565d7"
+   ],
+   "sw": "Windows, Android"
+  }
+ ]
+}
