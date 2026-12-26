@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "edition": "2026-12-26",
+  "prev": "2026-12-25",
+  "compiled": "2026-12-26T08:56-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-27T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "hackers-exploit-coinbase-deposit-processing-1225",
+  "attacker-abuses-university-s-firewall-1225",
+  "nexi-breach-exposes-card-data-1226"
+ ],
+ "updated": [
+  "banco-de-san-juan-listed-1204",
+  "google-uncovers-linux-backdoor-hidden-1225",
+  "publication-has-begun-1-5-1204",
+  "card-skimmer-hides-stolen-data-1222"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "publication-has-begun-1-5-1204",
+   "k": "inc",
+   "t": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Publication Has Begun: 1.5 Million Files From a Large US Insurance Company (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Southern Oak Insurance listed by the everest ransomware group"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Pacific Coast Title Company listed by the everest ransomware group"
+    ],
+    [
+     "26 Dec",
+     "New reporting: Hamilton Insurance Group listed by the everest ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r93cba4cb99",
+    "r1a19182518",
+    "rf808d85eab",
+    "rcd745235f4",
+    "rc6682d4990",
+    "rfad3c0500d"
+   ],
+   "co": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company, Pantaenius Yacht Insurance",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "banco-de-san-juan-listed-1204",
+   "k": "inc",
+   "t": "Banco de San Juan listed by the thegentlemen ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The thegentlemen group listed Banco de San Juan (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Ibercaja Banco S.A listed by the medusalocker ransomware group"
+    ],
+    [
+     "26 Dec",
+     "New reporting: DA Services listed by the thegentlemen ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9395d890f9",
+    "r8f34e639ea",
+    "rd6966decf3"
+   ],
+   "co": "Banco de San Juan",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "card-skimmer-hides-stolen-data-1222",
+   "k": "inc",
+   "t": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+   "sev": "high",
+   "iso": "2026-12-22",
+   "added": "2026-12-23",
+   "when": "22 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "22 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "26 Dec",
+     "New reporting: WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdc3849c386",
+    "r90da9cebf1"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "google-uncovers-linux-backdoor-hidden-1225",
+   "k": "inc",
+   "t": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "sev": "med",
+   "iso": "2026-12-25",
+   "added": "2026-12-25",
+   "when": "25 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "26 Dec",
+     "New reporting: Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "red64ef5091",
+    "r4a3ad37d1c"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "hackers-exploit-coinbase-deposit-processing-1225",
+   "k": "inc",
+   "t": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "sev": "high",
+   "iso": "2026-12-25",
+   "added": "2026-12-26",
+   "when": "25 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r89c144aa73"
+   ]
+  },
+  {
+   "id": "attacker-abuses-university-s-firewall-1225",
+   "k": "inc",
+   "t": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "sev": "med",
+   "iso": "2026-12-25",
+   "added": "2026-12-26",
+   "when": "25 Dec",
+   "where": "Indonesia",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "25 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re24ba72ff7"
+   ],
+   "sw": "WordPress"
+  },
+  {
+   "id": "nexi-breach-exposes-card-data-1226",
+   "k": "inc",
+   "t": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "sev": "high",
+   "iso": "2026-12-26",
+   "added": "2026-12-26",
+   "when": "26 Dec",
+   "where": "Italy",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb9394972bc"
+   ]
+  }
+ ]
+}
