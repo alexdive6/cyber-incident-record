@@ -1,0 +1,210 @@
+{
+ "meta": {
+  "edition": "2026-12-27",
+  "prev": "2026-12-26",
+  "compiled": "2026-12-27T09:11-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-28T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "kali-linux-2026-4-released-1226",
+  "coinbase-confirms-christmas-day-exploit-1226",
+  "orix-asia-capital-limited-listed-1226"
+ ],
+ "updated": [
+  "doordash-discloses-data-breach-caused-1203",
+  "negofin-saeca-listed-by-the-1203"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "negofin-saeca-listed-by-the-1203",
+   "k": "inc",
+   "t": "Negofin SAECA listed by the qilin ransomware group",
+   "sev": "med",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The qilin group listed Negofin SAECA (Financial Services, AR) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Paycheck Advance listed by the qilin ransomware group"
+    ],
+    [
+     "27 Dec",
+     "New reporting: The Standard Club listed by the qilin ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1dbb0bb674",
+    "r25972d0268",
+    "r4a7e7ddc02"
+   ],
+   "co": "Negofin SAECA",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "doordash-discloses-data-breach-caused-1203",
+   "k": "inc",
+   "t": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "27 Dec",
+     "New reporting: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc7c62d4ce6",
+    "rada30f1d43"
+   ],
+   "co": "DoorDash",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "kali-linux-2026-4-released-1226",
+   "k": "inc",
+   "t": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "sev": "med",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4d4eb3922"
+   ]
+  },
+  {
+   "id": "coinbase-confirms-christmas-day-exploit-1226",
+   "k": "inc",
+   "t": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "sev": "high",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r17a9de14ad"
+   ],
+   "co": "Coinbase"
+  },
+  {
+   "id": "orix-asia-capital-limited-listed-1226",
+   "k": "inc",
+   "t": "ORIX Asia Capital Limited listed by the Team13 ransomware group",
+   "sev": "med",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "claim",
+   "sum": "The Team13 group listed ORIX Asia Capital Limited (Financial Services, HK) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r760d39a155"
+   ],
+   "co": "ORIX Asia Capital Limited"
+  }
+ ]
+}
