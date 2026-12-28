@@ -1,0 +1,645 @@
+{
+ "meta": {
+  "edition": "2026-12-28",
+  "prev": "2026-12-27",
+  "compiled": "2026-12-28T12:28-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-29T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222",
+   "mitel-micollab-1218",
+   "mitel-micollab-and-mivoice-1218"
+  ],
+  "health": {
+   "ok": 29,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "rogers-warns-of-data-breach-1227",
+  "vodafone-data-breach-exposes-banking-1227",
+  "intruder-breached-mistral-ai-s-1227",
+  "canadian-telecom-giant-rogers-discloses-1228",
+  "dutch-court-bans-sales-of-1228",
+  "blackboard-breach-triggers-global-learning-1228",
+  "uk-telecommunications-company-vodafone-says-1228",
+  "mistral-ai-discloses-security-breach-1228",
+  "academic-publishing-giant-springer-nature-1228",
+  "mouvement-r-formateur-57-678-1228",
+  "cyberattack-on-krakow-disrupts-parking-1228",
+  "leaked-cx-327-296-accounts-1228",
+  "french-law-firm-whose-clients-1228",
+  "hackers-backdoor-9-adalflow-releases-1228",
+  "react2shell-attacker-steals-litellm-master-1228"
+ ],
+ "updated": [
+  "orix-asia-capital-limited-listed-1226",
+  "publication-has-begun-1-5-1204",
+  "papercut-ng-mf-servers-targeted-1224",
+  "coinbase-confirms-christmas-day-exploit-1226"
+ ],
+ "kevNew": [],
+ "entries": [
+  {
+   "id": "publication-has-begun-1-5-1204",
+   "k": "inc",
+   "t": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Publication Has Begun: 1.5 Million Files From a Large US Insurance Company (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Southern Oak Insurance listed by the everest ransomware group"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Pacific Coast Title Company listed by the everest ransomware group"
+    ],
+    [
+     "26 Dec",
+     "New reporting: Hamilton Insurance Group listed by the everest ransomware group"
+    ],
+    [
+     "28 Dec",
+     "New reporting: Spectrum Insurance Group listed by the Wasp ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r93cba4cb99",
+    "r1a19182518",
+    "rf808d85eab",
+    "rcd745235f4",
+    "rc6682d4990",
+    "rfad3c0500d",
+    "r1774a39b0f"
+   ],
+   "co": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company, Pantaenius Yacht Insurance",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "papercut-ng-mf-servers-targeted-1224",
+   "k": "inc",
+   "t": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "28 Dec",
+     "New reporting: PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra6c398fd22",
+    "re8b4068bee"
+   ],
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "coinbase-confirms-christmas-day-exploit-1226",
+   "k": "inc",
+   "t": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "sev": "high",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "28 Dec",
+     "New reporting: Coinbase confirms security incident after $84 million stolen on Christmas Day"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r17a9de14ad",
+    "rd9a283849d"
+   ],
+   "co": "Coinbase",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "orix-asia-capital-limited-listed-1226",
+   "k": "inc",
+   "t": "ORIX Asia Capital Limited listed by the Team13 ransomware group",
+   "sev": "med",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "APAC",
+   "conf": "claim",
+   "sum": "The Team13 group listed ORIX Asia Capital Limited (Financial Services, HK) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "28 Dec",
+     "New reporting: Ventura Securities Limited listed by the Ammit ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r760d39a155",
+    "r97c015523d"
+   ],
+   "co": "ORIX Asia Capital Limited",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "rogers-warns-of-data-breach-1227",
+   "k": "inc",
+   "t": "Rogers warns of data breach impacting internet and TV customers",
+   "sev": "high",
+   "iso": "2026-12-27",
+   "added": "2026-12-28",
+   "when": "27 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TEL",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5b681e89c9"
+   ],
+   "co": "Rogers"
+  },
+  {
+   "id": "vodafone-data-breach-exposes-banking-1227",
+   "k": "inc",
+   "t": "Vodafone data breach exposes banking details of some UK customers",
+   "sev": "high",
+   "iso": "2026-12-27",
+   "added": "2026-12-28",
+   "when": "27 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "27 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7159ae83f9"
+   ],
+   "co": "Vodafone"
+  },
+  {
+   "id": "intruder-breached-mistral-ai-s-1227",
+   "k": "inc",
+   "t": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "sev": "high",
+   "iso": "2026-12-27",
+   "added": "2026-12-28",
+   "when": "27 Dec",
+   "where": "France",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "27 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb8ecf05da1"
+   ]
+  },
+  {
+   "id": "canadian-telecom-giant-rogers-discloses-1228",
+   "k": "inc",
+   "t": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Canada",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TEL",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r92107bb764"
+   ]
+  },
+  {
+   "id": "dutch-court-bans-sales-of-1228",
+   "k": "inc",
+   "t": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Netherlands",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r61e4b3dd6f"
+   ]
+  },
+  {
+   "id": "blackboard-breach-triggers-global-learning-1228",
+   "k": "inc",
+   "t": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "sev": "crit",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc15e472621"
+   ]
+  },
+  {
+   "id": "uk-telecommunications-company-vodafone-says-1228",
+   "k": "inc",
+   "t": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "UK",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TEL",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd95980e376"
+   ]
+  },
+  {
+   "id": "mistral-ai-discloses-security-breach-1228",
+   "k": "inc",
+   "t": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "28 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1ebbb40dc6",
+    "r9f18919265"
+   ]
+  },
+  {
+   "id": "academic-publishing-giant-springer-nature-1228",
+   "k": "inc",
+   "t": "Academic publishing giant Springer Nature hit by cyberattack",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc16969f7c5"
+   ]
+  },
+  {
+   "id": "mouvement-r-formateur-57-678-1228",
+   "k": "inc",
+   "t": "Mouvement Réformateur: 57,678 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach . A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current and former party members, elected officials, supporters, event attendees and online shop customers and exposed 58k unique email addresses… Data: Bank account numbers, Dates of birth, Email addresses, Names, Phone numbers, Physical addresses.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbd3dada8b6"
+   ],
+   "co": "Mouvement Réformateur"
+  },
+  {
+   "id": "cyberattack-on-krakow-disrupts-parking-1228",
+   "k": "inc",
+   "t": "Cyberattack on Krakow disrupts parking payments, municipal services",
+   "sev": "crit",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Poland",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1b31355d54"
+   ]
+  },
+  {
+   "id": "leaked-cx-327-296-accounts-1228",
+   "k": "inc",
+   "t": "Leaked.cx: 327,296 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private messages between members. In a statement announcing the permanent closure of… Data: Email addresses, Geographic locations, IP addresses, Passwords, Private messages, Usernames.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdcf013419f"
+   ],
+   "co": "Leaked.cx"
+  },
+  {
+   "id": "french-law-firm-whose-clients-1228",
+   "k": "inc",
+   "t": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r777d214dbe"
+   ]
+  },
+  {
+   "id": "hackers-backdoor-9-adalflow-releases-1228",
+   "k": "inc",
+   "t": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9b7b9b9f1b"
+   ],
+   "sw": "PyPI package"
+  },
+  {
+   "id": "react2shell-attacker-steals-litellm-master-1228",
+   "k": "inc",
+   "t": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9a1e48027e"
+   ]
+  }
+ ]
+}
