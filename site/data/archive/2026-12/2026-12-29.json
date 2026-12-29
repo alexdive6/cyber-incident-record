@@ -1,0 +1,1213 @@
+{
+ "meta": {
+  "edition": "2026-12-29",
+  "prev": "2026-12-28",
+  "compiled": "2026-12-29T10:35-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-30T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "sonicwall-sma1000-appliances-1228",
+   "six-apart-movable-type-1228",
+   "quantum-catdv-1223",
+   "six-apart-movable-type-1223",
+   "servicenow-servicenow-ai-platform-1222"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "rocket-software-rocket-terminal-emulator-1228",
+  "sonicwall-sma1000-appliances-1228",
+  "six-apart-movable-type-1228",
+  "cyberattack-disrupts-access-to-hundreds-1228",
+  "university-of-arizona-delays-classes-1228",
+  "halopsa-urges-self-hosted-users-1228",
+  "japan-suspends-some-online-services-1228",
+  "kkr-listed-by-the-paradox-1228",
+  "mailcow-warns-of-attacks-targeting-1228",
+  "hackers-breached-ansible-galaxy-and-1228",
+  "lantern-vpn-breach-exposed-android-1228",
+  "halo-confirms-hackers-are-exploiting-1228",
+  "most-public-safety-workers-worry-1229",
+  "citrix-discloses-breach-urges-customers-1229",
+  "industrial-automation-giant-phoenix-contact-1229",
+  "papercut-rolls-out-patches-for-1229",
+  "cisa-confirms-sonicwall-auth-bypass-1229",
+  "halopsa-zero-day-halo2shell-exploited-1229",
+  "citrix-cloud-service-hacked-via-1229",
+  "cisa-warns-of-active-attacks-1229",
+  "a-defensive-framework-to-mitigate-1229",
+  "red-hat-takes-ansible-galaxy-1229",
+  "laravel-livewire-patches-critical-flaw-1229",
+  "yale-new-haven-health-to-1229",
+  "3-ai-adoption-risks-that-1229"
+ ],
+ "updated": [
+  "recap-exchange-0-day-iphone-1207",
+  "creekmurwealth-com-listed-by-the-1208",
+  "blackboard-breach-triggers-global-learning-1228",
+  "soluna-holdings-inc-slnh-slnhp-1216",
+  "publication-has-begun-1-5-1204",
+  "cloud-infra-provider-latitude-shuts-1208",
+  "barclays-plc-listed-by-the-1209",
+  "hackers-exploit-cvss-10-0-1216",
+  "bolttech-listed-by-the-syntax-1220",
+  "google-unveils-gemini-titanium-ai-1217"
+ ],
+ "kevNew": [
+  "CVE-2026-152654",
+  "CVE-2026-139968",
+  "CVE-2026-155261"
+ ],
+ "entries": [
+  {
+   "id": "publication-has-begun-1-5-1204",
+   "k": "inc",
+   "t": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company listed by the everest ransomware group",
+   "sev": "med",
+   "iso": "2026-12-04",
+   "added": "2026-12-05",
+   "when": "4 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The everest group listed Publication Has Begun: 1.5 Million Files From a Large US Insurance Company (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "4 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Southern Oak Insurance listed by the everest ransomware group"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Pacific Coast Title Company listed by the everest ransomware group"
+    ],
+    [
+     "26 Dec",
+     "New reporting: Hamilton Insurance Group listed by the everest ransomware group"
+    ],
+    [
+     "28 Dec",
+     "New reporting: Spectrum Insurance Group listed by the Wasp ransomware group"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Standard Insurance listed by the Wasp ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r93cba4cb99",
+    "r1a19182518",
+    "rf808d85eab",
+    "rcd745235f4",
+    "rc6682d4990",
+    "rfad3c0500d",
+    "r1774a39b0f",
+    "r5c2fe65e57"
+   ],
+   "co": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company, Pantaenius Yacht Insurance",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "recap-exchange-0-day-iphone-1207",
+   "k": "inc",
+   "t": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TEL",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "14 Dec",
+     "New reporting: ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
+    ],
+    [
+     "29 Dec",
+     "New reporting: ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2859342fb0",
+    "r3992292084",
+    "r7eaa7eb58a"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "cloud-infra-provider-latitude-shuts-1208",
+   "k": "inc",
+   "t": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-08",
+   "when": "8 Dec",
+   "where": "Australia",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "APAC",
+   "conf": "reported",
+   "sum": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4097a3143",
+    "r94b0dd7a8d"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "creekmurwealth-com-listed-by-the-1208",
+   "k": "inc",
+   "t": "creekmurwealth.com listed by the BrainCipher ransomware group",
+   "sev": "med",
+   "iso": "2026-12-08",
+   "added": "2026-12-09",
+   "when": "8 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The BrainCipher group listed builderscapital.com (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "8 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "8 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "29 Dec",
+     "New reporting: stoneridgeinsurance.ca listed by the BrainCipher ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r809b3cd43f",
+    "r2ddfc5d91b",
+    "r87dd480442"
+   ],
+   "co": "creekmurwealth.com, builderscapital.com",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "barclays-plc-listed-by-the-1209",
+   "k": "inc",
+   "t": "Barclays PLC listed by the N0n ransomware group",
+   "sev": "med",
+   "iso": "2026-12-09",
+   "added": "2026-12-09",
+   "when": "9 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The N0n group listed Barclays PLC (Financial Services, GB) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "9 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "10 Dec",
+     "New reporting: HSBC Holdings plc listed by the N0n ransomware group"
+    ],
+    [
+     "18 Dec",
+     "New reporting: N0n Group Makes Up Quarter of Ransomware Attacks in November"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Company #419 listed by the N0n ransomware group"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Company #429 listed by the N0n ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r45ef8781de",
+    "r56337b6a50",
+    "rc89dadd631",
+    "r878ef2d8fa",
+    "raadd21c10d",
+    "r0ac970e586",
+    "rd06affa55c"
+   ],
+   "co": "Barclays PLC",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "hackers-exploit-cvss-10-0-1216",
+   "k": "inc",
+   "t": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "sev": "med",
+   "iso": "2026-12-16",
+   "added": "2026-12-16",
+   "when": "16 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super…",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "16 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "16 Dec",
+     "Reported by Help Net Security"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Hackers now exploit max-severity SAP NetWeaver flaw in attacks"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r33b1db4364",
+    "rdfdd22e584",
+    "r680302cefb",
+    "r4c83a0ad4a",
+    "r10b019e789"
+   ],
+   "sw": "SAP NetWeaver",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "google-unveils-gemini-titanium-ai-1217",
+   "k": "inc",
+   "t": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Google confirms hackers stole Gemini 4 AI model code in breach"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9f5a42575f",
+    "r3cefd144de"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "soluna-holdings-inc-slnh-slnhp-1216",
+   "k": "inc",
+   "t": "Soluna Holdings, Inc  (SLNH, SLNHP) reports a material cybersecurity incident to the SEC",
+   "sev": "high",
+   "iso": "2026-12-16",
+   "added": "2026-12-20",
+   "when": "16 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "Soluna Holdings, Inc  (SLNH, SLNHP) filed a Form 8-K under Item 1.05, the item US-listed companies use for a cybersecurity incident they judge material.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "16 Dec",
+     "Reported by SEC"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN) reports a material cybersecurity incident to the SEC"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r3617657762",
+    "r3ecdc3515a"
+   ],
+   "co": "Soluna Holdings, Inc  (SLNH, SLNHP)",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "bolttech-listed-by-the-syntax-1220",
+   "k": "inc",
+   "t": "Bolttech listed by the Syntax ransomware group",
+   "sev": "med",
+   "iso": "2026-12-20",
+   "added": "2026-12-20",
+   "when": "20 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The Syntax group listed Bolttech (Financial Services, SG) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "20 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "29 Dec",
+     "New reporting: QuickFee listed by the Syntax ransomware group"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r184c9f0238",
+    "re774bdc331"
+   ],
+   "co": "Bolttech",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "blackboard-breach-triggers-global-learning-1228",
+   "k": "inc",
+   "t": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "sev": "crit",
+   "iso": "2026-12-28",
+   "added": "2026-12-28",
+   "when": "28 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Blackboard confirms security breach behind global LMS outage"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc15e472621",
+    "r4d67993bdc"
+   ],
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "rocket-software-rocket-terminal-emulator-1228",
+   "k": "flaw",
+   "t": "Rocket Software Rocket Terminal Emulator: Missing Authentication for Critical Function",
+   "sw": "Rocket Software Rocket Terminal Emulator",
+   "cve": "CVE-2026-155261 · CVSS 6.9",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "when": "28 Dec",
+   "e": "flaw",
+   "added": "2026-12-29",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "28 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "31 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "sonicwall-sma1000-appliances-1228",
+   "k": "flaw",
+   "t": "SonicWall SMA1000 Appliances: Authentication Bypass Using an Alternate Path or Channel",
+   "sw": "SonicWall SMA1000 Appliances",
+   "cve": "CVE-2026-152654 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-28",
+   "when": "28 Dec",
+   "e": "flaw",
+   "added": "2026-12-29",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "28 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "31 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "six-apart-movable-type-1228",
+   "k": "flaw",
+   "t": "Six Apart Movable Type: Code Injection",
+   "sw": "Six Apart Movable Type",
+   "cve": "CVE-2026-139968 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-28",
+   "when": "28 Dec",
+   "e": "flaw",
+   "added": "2026-12-29",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "28 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "31 Dec",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "cyberattack-disrupts-access-to-hundreds-1228",
+   "k": "inc",
+   "t": "Cyberattack disrupts access to hundreds of scientific journals",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1565bc6018"
+   ]
+  },
+  {
+   "id": "university-of-arizona-delays-classes-1228",
+   "k": "inc",
+   "t": "University of Arizona delays classes after cyberattack",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8fc898b2f5"
+   ]
+  },
+  {
+   "id": "halopsa-urges-self-hosted-users-1228",
+   "k": "inc",
+   "t": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r769f87ec4a"
+   ]
+  },
+  {
+   "id": "japan-suspends-some-online-services-1228",
+   "k": "inc",
+   "t": "Japan suspends some online services after My Number Portal breach",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Japan",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "APAC",
+   "conf": "confirmed",
+   "sum": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd98d15f21a"
+   ]
+  },
+  {
+   "id": "kkr-listed-by-the-paradox-1228",
+   "k": "inc",
+   "t": "KKR listed by the Paradox ransomware group",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The Paradox group listed KKR (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r18562bff0c"
+   ],
+   "co": "KKR"
+  },
+  {
+   "id": "mailcow-warns-of-attacks-targeting-1228",
+   "k": "inc",
+   "t": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r02f577df06"
+   ]
+  },
+  {
+   "id": "hackers-breached-ansible-galaxy-and-1228",
+   "k": "inc",
+   "t": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rb6e5344697"
+   ]
+  },
+  {
+   "id": "lantern-vpn-breach-exposed-android-1228",
+   "k": "inc",
+   "t": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "sev": "high",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc9f91b395d"
+   ],
+   "sw": "Android"
+  },
+  {
+   "id": "halo-confirms-hackers-are-exploiting-1228",
+   "k": "inc",
+   "t": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "sev": "med",
+   "iso": "2026-12-28",
+   "added": "2026-12-29",
+   "when": "28 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "28 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re81137fbc7"
+   ]
+  },
+  {
+   "id": "most-public-safety-workers-worry-1229",
+   "k": "inc",
+   "t": "Most public safety workers worry about colleagues snooping in sensitive records",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to reach them. An…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r0ce45377c2"
+   ]
+  },
+  {
+   "id": "citrix-discloses-breach-urges-customers-1229",
+   "k": "inc",
+   "t": "Citrix discloses breach, urges customers to rotate credentials",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "29 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r524da6f3b0",
+    "r61da39fb5c"
+   ],
+   "co": "Citrix"
+  },
+  {
+   "id": "industrial-automation-giant-phoenix-contact-1229",
+   "k": "inc",
+   "t": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Germany",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4d9908f3ea"
+   ]
+  },
+  {
+   "id": "papercut-rolls-out-patches-for-1229",
+   "k": "inc",
+   "t": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r365b839985"
+   ]
+  },
+  {
+   "id": "cisa-confirms-sonicwall-auth-bypass-1229",
+   "k": "inc",
+   "t": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "US",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "confirmed",
+   "sum": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1f8a48d3ab"
+   ],
+   "sw": "SonicWall"
+  },
+  {
+   "id": "halopsa-zero-day-halo2shell-exploited-1229",
+   "k": "inc",
+   "t": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r935949db59"
+   ]
+  },
+  {
+   "id": "citrix-cloud-service-hacked-via-1229",
+   "k": "inc",
+   "t": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r151ac202b4"
+   ]
+  },
+  {
+   "id": "cisa-warns-of-active-attacks-1229",
+   "k": "inc",
+   "t": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5c20871dab"
+   ],
+   "sw": "SonicWall"
+  },
+  {
+   "id": "a-defensive-framework-to-mitigate-1229",
+   "k": "inc",
+   "t": "A Defensive Framework to Mitigate Agentic Attacks",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4370c70861"
+   ]
+  },
+  {
+   "id": "red-hat-takes-ansible-galaxy-1229",
+   "k": "inc",
+   "t": "Red Hat takes Ansible Galaxy offline following security breach",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd7c09a6145",
+    "r77c034d768"
+   ]
+  },
+  {
+   "id": "laravel-livewire-patches-critical-flaw-1229",
+   "k": "inc",
+   "t": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "reae6832c99"
+   ],
+   "sw": "PHP"
+  },
+  {
+   "id": "yale-new-haven-health-to-1229",
+   "k": "inc",
+   "t": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "HEALTH",
+   "reg": "AMER",
+   "conf": "reported",
+   "sum": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2c91eb7e3b"
+   ]
+  },
+  {
+   "id": "3-ai-adoption-risks-that-1229",
+   "k": "inc",
+   "t": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by Dark Reading"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rbe34ea6aa5"
+   ]
+  }
+ ]
+}
