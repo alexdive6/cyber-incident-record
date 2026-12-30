@@ -1,0 +1,931 @@
+{
+ "meta": {
+  "edition": "2026-12-30",
+  "prev": "2026-12-29",
+  "compiled": "2026-12-30T09:51-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2026-12-31T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "validator-nu-validator-1229",
+   "glpi-project-teclib-glpi-1229",
+   "sonicwall-sma1000-appliances-1228",
+   "six-apart-movable-type-1228",
+   "quantum-catdv-1223"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "linux-1230",
+  "pluginsglpi-genericobject-1229",
+  "validator-nu-validator-1229",
+  "carel-boss-supervisors-1229",
+  "glpi-project-teclib-glpi-1229",
+  "electronic-processing-services-llc-listed-1229",
+  "wyoming-declares-state-of-emergency-1229",
+  "two-vienna-students-hacked-a-1229",
+  "hackers-made-off-with-google-1229",
+  "apache-software-foundation-breached-via-1229",
+  "security-teams-rate-human-threat-1230",
+  "phishers-favor-free-services-provided-1230",
+  "thousands-of-iphones-infected-with-1230",
+  "oscar-health-data-breaches-impact-1230",
+  "rj-015-redacted-listed-by-1230",
+  "new-macos-rpg-stealer-poses-1230",
+  "26-year-old-linux-glibc-1230",
+  "ai-agents-breached-dozens-of-1230",
+  "slovakia-confirms-cyberattack-on-government-1230",
+  "vail-resorts-8-945-406-1230"
+ ],
+ "updated": [
+  "citrix-cloud-service-hacked-via-1229",
+  "google-unveils-gemini-titanium-ai-1217",
+  "4http2shell-cacti-vulnerability-exploited-in-1130",
+  "papercut-ng-mf-servers-targeted-1224",
+  "avant-data-breach-impacts-close-1211",
+  "coinbase-confirms-christmas-day-exploit-1226"
+ ],
+ "kevNew": [
+  "CVE-2026-161211",
+  "CVE-2026-52728",
+  "CVE-2020-15175",
+  "CVE-2026-149358",
+  "CVE-2026-145930"
+ ],
+ "entries": [
+  {
+   "id": "4http2shell-cacti-vulnerability-exploited-in-1130",
+   "k": "inc",
+   "t": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-11-30",
+   "added": "2026-11-30",
+   "when": "30 Nov",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Nov",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Dec",
+     "New reporting: ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks"
+    ],
+    [
+     "15 Dec",
+     "New reporting: Vulnerability Exploited in Chrome Among 347 Fixed by Apple"
+    ],
+    [
+     "18 Dec",
+     "New reporting: Critical Ping Identity Vulnerability Exploited in Attacks"
+    ],
+    [
+     "30 Dec",
+     "New reporting: Hackers exploit critical RCE flaw in ByteDance AI agent"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rfe5e955290",
+    "r8704d10219",
+    "rfa5dc94dd9",
+    "r52eb28b41e",
+    "r26f6f61eea",
+    "r1974534ce2"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "avant-data-breach-impacts-close-1211",
+   "k": "inc",
+   "t": "Avant Data Breach Impacts Close to 11 Million People",
+   "sev": "crit",
+   "iso": "2026-12-11",
+   "added": "2026-12-11",
+   "when": "11 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "11 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "17 Dec",
+     "New reporting: Abbott Data Breach Reportedly Impacts 14.5 Million People"
+    ],
+    [
+     "21 Dec",
+     "New reporting: Quest Diagnostics Data Breach Impacts 2.45 Million People"
+    ],
+    [
+     "30 Dec",
+     "New reporting: ezTaxReturn Data Breach Impacts 2.6 Million People"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4939b72162",
+    "r8d05e35d6b",
+    "raeb5948dee",
+    "rfacaf60185",
+    "r984e0f749f"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "google-unveils-gemini-titanium-ai-1217",
+   "k": "inc",
+   "t": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "sev": "med",
+   "iso": "2026-12-17",
+   "added": "2026-12-17",
+   "when": "17 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "17 Dec",
+     "Reported by Infosecurity"
+    ],
+    [
+     "29 Dec",
+     "New reporting: Google confirms hackers stole Gemini 4 AI model code in breach"
+    ],
+    [
+     "30 Dec",
+     "New reporting: Google confirms hackers stole Gemini 4 AI model code in breach"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9f5a42575f",
+    "r3cefd144de",
+    "r248e80a20b",
+    "rb5a4fe0dc4"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "papercut-ng-mf-servers-targeted-1224",
+   "k": "inc",
+   "t": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "sev": "med",
+   "iso": "2026-12-24",
+   "added": "2026-12-24",
+   "when": "24 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "24 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "28 Dec",
+     "New reporting: PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks"
+    ],
+    [
+     "30 Dec",
+     "New reporting: PaperCut patches seven flaws exploited in zero-day attacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra6c398fd22",
+    "re8b4068bee",
+    "rd93ab8ba10"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "coinbase-confirms-christmas-day-exploit-1226",
+   "k": "inc",
+   "t": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "sev": "high",
+   "iso": "2026-12-26",
+   "added": "2026-12-27",
+   "when": "26 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "26 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "28 Dec",
+     "New reporting: Coinbase confirms security incident after $84 million stolen on Christmas Day"
+    ],
+    [
+     "30 Dec",
+     "New reporting: Coinbase says Christmas Day hack didn't affect customer funds"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r17a9de14ad",
+    "rd9a283849d",
+    "rb31abb4108"
+   ],
+   "co": "Coinbase",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "citrix-cloud-service-hacked-via-1229",
+   "k": "inc",
+   "t": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "30 Dec",
+     "New reporting: Citrix Cloud Service Hacked via Known Apache Vulnerability"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r151ac202b4",
+    "r5db2b76214"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "linux-1230",
+   "k": "flaw",
+   "t": "Linux : Exploited flaw (ENISA)",
+   "sw": "Linux",
+   "cve": "CVE-2026-145930 · CVSS 7.8",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that…",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to ENISA's exploited list."
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d"
+   ]
+  },
+  {
+   "id": "pluginsglpi-genericobject-1229",
+   "k": "flaw",
+   "t": "pluginsGLPI GenericObject: Improper Control of Generation of Code",
+   "sw": "pluginsGLPI GenericObject",
+   "cve": "CVE-2026-52728 · CVSS 8.9",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "when": "29 Dec",
+   "e": "flaw",
+   "added": "2026-12-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to…",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "29 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "validator-nu-validator-1229",
+   "k": "flaw",
+   "t": "Validator Nu.Validator: Improper Control of Generation of Code",
+   "sw": "Validator Nu.Validator",
+   "cve": "CVE-2026-161211 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-29",
+   "when": "29 Dec",
+   "e": "flaw",
+   "added": "2026-12-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "29 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "carel-boss-supervisors-1229",
+   "k": "flaw",
+   "t": "CAREL boss Supervisors: Use of Weak Credentials",
+   "sw": "CAREL boss Supervisors",
+   "cve": "CVE-2026-149358",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "when": "29 Dec",
+   "e": "flaw",
+   "added": "2026-12-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting…",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "29 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "glpi-project-teclib-glpi-1229",
+   "k": "flaw",
+   "t": "GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties",
+   "sw": "GLPI Project / Teclib GLPI",
+   "cve": "CVE-2020-15175 · CVSS 9.1",
+   "sev": "crit",
+   "iso": "2026-12-29",
+   "when": "29 Dec",
+   "e": "flaw",
+   "added": "2026-12-30",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "29 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "30 Dec",
+     "New reporting: CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r0def7276f8"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "electronic-processing-services-llc-listed-1229",
+   "k": "inc",
+   "t": "ELECTRONIC PROCESSING SERVICES LLC listed by the Booba Project ransomware group",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The Booba Project group listed ELECTRONIC PROCESSING SERVICES LLC (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r6d85e5059d"
+   ],
+   "co": "ELECTRONIC PROCESSING SERVICES LLC"
+  },
+  {
+   "id": "wyoming-declares-state-of-emergency-1229",
+   "k": "inc",
+   "t": "Wyoming declares state of emergency after flood of cyberattacks",
+   "sev": "crit",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "29 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "30 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r739dd3f235",
+    "r0a99f45f02",
+    "r459b36c1aa"
+   ]
+  },
+  {
+   "id": "two-vienna-students-hacked-a-1229",
+   "k": "inc",
+   "t": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "EDU",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf6d0bd6af9"
+   ]
+  },
+  {
+   "id": "hackers-made-off-with-google-1229",
+   "k": "inc",
+   "t": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra4ded9db91"
+   ]
+  },
+  {
+   "id": "apache-software-foundation-breached-via-1229",
+   "k": "inc",
+   "t": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "sev": "high",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "30 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r00f96adf43",
+    "r27f49003dd"
+   ]
+  },
+  {
+   "id": "security-teams-rate-human-threat-1230",
+   "k": "inc",
+   "t": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at…",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r34be11e323"
+   ]
+  },
+  {
+   "id": "phishers-favor-free-services-provided-1230",
+   "k": "inc",
+   "t": "Phishers favor free services provided by Google and Cloudflare",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses.…",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2d22d543fc"
+   ]
+  },
+  {
+   "id": "thousands-of-iphones-infected-with-1230",
+   "k": "inc",
+   "t": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4881809690"
+   ]
+  },
+  {
+   "id": "oscar-health-data-breaches-impact-1230",
+   "k": "inc",
+   "t": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rdcb2e3b1a5"
+   ]
+  },
+  {
+   "id": "rj-015-redacted-listed-by-1230",
+   "k": "inc",
+   "t": "RJ-015 Redacted listed by the Red John ransomware group",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "claim",
+   "sum": "The Red John group listed RJ-015 Redacted (Financial Services, ) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by ransomware.live"
+    ],
+    [
+     "30 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r09f531f9cb",
+    "rd7710511c1"
+   ],
+   "co": "RJ-015 Redacted, RJ-014 Redacted"
+  },
+  {
+   "id": "new-macos-rpg-stealer-poses-1230",
+   "k": "inc",
+   "t": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "finance"
+   ],
+   "sec": "CRYPTO",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r1f9dbd873b"
+   ],
+   "sw": "Google Chrome, Apple iOS / macOS"
+  },
+  {
+   "id": "26-year-old-linux-glibc-1230",
+   "k": "inc",
+   "t": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc054d64565"
+   ]
+  },
+  {
+   "id": "ai-agents-breached-dozens-of-1230",
+   "k": "inc",
+   "t": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r7468673957"
+   ]
+  },
+  {
+   "id": "slovakia-confirms-cyberattack-on-government-1230",
+   "k": "inc",
+   "t": "Slovakia confirms cyberattack on government systems",
+   "sev": "crit",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2508678e31"
+   ],
+   "co": "Slovakia"
+  },
+  {
+   "id": "vail-resorts-8-945-406-1230",
+   "k": "inc",
+   "t": "Vail Resorts: 8,945,406 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, ski resort operator Vail Resorts confirmed a data breach . The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial… Data: Dates of birth, Email addresses, Family members' names, Genders, Income levels, Job titles.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by HIBP"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4325fba9f3"
+   ],
+   "co": "Vail Resorts"
+  }
+ ]
+}
