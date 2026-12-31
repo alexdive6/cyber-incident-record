@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "edition": "2026-12-31",
+  "prev": "2026-12-30",
+  "compiled": "2026-12-31T10:02-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2027-01-01T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "papercut-papercut-ng-mf-1230",
+   "papercut-mf-1230",
+   "trellix-trellix-hx-console-1230",
+   "validator-nu-validator-1229",
+   "glpi-project-teclib-glpi-1229"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "papercut-papercut-ng-mf-1230",
+  "papercut-mf-1230",
+  "papercut-ng-mf-1230",
+  "broadcom-vmware-vcenter-1230",
+  "trellix-trellix-hx-console-1230",
+  "fake-it-support-hackers-moved-1230",
+  "openly-listed-by-the-cuckleaks-1230",
+  "zoho-confirms-hackers-stole-customer-1230",
+  "your-ai-agent-just-went-1231",
+  "the-identity-security-blind-spots-1231",
+  "anthropic-also-faced-cyberattack-similar-1231",
+  "zoho-customer-data-exfiltrated-in-1231",
+  "in-other-news-anthropic-foils-1231",
+  "european-banks-shut-off-online-1231",
+  "github-rushes-to-fix-flaw-1231",
+  "spanish-soccer-federation-hit-by-1231",
+  "france-pulls-the-plug-on-1231",
+  "italian-luxury-brand-brunello-cucinelli-1231"
+ ],
+ "updated": [
+  "critical-pingidm-vulnerabilities-exploited-in-1207",
+  "halopsa-zero-day-halo2shell-exploited-1229",
+  "trellix-1216"
+ ],
+ "kevNew": [
+  "CVE-2026-149566",
+  "CVE-2026-107101",
+  "CVE-2026-94182",
+  "CVE-2026-160616",
+  "CVE-2026-160618",
+  "CVE-2026-160619"
+ ],
+ "entries": [
+  {
+   "id": "critical-pingidm-vulnerabilities-exploited-in-1207",
+   "k": "inc",
+   "t": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "sev": "med",
+   "iso": "2026-12-07",
+   "added": "2026-12-07",
+   "when": "7 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "7 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "10 Dec",
+     "New reporting: F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    ],
+    [
+     "12 Dec",
+     "New reporting: NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)"
+    ],
+    [
+     "23 Dec",
+     "New reporting: Critical Trellix Vulnerabilities Linked to Zero-Day Attacks"
+    ],
+    [
+     "24 Dec",
+     "New reporting: Three Movable Type Vulnerabilities Exploited in Attacks"
+    ],
+    [
+     "31 Dec",
+     "New reporting: CISA Urges Immediate Patching of Seven Exploited Vulnerabilities"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rade8d39d12",
+    "r5e146d23aa",
+    "r96c47fcb07",
+    "r8e0376cbfe",
+    "rd701f336a6",
+    "rac44a25a3f"
+   ],
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "trellix-1216",
+   "k": "flaw",
+   "t": "Trellix : Exploited flaw (ENISA)",
+   "sw": "Trellix",
+   "cve": "CVE-2026-107105 · CVSS 9.2",
+   "sev": "crit",
+   "iso": "2026-12-16",
+   "when": "16 Dec",
+   "e": "flaw",
+   "added": "2026-12-16",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "16 Dec",
+     "Added to ENISA's exploited list."
+    ],
+    [
+     "31 Dec",
+     "New reporting: CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d",
+    "r1ac00fd234",
+    "rd3b684888d"
+   ],
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "halopsa-zero-day-halo2shell-exploited-1229",
+   "k": "inc",
+   "t": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "sev": "med",
+   "iso": "2026-12-29",
+   "added": "2026-12-29",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "31 Dec",
+     "New reporting: AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r935949db59",
+    "r928245ecb2"
+   ],
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "papercut-papercut-ng-mf-1230",
+   "k": "flaw",
+   "t": "PaperCut PaperCut NG/MF: NG/MF Weak Authentication",
+   "sw": "PaperCut PaperCut NG/MF",
+   "cve": "CVE-2026-94182 · CVE-2026-160616 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-31",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "2 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "papercut-mf-1230",
+   "k": "flaw",
+   "t": "PaperCut MF: Deserialization of Untrusted Data",
+   "sw": "PaperCut MF",
+   "cve": "CVE-2026-160619 · CVSS 9.2",
+   "sev": "crit",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-31",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "2 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "papercut-ng-mf-1230",
+   "k": "flaw",
+   "t": "PaperCut NG/MF: MF External Control of File Name or Path",
+   "sw": "PaperCut NG/MF",
+   "cve": "CVE-2026-160618 · CVSS 5.9",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-31",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "13 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "broadcom-vmware-vcenter-1230",
+   "k": "flaw",
+   "t": "Broadcom VMware vCenter: OS Command Injection",
+   "sw": "Broadcom VMware vCenter",
+   "cve": "CVE-2026-149566 · CVSS 7.2",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-31",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "2 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "trellix-trellix-hx-console-1230",
+   "k": "flaw",
+   "t": "Trellix Trellix HX Console: HX Console Authentication Bypass by Spoofing",
+   "sw": "Trellix Trellix HX Console",
+   "cve": "CVE-2026-107101 · CVSS 9.2",
+   "sev": "crit",
+   "iso": "2026-12-30",
+   "when": "30 Dec",
+   "e": "flaw",
+   "added": "2026-12-31",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "30 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "2 Jan",
+     "CISA deadline for US federal agencies."
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac"
+   ]
+  },
+  {
+   "id": "fake-it-support-hackers-moved-1230",
+   "k": "inc",
+   "t": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-31",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4002a00eb6"
+   ]
+  },
+  {
+   "id": "openly-listed-by-the-cuckleaks-1230",
+   "k": "inc",
+   "t": "Openly listed by the CuckLeaks ransomware group",
+   "sev": "med",
+   "iso": "2026-12-30",
+   "added": "2026-12-31",
+   "when": "30 Dec",
+   "where": "US",
+   "e": "undisc",
+   "tags": [
+    "finance",
+    "ransom"
+   ],
+   "sec": "FIN",
+   "reg": "AMER",
+   "conf": "claim",
+   "sum": "The CuckLeaks group listed Openly (Financial Services, US) on its leak site. Not confirmed by the victim.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by ransomware.live"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rcb3e7b4a26"
+   ],
+   "co": "Openly"
+  },
+  {
+   "id": "zoho-confirms-hackers-stole-customer-1230",
+   "k": "inc",
+   "t": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-31",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "finance",
+    "human"
+   ],
+   "sec": "FIN",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "31 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rf4e48ab6d4",
+    "r59d1c9ef5f"
+   ]
+  },
+  {
+   "id": "your-ai-agent-just-went-1231",
+   "k": "inc",
+   "t": "Your AI agent just went rogue, and there’s probably no incident plan",
+   "sev": "med",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI and recover, but just 38% have incident-response procedures in place. That was easier to live with when … More →",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r5cf0a7f4f5"
+   ]
+  },
+  {
+   "id": "the-identity-security-blind-spots-1231",
+   "k": "inc",
+   "t": "The identity security blind spots attackers are counting on",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that caught our…",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by Help Net Security"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "ra7f3b99c35"
+   ]
+  },
+  {
+   "id": "anthropic-also-faced-cyberattack-similar-1231",
+   "k": "inc",
+   "t": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re18599940c"
+   ]
+  },
+  {
+   "id": "zoho-customer-data-exfiltrated-in-1231",
+   "k": "inc",
+   "t": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "social",
+   "tags": [
+    "human"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.",
+   "how": "Phishing or social engineering.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re539d5c89f"
+   ]
+  },
+  {
+   "id": "in-other-news-anthropic-foils-1231",
+   "k": "inc",
+   "t": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "sev": "med",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by SecurityWeek"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r9de55f857d"
+   ]
+  },
+  {
+   "id": "european-banks-shut-off-online-1231",
+   "k": "inc",
+   "t": "European banks shut off online services as cyberattacks surge",
+   "sev": "crit",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "finance"
+   ],
+   "sec": "FIN",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r419584889c"
+   ]
+  },
+  {
+   "id": "github-rushes-to-fix-flaw-1231",
+   "k": "inc",
+   "t": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "sev": "med",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc925fe82a2"
+   ]
+  },
+  {
+   "id": "spanish-soccer-federation-hit-by-1231",
+   "k": "inc",
+   "t": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "sev": "med",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Spain",
+   "e": "undisc",
+   "tags": [],
+   "sec": "X",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd16b2ade6a"
+   ]
+  },
+  {
+   "id": "france-pulls-the-plug-on-1231",
+   "k": "inc",
+   "t": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "sev": "crit",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "France",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "EMEA",
+   "conf": "reported",
+   "sum": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rc2f91f5b1a"
+   ]
+  },
+  {
+   "id": "italian-luxury-brand-brunello-cucinelli-1231",
+   "k": "inc",
+   "t": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2026-12-31",
+   "when": "31 Dec",
+   "where": "Italy",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "RETAIL",
+   "reg": "EMEA",
+   "conf": "confirmed",
+   "sum": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Record"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd5f6fd2bba"
+   ]
+  }
+ ]
+}
