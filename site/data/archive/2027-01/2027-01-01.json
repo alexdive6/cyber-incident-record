@@ -1,0 +1,438 @@
+{
+ "meta": {
+  "edition": "2027-01-01",
+  "prev": "2026-12-31",
+  "compiled": "2027-01-01T10:33-05:00",
+  "tz": "America/New_York",
+  "mode": "live",
+  "nextRun": "2027-01-02T02:00-05:00",
+  "from": "2026-10-01",
+  "actNow": [
+   "halo-service-solutions-halopsa-1231",
+   "papercut-papercut-ng-mf-1230",
+   "papercut-mf-1230",
+   "trellix-trellix-hx-console-1230",
+   "validator-nu-validator-1229"
+  ],
+  "health": {
+   "ok": 30,
+   "failed": [
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/alerts: HTTP Error 403: Forbidden"
+    },
+    {
+     "n": "Australian Cyber Security Centre",
+     "err": "https://www.cyber.gov.au/rss/advisories: HTTP Error 403: Forbidden"
+    }
+   ],
+   "total": 36
+  }
+ },
+ "new": [
+  "halo-service-solutions-halopsa-1231",
+  "zerotier-discloses-breach-linked-to-1231",
+  "anthropic-confirms-failed-cyberattacks-amid-1231",
+  "first-known-exploit-chain-against-1231",
+  "zapier-breach-exposes-customer-records-0101",
+  "foxit-confirms-admin-console-breach-0101",
+  "projectdiscovery-s-own-ai-agents-0101",
+  "new-ios-exploit-kit-d0wnp0ur-0101"
+ ],
+ "updated": [
+  "n-a-1202",
+  "vail-resorts-8-945-406-1230",
+  "wyoming-declares-state-of-emergency-1229",
+  "threatsday-ai-attacks-hit-100-1203"
+ ],
+ "kevNew": [
+  "CVE-2026-160777"
+ ],
+ "entries": [
+  {
+   "id": "threatsday-ai-attacks-hit-100-1203",
+   "k": "inc",
+   "t": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "sev": "high",
+   "iso": "2026-12-03",
+   "added": "2026-12-04",
+   "when": "3 Dec",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "3 Dec",
+     "Reported by The Hacker News"
+    ],
+    [
+     "18 Dec",
+     "New reporting: ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories"
+    ],
+    [
+     "1 Jan",
+     "New reporting: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8ec3d30069",
+    "rdc804eb1f5",
+    "r888326b900"
+   ],
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "n-a-1202",
+   "k": "flaw",
+   "t": "n/a : Exploited flaw (ENISA)",
+   "sw": "n/a",
+   "cve": "CVE-2025-52913 · CVSS 9.8",
+   "sev": "crit",
+   "iso": "2026-12-02",
+   "when": "2 Dec",
+   "e": "flaw",
+   "added": "2026-12-02",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 9.8 SP2 (9.8.2.12) could allow an unauthenticated attacker to conduct a path traversal attack due to insufficient input validation. A successful exploit could allow unauthorized access, enabling the attacker to view, corrupt, or delete users' data and system configurations.",
+   "how": "Exploited in the wild, per ENISA.",
+   "tl": [
+    [
+     "2 Dec",
+     "Added to ENISA's exploited list."
+    ],
+    [
+     "1 Jan",
+     "New reporting: Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+    ]
+   ],
+   "fix": "Apply the vendor's fix.",
+   "s": [
+    "r7081d6eb4d",
+    "rd3b684888d"
+   ],
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "wyoming-declares-state-of-emergency-1229",
+   "k": "inc",
+   "t": "Wyoming declares state of emergency after flood of cyberattacks",
+   "sev": "crit",
+   "iso": "2026-12-29",
+   "added": "2026-12-30",
+   "when": "29 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "GOV",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "29 Dec",
+     "Reported by BleepingComputer"
+    ],
+    [
+     "29 Dec",
+     "Reported by The Record"
+    ],
+    [
+     "30 Dec",
+     "Reported by SecurityWeek"
+    ],
+    [
+     "1 Jan",
+     "New reporting: Virginia declares state of emergency over escalating AI cyberattacks"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r739dd3f235",
+    "r0a99f45f02",
+    "r459b36c1aa",
+    "r11193879d5"
+   ],
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "vail-resorts-8-945-406-1230",
+   "k": "inc",
+   "t": "Vail Resorts: 8,945,406 accounts in a verified breach",
+   "sev": "high",
+   "iso": "2026-12-30",
+   "added": "2026-12-30",
+   "when": "30 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [
+    "ransom"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "In December 2026, ski resort operator Vail Resorts confirmed a data breach . The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names, contact details, dates of birth, survey responses, Epic Pass purchases and partial… Data: Dates of birth, Email addresses, Family members' names, Genders, Income levels, Job titles.",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "30 Dec",
+     "Reported by HIBP"
+    ],
+    [
+     "1 Jan",
+     "New reporting: Vail Resorts data breach exposed personal info of 8.9 million guests"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r4325fba9f3",
+    "r278b500f7d"
+   ],
+   "co": "Vail Resorts",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "halo-service-solutions-halopsa-1231",
+   "k": "flaw",
+   "t": "Halo Service Solutions HaloPSA: Authentication Bypass Using an Alternate Path or Channel",
+   "sw": "Halo Service Solutions HaloPSA",
+   "cve": "CVE-2026-160777 · CVSS 9.3",
+   "sev": "crit",
+   "iso": "2026-12-31",
+   "when": "31 Dec",
+   "e": "flaw",
+   "added": "2027-01-01",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords…",
+   "how": "Exploited in the wild, per CISA.",
+   "tl": [
+    [
+     "31 Dec",
+     "Added to CISA's exploited list."
+    ],
+    [
+     "3 Jan",
+     "CISA deadline for US federal agencies."
+    ],
+    [
+     "1 Jan",
+     "New reporting: CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+    ]
+   ],
+   "fix": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "s": [
+    "r7947132cac",
+    "r8b38d9f6c3"
+   ],
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "zerotier-discloses-breach-linked-to-1231",
+   "k": "inc",
+   "t": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2027-01-01",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r96396d344e"
+   ]
+  },
+  {
+   "id": "anthropic-confirms-failed-cyberattacks-amid-1231",
+   "k": "inc",
+   "t": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "sev": "high",
+   "iso": "2026-12-31",
+   "added": "2027-01-01",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "undisc",
+   "tags": [],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "how": "Not disclosed.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r8270ffa0d3"
+   ],
+   "co": "Anthropic"
+  },
+  {
+   "id": "first-known-exploit-chain-against-1231",
+   "k": "inc",
+   "t": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "sev": "med",
+   "iso": "2026-12-31",
+   "added": "2027-01-01",
+   "when": "31 Dec",
+   "where": "Global",
+   "e": "flaw",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "The hackers began building and testing it on website visitors without a finished product, iVerify found.",
+   "how": "Software flaw exploited.",
+   "tl": [
+    [
+     "31 Dec",
+     "Reported by CyberScoop"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "rd489a311f6"
+   ],
+   "sw": "Apple iOS / macOS"
+  },
+  {
+   "id": "zapier-breach-exposes-customer-records-0101",
+   "k": "inc",
+   "t": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "sev": "high",
+   "iso": "2027-01-01",
+   "added": "2027-01-01",
+   "when": "1 Jan",
+   "where": "Global",
+   "e": "third",
+   "tags": [
+    "vendor"
+   ],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+   "how": "Through a third party or supplier.",
+   "tl": [
+    [
+     "1 Jan",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r2d88ff376e"
+   ]
+  },
+  {
+   "id": "foxit-confirms-admin-console-breach-0101",
+   "k": "inc",
+   "t": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "sev": "high",
+   "iso": "2027-01-01",
+   "added": "2027-01-01",
+   "when": "1 Jan",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "confirmed",
+   "sum": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "1 Jan",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "re11e4fb4ad"
+   ]
+  },
+  {
+   "id": "projectdiscovery-s-own-ai-agents-0101",
+   "k": "inc",
+   "t": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "sev": "med",
+   "iso": "2027-01-01",
+   "added": "2027-01-01",
+   "when": "1 Jan",
+   "where": "Global",
+   "e": "cred",
+   "tags": [
+    "ai"
+   ],
+   "sec": "TECH",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "1 Jan",
+     "Reported by The Hacker News"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r90eb99858e"
+   ]
+  },
+  {
+   "id": "new-ios-exploit-kit-d0wnp0ur-0101",
+   "k": "inc",
+   "t": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "sev": "med",
+   "iso": "2027-01-01",
+   "added": "2027-01-01",
+   "when": "1 Jan",
+   "where": "Global",
+   "e": "cred",
+   "tags": [],
+   "sec": "X",
+   "reg": "GLOBAL",
+   "conf": "reported",
+   "sum": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "how": "Stolen or leaked credentials and keys.",
+   "tl": [
+    [
+     "1 Jan",
+     "Reported by BleepingComputer"
+    ]
+   ],
+   "fix": "Under investigation.",
+   "s": [
+    "r639d5646de"
+   ],
+   "sw": "Apple iOS / macOS"
+  }
+ ]
+}
