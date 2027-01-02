@@ -1,19 +1,19 @@
 {
 "schema": 1,
 "meta": {
-"edition": "2027-01-01",
-"prev": "2026-12-31",
-"compiled": "2027-01-01T10:33-05:00",
+"edition": "2027-01-02",
+"prev": "2027-01-01",
+"compiled": "2027-01-02T09:14-05:00",
 "tz": "America/New_York",
 "mode": "live",
-"nextRun": "2027-01-02T02:00-05:00",
+"nextRun": "2027-01-03T02:00-05:00",
 "from": "2026-10-01",
 "actNow": [
+"apache-software-foundation-0101",
+"icinga-0101",
 "halo-service-solutions-halopsa-1231",
 "papercut-papercut-ng-mf-1230",
-"papercut-mf-1230",
-"trellix-trellix-hx-console-1230",
-"validator-nu-validator-1229"
+"papercut-mf-1230"
 ],
 "health": {
 "ok": 30,
@@ -26060,13 +26060,19 @@
 [
 "30 Dec",
 "Reported by ransomware.live"
+],
+[
+"2 Jan",
+"New reporting: GreenFi listed by the CuckLeaks ransomware group"
 ]
 ],
 "fix": "Under investigation.",
 "s": [
-"rcb3e7b4a26"
+"rcb3e7b4a26",
+"r5541fd365a"
 ],
-"co": "Openly"
+"co": "Openly",
+"updated": "2027-01-02"
 },
 {
 "id": "zoho-confirms-hackers-stole-customer-1230",
@@ -26618,6 +26624,181 @@
 "r639d5646de"
 ],
 "sw": "Apple iOS / macOS"
+},
+{
+"id": "apache-software-foundation-0101",
+"k": "flaw",
+"t": "Apache Software Foundation : Exploited flaw (ENISA)",
+"sw": "Apache Software Foundation",
+"cve": "CVE-2026-87756 · CVSS 9.8",
+"sev": "crit",
+"iso": "2027-01-01",
+"when": "1 Jan",
+"e": "flaw",
+"added": "2027-01-02",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are…",
+"how": "Exploited in the wild, per ENISA.",
+"tl": [
+[
+"1 Jan",
+"Added to ENISA's exploited list."
+]
+],
+"fix": "Apply the vendor's fix.",
+"s": [
+"r7081d6eb4d"
+]
+},
+{
+"id": "icinga-0101",
+"k": "flaw",
+"t": "Icinga : Exploited flaw (ENISA)",
+"sw": "Icinga",
+"cve": "CVE-2026-61550 · CVSS 9.8",
+"sev": "crit",
+"iso": "2027-01-01",
+"when": "1 Jan",
+"e": "flaw",
+"added": "2027-01-02",
+"tags": [],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "confirmed",
+"sum": "Icinga 2 is an open source monitoring system. From 2.8 until 2.14.9, 2.15.4, and 2.16.2, certificate update JSON-RPC message handling does not validate that the sender is a trusted endpoint. An unauthenticated network attacker able to connect to TCP port 5665 can replace the node certificate and trusted CA certificate, impersonate a trusted node, and take control of the node. This issue is fixed…",
+"how": "Exploited in the wild, per ENISA.",
+"tl": [
+[
+"1 Jan",
+"Added to ENISA's exploited list."
+]
+],
+"fix": "Apply the vendor's fix.",
+"s": [
+"r7081d6eb4d"
+]
+},
+{
+"id": "axa-sigorta-listed-by-the-0101",
+"k": "inc",
+"t": "AXA Sigorta listed by the Wasp ransomware group",
+"sev": "med",
+"iso": "2027-01-01",
+"added": "2027-01-02",
+"when": "1 Jan",
+"where": "Global",
+"e": "undisc",
+"tags": [
+"finance",
+"ransom"
+],
+"sec": "FIN",
+"reg": "GLOBAL",
+"conf": "claim",
+"sum": "The Wasp group listed AXA Sigorta (Financial Services, TR) on its leak site. Not confirmed by the victim.",
+"how": "Not disclosed.",
+"tl": [
+[
+"1 Jan",
+"Reported by ransomware.live"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r87f5ce4a8c"
+],
+"co": "AXA Sigorta"
+},
+{
+"id": "new-d0wnp0ur-exploit-kit-targets-0101",
+"k": "inc",
+"t": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+"sev": "med",
+"iso": "2027-01-01",
+"added": "2027-01-02",
+"when": "1 Jan",
+"where": "Global",
+"e": "third",
+"tags": [
+"vendor"
+],
+"sec": "X",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+"how": "Through a third party or supplier.",
+"tl": [
+[
+"1 Jan",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r6f107b622a"
+],
+"sw": "Apple iOS / macOS"
+},
+{
+"id": "hackers-breach-almalinux-bug-tracker-0102",
+"k": "inc",
+"t": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+"sev": "high",
+"iso": "2027-01-02",
+"added": "2027-01-02",
+"when": "2 Jan",
+"where": "Global",
+"e": "third",
+"tags": [
+"vendor"
+],
+"sec": "TECH",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's",
+"how": "Through a third party or supplier.",
+"tl": [
+[
+"2 Jan",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"raff5ac26ca"
+]
+},
+{
+"id": "hackers-harvest-23-900-whatsapp-0102",
+"k": "inc",
+"t": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+"sev": "high",
+"iso": "2027-01-02",
+"added": "2027-01-02",
+"when": "2 Jan",
+"where": "Global",
+"e": "cred",
+"tags": [
+"finance"
+],
+"sec": "FIN",
+"reg": "GLOBAL",
+"conf": "reported",
+"sum": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+"how": "Stolen or leaked credentials and keys.",
+"tl": [
+[
+"2 Jan",
+"Reported by The Hacker News"
+]
+],
+"fix": "Under investigation.",
+"s": [
+"r8a7c0776a5"
+]
 }
 ],
 "ledger": [
@@ -27215,6 +27396,38 @@
 ],
 "kev": [
 {
+"cve": "CVE-2026-87756",
+"v": "Apache Software Foundation",
+"p": "",
+"n": "Exploited flaw (ENISA)",
+"desc": "The internal system EJBs used for remote deployment and configuration did not enforce their administrative role check when the server ran with the default profile. A remote unauthenticated attacker able to reach the remote EJB endpoint could deploy arbitrary applications and execute code. Only installations that enabled the system applications and a remote EJB endpoint are exposed. Users are…",
+"a": "2027-01-01",
+"d": "",
+"src": "EUVD",
+"link": "apache-software-foundation-0101",
+"cvss": 9.8,
+"epss_prev": null,
+"epss_d": "2027-01-02",
+"epss": 0.0069,
+"pub": "2026-11-10"
+},
+{
+"cve": "CVE-2026-61550",
+"v": "Icinga",
+"p": "",
+"n": "Exploited flaw (ENISA)",
+"desc": "Icinga 2 is an open source monitoring system. From 2.8 until 2.14.9, 2.15.4, and 2.16.2, certificate update JSON-RPC message handling does not validate that the sender is a trusted endpoint. An unauthenticated network attacker able to connect to TCP port 5665 can replace the node certificate and trusted CA certificate, impersonate a trusted node, and take control of the node. This issue is fixed…",
+"a": "2027-01-01",
+"d": "",
+"src": "EUVD",
+"link": "icinga-0101",
+"cvss": 9.8,
+"epss_prev": null,
+"epss_d": "2027-01-02",
+"epss": 0.0037,
+"pub": "2026-09-18"
+},
+{
 "cve": "CVE-2026-160777",
 "v": "Halo Service Solutions",
 "p": "HaloPSA",
@@ -27225,8 +27438,8 @@
 "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords…",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "halo-service-solutions-halopsa-1231",
-"epss_prev": null,
-"epss_d": "2027-01-01",
+"epss_prev": 0.0855,
+"epss_d": "2027-01-02",
 "epss": 0.0855,
 "pub": "2026-12-28",
 "cvss": 9.3
@@ -27243,7 +27456,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "papercut-papercut-ng-mf-1230",
 "epss_prev": 0.0169,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0169,
 "pub": "2026-12-10",
 "cvss": 9.3
@@ -27260,7 +27473,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "papercut-mf-1230",
 "epss_prev": 0.0389,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0389,
 "pub": "2026-12-29",
 "cvss": 9.2
@@ -27277,7 +27490,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "papercut-ng-mf-1230",
 "epss_prev": 0.0102,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0102,
 "pub": "2026-12-29",
 "cvss": 5.9
@@ -27294,7 +27507,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "papercut-papercut-ng-mf-1230",
 "epss_prev": 0.0098,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0098,
 "pub": "2026-12-29",
 "cvss": 7.1
@@ -27310,8 +27523,8 @@
 "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "broadcom-vmware-vcenter-1230",
-"epss_prev": 0.0221,
-"epss_d": "2027-01-01",
+"epss_prev": 0.0453,
+"epss_d": "2027-01-02",
 "epss": 0.0453,
 "pub": "2026-12-17",
 "cvss": 7.2
@@ -27328,7 +27541,7 @@
 "link": "linux-1230",
 "cvss": 7.8,
 "epss_prev": 0.0063,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0063,
 "pub": "2026-12-16"
 },
@@ -27343,8 +27556,8 @@
 "src": "EUVD",
 "link": "trellix-1216x",
 "cvss": 10.0,
-"epss_prev": 0.0167,
-"epss_d": "2027-01-01",
+"epss_prev": 0.0317,
+"epss_d": "2027-01-02",
 "epss": 0.0317,
 "pub": "2026-12-14",
 "rw": false,
@@ -27362,7 +27575,7 @@
 "link": "trellix-1216",
 "cvss": 9.2,
 "epss_prev": 0.014,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.014,
 "pub": "2026-12-14",
 "rw": false,
@@ -27380,7 +27593,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "trellix-trellix-hx-console-1230",
 "epss_prev": 0.0135,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0135,
 "pub": "2026-12-14",
 "cvss": 9.2
@@ -27397,7 +27610,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "pluginsglpi-genericobject-1229",
 "epss_prev": 0.0211,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0211,
 "pub": "2026-12-23",
 "cvss": 8.9
@@ -27414,7 +27627,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "validator-nu-validator-1229",
 "epss_prev": 0.0626,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0626,
 "pub": "2026-12-28",
 "cvss": 9.8
@@ -27445,7 +27658,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "glpi-project-teclib-glpi-1229",
 "epss_prev": 0.6975,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.6975,
 "pub": "2020-10-07",
 "cvss": 9.1
@@ -27462,7 +27675,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "rocket-software-rocket-terminal-emulator-1228",
 "epss_prev": 0.016,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.016,
 "pub": "2026-12-18",
 "cvss": 6.9
@@ -27479,7 +27692,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "sonicwall-sma1000-appliances-1228",
 "epss_prev": 0.0739,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0739,
 "pub": "2026-12-17",
 "cvss": 9.8
@@ -27495,8 +27708,8 @@
 "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "six-apart-movable-type-1228",
-"epss_prev": 0.0936,
-"epss_d": "2027-01-01",
+"epss_prev": 0.109,
+"epss_d": "2027-01-02",
 "epss": 0.109,
 "pub": "2026-12-23",
 "cvss": 9.3
@@ -27513,7 +27726,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "quantum-catdv-1223",
 "epss_prev": 0.0217,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0217,
 "pub": "2026-12-21",
 "cvss": 8.1
@@ -27530,7 +27743,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "quantum-catdv-1223",
 "epss_prev": 0.0303,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0303,
 "pub": "2026-12-21",
 "cvss": 9.1
@@ -27547,7 +27760,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "six-apart-movable-type-1223",
 "epss_prev": 0.013,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.013,
 "pub": "2026-12-23",
 "cvss": 8.7
@@ -27564,7 +27777,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "six-apart-movable-type-1223",
 "epss_prev": 0.8246,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.8246,
 "pub": "2026-12-01",
 "cvss": 9.3
@@ -27581,7 +27794,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apple-patches-iphone-zero-day-1221",
 "epss_prev": 0.0184,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0184,
 "pub": "2026-12-21",
 "cvss": 7.0
@@ -27598,7 +27811,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "servicenow-servicenow-ai-platform-1222",
 "epss_prev": 0.0333,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0333,
 "pub": "2026-12-17",
 "cvss": 9.3
@@ -27617,7 +27830,7 @@
 "pub": "2026-12-18",
 "cvss": 7.8,
 "epss_prev": 0.0057,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0057
 },
 {
@@ -27634,7 +27847,7 @@
 "pub": "2026-12-18",
 "cvss": 8.8,
 "epss_prev": 0.0313,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0313
 },
 {
@@ -27651,7 +27864,7 @@
 "pub": "2026-12-18",
 "cvss": 8.1,
 "epss_prev": 0.0174,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0174
 },
 {
@@ -27666,7 +27879,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "acronis-acronis-backup-1218",
 "epss_prev": 0.0317,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0317,
 "pub": "2026-12-17",
 "cvss": 8.8
@@ -27683,7 +27896,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "acronis-acronis-backup-1218",
 "epss_prev": 0.0092,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0092,
 "pub": "2026-12-17",
 "cvss": 8.8
@@ -27702,7 +27915,7 @@
 "pub": "2026-12-18",
 "cvss": 9.0,
 "epss_prev": 0.0384,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0384
 },
 {
@@ -27719,7 +27932,7 @@
 "pub": "2026-12-18",
 "cvss": 6.5,
 "epss_prev": 0.0138,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0138
 },
 {
@@ -27736,7 +27949,7 @@
 "pub": "2026-12-18",
 "cvss": 9.9,
 "epss_prev": 0.0245,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0245
 },
 {
@@ -27753,7 +27966,7 @@
 "pub": "2026-12-18",
 "cvss": 7.2,
 "epss_prev": 0.0556,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0556
 },
 {
@@ -27770,7 +27983,7 @@
 "pub": "2026-12-18",
 "cvss": 7.2,
 "epss_prev": 0.0163,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0163
 },
 {
@@ -27787,7 +28000,7 @@
 "pub": "2026-12-17",
 "cvss": 5.3,
 "epss_prev": 0.2396,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.2396
 },
 {
@@ -27802,7 +28015,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "barracuda-networks-email-security-gateway-1217",
 "epss_prev": 0.0726,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0726,
 "pub": "2026-12-16",
 "cvss": 9.2
@@ -27821,7 +28034,7 @@
 "pub": "2026-12-17",
 "cvss": 9.5,
 "epss_prev": 0.0287,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0287
 },
 {
@@ -27836,7 +28049,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "claris-filemaker-server-1216",
 "epss_prev": 0.1049,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1049,
 "pub": "2026-09-23",
 "cvss": 9.1
@@ -27853,7 +28066,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "veeam-service-provider-console-1216",
 "epss_prev": 0.0163,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0163,
 "pub": "2026-08-04",
 "cvss": 9.5
@@ -27870,7 +28083,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "veeam-service-provider-console-1216",
 "epss_prev": 0.0144,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0144,
 "pub": "2026-08-04",
 "cvss": 9.0
@@ -27887,7 +28100,7 @@
 "link": "jetmonsters-1216",
 "cvss": 6.8,
 "epss_prev": 0.0024,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0024,
 "pub": "2026-06-17"
 },
@@ -27903,7 +28116,7 @@
 "link": "jetmonsters-1216",
 "cvss": 7.5,
 "epss_prev": 0.0046,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0046,
 "pub": "2026-03-21"
 },
@@ -27919,7 +28132,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "f5-big-ip-1216",
 "epss_prev": 0.0088,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0088,
 "pub": "2026-05-13",
 "cvss": 8.6
@@ -27936,7 +28149,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-windows-1216",
 "epss_prev": 0.8079,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.8079,
 "pub": "2026-12-08",
 "cvss": 7.5
@@ -27953,7 +28166,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "recently-patched-fortiweb-vulnerability-comes-1216",
 "epss_prev": 0.7819,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.7819,
 "pub": "2026-12-09",
 "cvss": 9.8
@@ -27970,7 +28183,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "cisco-secure-firewall-adaptive-security-1216",
 "epss_prev": 0.1547,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1547,
 "pub": "2026-12-16",
 "cvss": 10.0
@@ -27987,7 +28200,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "sap-netweaver-as-abap-and-1216",
 "epss_prev": 0.0129,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0129,
 "pub": "2026-11-10",
 "cvss": 10.0
@@ -28004,7 +28217,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "adobe-experience-manager-1216",
 "epss_prev": 0.2887,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.2887,
 "pub": "2025-09-09",
 "cvss": 6.5
@@ -28021,7 +28234,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "adodb-adodb-1216",
 "epss_prev": 0.016,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.016,
 "pub": "2025-05-01",
 "cvss": 10.0
@@ -28038,7 +28251,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
 "epss_prev": 0.0351,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0351,
 "pub": "2025-08-08",
 "cvss": 6.9
@@ -28055,7 +28268,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
 "epss_prev": 0.1714,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1714,
 "pub": "2025-05-06",
 "cvss": 6.9
@@ -28072,7 +28285,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "grafana-grafana-1216",
 "epss_prev": 0.9881,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9881,
 "pub": "2025-05-22",
 "cvss": 6.1
@@ -28089,7 +28302,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "vercel-next-js-1216",
 "epss_prev": 0.9903,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9903,
 "pub": "2025-03-21",
 "cvss": 9.1
@@ -28106,7 +28319,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apache-http-server-1216",
 "epss_prev": 0.0502,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0502,
 "pub": "2024-07-01",
 "cvss": 9.8
@@ -28123,7 +28336,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "argo-project-argo-cd-1216",
 "epss_prev": 0.8011,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.8011,
 "pub": "2024-06-06",
 "cvss": 7.5
@@ -28140,7 +28353,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "google-chromium-1216",
 "epss_prev": 0.0189,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0189,
 "pub": "2024-04-10",
 "cvss": 9.6
@@ -28157,7 +28370,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "liferay-portal-and-dxp-1216",
 "epss_prev": 0.0206,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0206,
 "pub": "2024-02-20",
 "cvss": 6.1
@@ -28174,7 +28387,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apache-tomcat-1216",
 "epss_prev": 0.3656,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.3656,
 "pub": "2023-10-10",
 "cvss": 5.3
@@ -28191,7 +28404,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apple-multiple-products-1216",
 "epss_prev": 0.0225,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0225,
 "pub": "2022-08-24",
 "cvss": 7.5
@@ -28208,7 +28421,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "apple-multiple-products-1216",
 "epss_prev": 0.028,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.028,
 "pub": "2022-05-26",
 "cvss": 7.8
@@ -28225,7 +28438,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "zyxel-multiple-firewalls-1216",
 "epss_prev": 0.9984,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9984,
 "pub": "2022-03-28",
 "cvss": 9.8
@@ -28242,7 +28455,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "onlyoffice-workspace-1215",
 "epss_prev": 0.3409,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.3409,
 "pub": "2026-12-07",
 "cvss": 9.8
@@ -28259,7 +28472,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "broadcom-vmware-vcenter-server-1215",
 "epss_prev": 0.8314,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.8314,
 "pub": "2026-11-26",
 "cvss": 9.8
@@ -28277,7 +28490,7 @@
 "cvss": 9.8,
 "pub": "2026-12-11",
 "epss_prev": 0.0158,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0158
 },
 {
@@ -28292,7 +28505,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "vite-vite-1211",
 "epss_prev": 0.5948,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.5948,
 "pub": "2026-11-30",
 "cvss": 9.1
@@ -28309,7 +28522,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "fortinet-fortianalyzer-and-fortimanager-1210",
 "epss_prev": 0.1242,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1242,
 "pub": "2026-12-09",
 "cvss": 9.8
@@ -28326,7 +28539,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "jetbrains-teamcity-1210",
 "epss_prev": 0.6953,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.6953,
 "pub": "2026-12-02",
 "cvss": 9.1
@@ -28345,7 +28558,7 @@
 "pub": "2026-12-10",
 "cvss": 8.1,
 "epss_prev": 0.9856,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9856
 },
 {
@@ -28360,7 +28573,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "palo-alto-networks-pan-os-1210",
 "epss_prev": 0.051,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.051,
 "pub": "2026-12-09",
 "cvss": 8.3
@@ -28377,7 +28590,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "linux-kernel-1209",
 "epss_prev": 0.0067,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0067,
 "pub": "2026-06-19",
 "cvss": 7.8
@@ -28394,7 +28607,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "meta-platforms-whatsapp-1209",
 "epss_prev": 0.0266,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0266,
 "pub": "2026-11-20",
 "cvss": 3.5
@@ -28413,7 +28626,7 @@
 "pub": "2026-12-09",
 "cvss": 9.3,
 "epss_prev": 0.2149,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.2149
 },
 {
@@ -28430,7 +28643,7 @@
 "pub": "2026-12-09",
 "cvss": 8.5,
 "epss_prev": 0.051,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.051
 },
 {
@@ -28445,7 +28658,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-net-framework-1209",
 "epss_prev": 0.9984,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9984,
 "pub": "2026-12-08",
 "cvss": 9.8
@@ -28464,7 +28677,7 @@
 "pub": "2026-12-09",
 "cvss": 6.5,
 "epss_prev": 0.1192,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1192
 },
 {
@@ -28481,7 +28694,7 @@
 "pub": "2026-12-07",
 "cvss": 9.3,
 "epss_prev": 0.3738,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.3738
 },
 {
@@ -28496,7 +28709,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "microsoft-azure-api-management-apim-1204",
 "epss_prev": 0.1168,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1168,
 "pub": "2026-12-04",
 "cvss": 9.8
@@ -28513,7 +28726,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "acronis-acronis-backup-1203",
 "epss_prev": 0.0485,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0485,
 "pub": "2026-12-03",
 "cvss": 7.5
@@ -28530,7 +28743,7 @@
 "link": "n-a-1202",
 "cvss": 9.8,
 "epss_prev": 0.006,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.006,
 "pub": "2025-08-08"
 },
@@ -28545,8 +28758,8 @@
 "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "rejetto-http-file-server-hfs-1130",
-"epss_prev": 0.6428,
-"epss_d": "2027-01-01",
+"epss_prev": 0.6629,
+"epss_d": "2027-01-02",
 "epss": 0.6629,
 "pub": "2026-07-13",
 "cvss": 9.3
@@ -28563,7 +28776,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "typo3-typo3-cms-1130",
 "epss_prev": 0.0091,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0091,
 "pub": "2026-11-17",
 "cvss": 6.3
@@ -28580,7 +28793,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "drupal-core-1127",
 "epss_prev": 0.6512,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.6512,
 "pub": "2026-11-26",
 "cvss": 9.8
@@ -28599,7 +28812,7 @@
 "pub": "2026-11-30",
 "cvss": 8.8,
 "epss_prev": 0.3958,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.3958
 },
 {
@@ -28616,7 +28829,7 @@
 "pub": "2026-11-30",
 "cvss": 8.6,
 "epss_prev": 0.7181,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.7181
 },
 {
@@ -28632,7 +28845,7 @@
 "cvss": 7.5,
 "epss": 0.0032,
 "epss_prev": 0.0032,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-03-11"
 },
 {
@@ -28647,7 +28860,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "vates-xen-orchestra-1125",
 "epss_prev": 0.5227,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.5227,
 "pub": "2026-11-23",
 "cvss": 9.8
@@ -28664,7 +28877,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.011,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.011,
 "pub": "2026-11-19",
 "cvss": 5.3
@@ -28681,7 +28894,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.1403,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.1403,
 "pub": "2026-11-19",
 "cvss": 9.8
@@ -28698,7 +28911,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0127,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0127,
 "pub": "2026-11-19",
 "cvss": 5.9
@@ -28715,7 +28928,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0186,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0186,
 "pub": "2026-11-19",
 "cvss": 9.8
@@ -28732,7 +28945,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "mitel-micollab-1125",
 "epss_prev": 0.0102,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0102,
 "pub": "2026-11-19",
 "cvss": 5.3
@@ -28751,7 +28964,7 @@
 "epss": 0.019,
 "cvss": 9.8,
 "epss_prev": 0.019,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-28"
 },
 {
@@ -28766,7 +28979,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.0554,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.0554,
 "pub": "2025-05-08",
 "cvss": 7.5
@@ -28783,7 +28996,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.2908,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.2908,
 "pub": "2023-08-21",
 "cvss": 8.8
@@ -28800,7 +29013,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "link": "danfoss-ak-sm-800a-series-1125",
 "epss_prev": 0.2268,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.2268,
 "pub": "2023-08-21",
 "cvss": 8.8
@@ -28819,7 +29032,7 @@
 "epss": 0.0122,
 "cvss": 7.1,
 "epss_prev": 0.0122,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-18"
 },
 {
@@ -28835,7 +29048,7 @@
 "link": "drupal-core-1124",
 "pub": "2026-11-26",
 "epss_prev": 0.9423,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "epss": 0.9423,
 "cvss": 9.8
 },
@@ -28853,7 +29066,7 @@
 "epss": 0.2574,
 "cvss": 9.3,
 "epss_prev": 0.2574,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-19"
 },
 {
@@ -28870,7 +29083,7 @@
 "epss": 0.0911,
 "cvss": 9.3,
 "epss_prev": 0.0911,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-22"
 },
 {
@@ -28887,7 +29100,7 @@
 "epss": 0.7798,
 "cvss": 9.8,
 "epss_prev": 0.7798,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-20"
 },
 {
@@ -28904,7 +29117,7 @@
 "epss": 0.1893,
 "cvss": 9.8,
 "epss_prev": 0.1893,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-21"
 },
 {
@@ -28921,7 +29134,7 @@
 "epss": 0.6218,
 "cvss": 9.8,
 "epss_prev": 0.6218,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-17"
 },
 {
@@ -28938,7 +29151,7 @@
 "epss": 0.7464,
 "cvss": 9.8,
 "epss_prev": 0.7464,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-19"
 },
 {
@@ -28955,7 +29168,7 @@
 "epss": 0.0138,
 "cvss": 6.5,
 "epss_prev": 0.0138,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2025-11-11"
 },
 {
@@ -28972,7 +29185,7 @@
 "epss": 0.525,
 "cvss": 9.8,
 "epss_prev": 0.525,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-09-20"
 },
 {
@@ -28989,7 +29202,7 @@
 "epss": 0.9969,
 "cvss": 9.8,
 "epss_prev": 0.9969,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-06"
 },
 {
@@ -29006,7 +29219,7 @@
 "epss": 0.9699,
 "cvss": 8.8,
 "epss_prev": 0.9699,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-04-10"
 },
 {
@@ -29023,7 +29236,7 @@
 "epss": 0.0327,
 "cvss": 9.8,
 "epss_prev": 0.0327,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2025-03-19"
 },
 {
@@ -29040,7 +29253,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.1227,
 "epss_prev": 0.1227,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-03"
 },
 {
@@ -29057,7 +29270,7 @@
 "epss": 0.0327,
 "cvss": 7.8,
 "epss_prev": 0.0327,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-12"
 },
 {
@@ -29074,7 +29287,7 @@
 "epss": 0.1065,
 "cvss": 7.7,
 "epss_prev": 0.1065,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-08"
 },
 {
@@ -29091,7 +29304,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0207,
 "epss_prev": 0.0207,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-08-19"
 },
 {
@@ -29108,7 +29321,7 @@
 "epss": 0.0621,
 "cvss": 8.8,
 "epss_prev": 0.0621,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-10"
 },
 {
@@ -29125,7 +29338,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.278,
 "epss_prev": 0.278,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-10"
 },
 {
@@ -29142,7 +29355,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.734,
 "epss_prev": 0.734,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-02"
 },
 {
@@ -29159,7 +29372,7 @@
 "epss": 0.0138,
 "cvss": 4.3,
 "epss_prev": 0.0138,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-16"
 },
 {
@@ -29176,7 +29389,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.6632,
 "epss_prev": 0.6632,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-02"
 },
 {
@@ -29193,7 +29406,7 @@
 "epss": 0.0106,
 "cvss": 9.8,
 "epss_prev": 0.0106,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-07"
 },
 {
@@ -29210,7 +29423,7 @@
 "epss": 0.9153,
 "cvss": 8.1,
 "epss_prev": 0.9153,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-05"
 },
 {
@@ -29227,7 +29440,7 @@
 "epss": 0.4514,
 "cvss": 9.8,
 "epss_prev": 0.4514,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-05"
 },
 {
@@ -29244,7 +29457,7 @@
 "epss": 0.2177,
 "cvss": 9.8,
 "epss_prev": 0.2177,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-04"
 },
 {
@@ -29261,7 +29474,7 @@
 "epss": 0.0862,
 "cvss": 7.5,
 "epss_prev": 0.0862,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-06"
 },
 {
@@ -29278,7 +29491,7 @@
 "epss": 0.0123,
 "cvss": 5.5,
 "epss_prev": 0.0123,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2024-05-14"
 },
 {
@@ -29295,7 +29508,7 @@
 "epss": 0.5824,
 "cvss": 8.1,
 "epss_prev": 0.5824,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-31"
 },
 {
@@ -29312,7 +29525,7 @@
 "epss": 0.1003,
 "cvss": 4.3,
 "epss_prev": 0.1003,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-11-03"
 },
 {
@@ -29329,7 +29542,7 @@
 "epss": 0.01,
 "cvss": 7.0,
 "epss_prev": 0.01,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-15"
 },
 {
@@ -29346,7 +29559,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.7645,
 "epss_prev": 0.7645,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-13"
 },
 {
@@ -29363,7 +29576,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0898,
 "epss_prev": 0.0898,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-28"
 },
 {
@@ -29380,7 +29593,7 @@
 "epss": 0.2394,
 "cvss": 7.8,
 "epss_prev": 0.2394,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-05-23"
 },
 {
@@ -29397,7 +29610,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.009,
 "epss_prev": 0.009,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-07-30"
 },
 {
@@ -29414,7 +29627,7 @@
 "epss": 0.77,
 "cvss": 9.3,
 "epss_prev": 0.77,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-07-14"
 },
 {
@@ -29431,7 +29644,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-22"
 },
 {
@@ -29448,7 +29661,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-21"
 },
 {
@@ -29465,7 +29678,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 1.0,
 "epss_prev": 1.0,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-21"
 },
 {
@@ -29482,7 +29695,7 @@
 "epss": 0.0901,
 "cvss": 9.4,
 "epss_prev": 0.0901,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-22"
 },
 {
@@ -29499,7 +29712,7 @@
 "epss": 0.7683,
 "cvss": 9.2,
 "epss_prev": 0.7683,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-14"
 },
 {
@@ -29516,7 +29729,7 @@
 "epss": 0.3551,
 "cvss": 8.6,
 "epss_prev": 0.3551,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-09-23"
 },
 {
@@ -29533,7 +29746,7 @@
 "epss": 0.1794,
 "cvss": 5.3,
 "epss_prev": 0.1794,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-09-23"
 },
 {
@@ -29550,7 +29763,7 @@
 "epss": 0.2175,
 "cvss": 6.9,
 "epss_prev": 0.2175,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-09-23"
 },
 {
@@ -29567,7 +29780,7 @@
 "epss": 0.3075,
 "cvss": 5.3,
 "epss_prev": 0.3075,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-09-23"
 },
 {
@@ -29584,7 +29797,7 @@
 "epss": 0.0046,
 "cvss": 8.4,
 "epss_prev": 0.0046,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-15"
 },
 {
@@ -29601,7 +29814,7 @@
 "epss": 0.0253,
 "cvss": 8.5,
 "epss_prev": 0.0253,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-14"
 },
 {
@@ -29618,7 +29831,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.5941,
 "epss_prev": 0.5941,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-15"
 },
 {
@@ -29635,7 +29848,7 @@
 "epss": 0.0137,
 "cvss": 6.5,
 "epss_prev": 0.0137,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-04-14"
 },
 {
@@ -29652,7 +29865,7 @@
 "epss": 0.9095,
 "cvss": 9.3,
 "epss_prev": 0.9095,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-05"
 },
 {
@@ -29669,7 +29882,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.0651,
 "epss_prev": 0.0651,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-14"
 },
 {
@@ -29686,7 +29899,7 @@
 "epss": 0.8812,
 "cvss": 10.0,
 "epss_prev": 0.8812,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-04"
 },
 {
@@ -29703,7 +29916,7 @@
 "epss": 0.8448,
 "cvss": 6.9,
 "epss_prev": 0.8448,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-04"
 },
 {
@@ -29720,7 +29933,7 @@
 "epss": 0.0294,
 "cvss": 8.6,
 "epss_prev": 0.0294,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-14"
 },
 {
@@ -29737,7 +29950,7 @@
 "act": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
 "epss": 0.1447,
 "epss_prev": 0.1447,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-13"
 },
 {
@@ -29754,7 +29967,7 @@
 "epss": 0.931,
 "cvss": 8.6,
 "epss_prev": 0.931,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-13"
 },
 {
@@ -29771,7 +29984,7 @@
 "epss": 0.0375,
 "cvss": 4.9,
 "epss_prev": 0.0375,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2023-04-19"
 },
 {
@@ -29788,7 +30001,7 @@
 "epss": 0.8854,
 "cvss": 9.8,
 "epss_prev": 0.8854,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2021-01-26"
 },
 {
@@ -29805,7 +30018,7 @@
 "epss": 0.9692,
 "cvss": 8.1,
 "epss_prev": 0.9692,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2016-04-26"
 },
 {
@@ -29822,7 +30035,7 @@
 "epss": 0.9958,
 "cvss": 7.5,
 "epss_prev": 0.9958,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2015-07-29"
 },
 {
@@ -29839,7 +30052,7 @@
 "epss": 0.995,
 "cvss": 10.0,
 "epss_prev": 0.995,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2015-05-18"
 },
 {
@@ -29856,7 +30069,7 @@
 "epss": 0.1141,
 "cvss": 8.7,
 "epss_prev": 0.1141,
-"epss_d": "2027-01-01",
+"epss_d": "2027-01-02",
 "pub": "2026-10-04"
 },
 {
@@ -30235,9 +30448,10 @@
 },
 "2027-01": {
 "auto": true,
-"head": "January so far: 4 entries, 0 critical; most hit: tech, cloud and software vendors.",
+"head": "January so far: 10 entries, 2 critical; most hit: tech, cloud and software vendors.",
 "pts": [
-"No critical entries yet this month."
+"Apache Software Foundation : Exploited flaw (ENISA) (1 Jan).",
+"Icinga : Exploited flaw (ENISA) (1 Jan)."
 ]
 }
 },
@@ -35445,6 +35659,26 @@
 "r639d5646de": [
 "BleepingComputer: New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
 "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+],
+"r87f5ce4a8c": [
+"ransomware.live: AXA Sigorta listed by the Wasp ransomware group",
+"https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA=="
+],
+"r5541fd365a": [
+"ransomware.live: GreenFi listed by the CuckLeaks ransomware group",
+"https://www.ransomware.live/id/R3JlZW5GaUBDdWNrTGVha3M="
+],
+"r6f107b622a": [
+"The Hacker News: New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interactio",
+"https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+],
+"raff5ac26ca": [
+"The Hacker News: Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+"https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+],
+"r8a7c0776a5": [
+"The Hacker News: Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+"https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
 ]
 },
 "claimStats": {
@@ -37339,18 +37573,52 @@
 ]
 },
 "2027-01": {
-"n": 4,
+"n": 31,
 "groups": {
-"Paradox": 1,
+"Paradox": 3,
 "incransom": 1,
-"Wasp": 1,
-"Whitearmor": 1
+"Wasp": 2,
+"Whitearmor": 3,
+"CuckLeaks": 1,
+"Redpipe": 9,
+"h4x0r LAaB": 2,
+"Kodot": 2,
+"payload": 2,
+"lockbit5": 4,
+"Eclipse": 2
 },
 "seen": [
 "Paradox|T***",
 "incransom|DFD Russell Medical",
 "Wasp|API Healthcare (Symplr)",
-"Whitearmor|Thrustmaster"
+"Whitearmor|Thrustmaster",
+"CuckLeaks|GreenFi",
+"Whitearmor|Clayton Homes",
+"Redpipe|ne***al",
+"Paradox|Chartwell Law",
+"Whitearmor|Sovos",
+"h4x0r LAaB|Y.CO (moodboard PII + gated inventory exposure)",
+"h4x0r LAaB|Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+"Kodot|rupp.edu.kh",
+"Kodot|*****.gouv.fr",
+"payload|RUMP STRAHLANLAGEN GmbH & Co. KG",
+"payload|Springer GmbH",
+"Paradox|T**",
+"lockbit5|posteitaliane.it",
+"lockbit5|elmobadara.com",
+"lockbit5|tokengroup.com",
+"lockbit5|islandsmilesdental.com",
+"Wasp|AXA Sigorta",
+"Redpipe|hy***al",
+"Eclipse|Rishabh Instruments Pvt",
+"Eclipse|YTI",
+"Redpipe|wa***nl",
+"Redpipe|ws***al",
+"Redpipe|gr***al",
+"Redpipe|cr***al",
+"Redpipe|ba***om",
+"Redpipe|TD***RU",
+"Redpipe|B9822EE71B488F56"
 ]
 }
 },
@@ -41482,6 +41750,49 @@
 },
 "quizArchive": [
 {
+"d": "2027-01-01",
+"qs": [
+{
+"cat": "From the record",
+"q": "Which software or service was abused in this incident: \"Emergency alert apps hijacked\"?",
+"o": [
+"Emergency alert mobile apps",
+"Cloud portal open-source component, virtualisation layer",
+"Plex Media Server",
+"SonicWall SonicOS SSLVPN"
+],
+"a": 0,
+"why": "Ukrainian and Russian government alert services: Compromise of the alert apps. Method not published.",
+"ref": "alerts"
+},
+{
+"cat": "Exploited flaws",
+"q": "CISA lists CVE-2025-4123 (Cross-Site Scripting and Open Redirect) as exploited. Whose product is affected?",
+"o": [
+"Danfoss",
+"WordPress",
+"Magnolia International Ltd.",
+"Grafana"
+],
+"a": 3,
+"why": "Grafana Grafana, added to CISA's list on 2026-12-16. Fix-by date for US agencies: 2026-12-30.",
+"ref": "grafana-grafana-1216"
+},
+{
+"cat": "Defence",
+"q": "Why should a password manager be preferred over reusing one strong password?",
+"o": [
+"Websites require it",
+"It removes the need for MFA",
+"It makes passwords shorter",
+"A breach of one site then exposes only that site's password"
+],
+"a": 3,
+"why": "Unique passwords defeat credential stuffing, which relies entirely on reuse."
+}
+]
+},
+{
 "d": "2026-12-31",
 "qs": [
 {
@@ -42724,91 +43035,48 @@
 "why": "The SEC's 2023 rules require disclosure within four business days of the materiality determination, with a narrow national-security delay."
 }
 ]
-},
-{
-"d": "2026-12-01",
-"qs": [
-{
-"cat": "From the record",
-"q": "Which software or service was abused in this incident: \"West Virginia Legislature hit with cyber incident affecting IT systems\"?",
-"o": [
-"WordPress",
-"Optimizely Web Experimentation",
-"Microsoft Windows",
-"IT systems"
-],
-"a": 3,
-"why": "West Virginia Legislature: A cybersecurity incident that began Thursday was still ongoing Friday in the West Virginia Legislature. A spokesperson said the disruption did not spread to other government entities.",
-"ref": "west-virginia-legislature-hit-with-1120"
-},
-{
-"cat": "Exploited flaws",
-"q": "CISA lists CVE-2026-125350 (Use-After-Free) as exploited. Whose product is affected?",
-"o": [
-"TYPO3",
-"Google",
-"GitLab",
-"Siemens"
-],
-"a": 1,
-"why": "Google Chromium, added to CISA's list on 2026-11-10. Fix-by date for US agencies: 2026-11-24.",
-"ref": "chrome"
-},
-{
-"cat": "Attacks",
-"q": "Why do attackers target edge devices such as VPNs and firewalls?",
-"o": [
-"They cannot be patched",
-"They store all of a company's email",
-"They are the cheapest devices to buy",
-"They face the internet, hold privileged access and rarely run endpoint security"
-],
-"a": 3,
-"why": "Edge devices dominate CISA's exploited list. They often lack EDR, so intrusions there go unseen for weeks."
-}
-]
 }
 ],
 "quiz": {
-"d": "2027-01-01",
+"d": "2027-01-02",
 "qs": [
 {
 "cat": "From the record",
-"q": "Which software or service was abused in this incident: \"Emergency alert apps hijacked\"?",
+"q": "Which software or service was abused in this incident: \"IDCF Cloud ransomware\"?",
 "o": [
-"Emergency alert mobile apps",
+"Homebrew package (tampered), wallet signing service",
+"Magnolia International Ltd.",
 "Cloud portal open-source component, virtualisation layer",
-"Plex Media Server",
-"SonicWall SonicOS SSLVPN"
+"Apache HTTP Server"
 ],
-"a": 0,
-"why": "Ukrainian and Russian government alert services: Compromise of the alert apps. Method not published.",
-"ref": "alerts"
+"a": 2,
+"why": "IDCF Cloud (SoftBank group), 495 customers: A flaw in open-source software behind the portal login, then admin rights over virtualisation.",
+"ref": "idcf"
 },
 {
 "cat": "Exploited flaws",
-"q": "CISA lists CVE-2025-4123 (Cross-Site Scripting and Open Redirect) as exploited. Whose product is affected?",
+"q": "CISA lists CVE-2026-160616 (NG/MF Insufficient Granularity of Access Control) as exploited. Whose product is affected?",
 "o": [
-"Danfoss",
-"WordPress",
-"Magnolia International Ltd.",
-"Grafana"
+"Vanderbilt University",
+"Icinga",
+"PaperCut",
+"Broadcom"
 ],
-"a": 3,
-"why": "Grafana Grafana, added to CISA's list on 2026-12-16. Fix-by date for US agencies: 2026-12-30.",
-"ref": "grafana-grafana-1216"
+"a": 2,
+"why": "PaperCut PaperCut NG/MF, added to CISA's list on 2026-12-30. Fix-by date for US agencies: 2027-01-13.",
+"ref": "papercut-papercut-ng-mf-1230"
 },
 {
-"cat": "Defence",
-"q": "Why should a password manager be preferred over reusing one strong password?",
+"cat": "Attacks",
+"q": "What is a SIM swap attack?",
 "o": [
-"Websites require it",
-"It removes the need for MFA",
-"It makes passwords shorter",
-"A breach of one site then exposes only that site's password"
+"Cloning a SIM card's encryption key over the air",
+"Swapping a SIM card to avoid roaming charges",
+"Installing malware through a SIM toolkit app",
+"Moving a victim's phone number to an attacker's SIM to receive their calls and SMS codes"
 ],
 "a": 3,
-"why": "Unique passwords defeat credential stuffing, which relies entirely on reuse."
+"why": "Attackers talk or bribe a mobile carrier into porting the number. SMS-based recovery and MFA codes then go to them."
 }
 ]
 }
